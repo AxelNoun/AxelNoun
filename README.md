@@ -54,18 +54,7 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (46):**
-
-- [PCNtoolkit #672](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pull/672) fix: plot only variables in scatter data
-- [PCNtoolkit #671](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pull/671) fix: raise an error when a Runner job fails
-- [openrag #1524](https://github.com/linagora/openrag/pull/1524) fix(chunking): keep the indentation and line breaks of code blocks
-- [spikingjelly #842](https://github.com/fangwei123456/spikingjelly/pull/842) fix(examples): repair argument defaults, class counts and plots in classification examples
-- [spikingjelly #841](https://github.com/fangwei123456/spikingjelly/pull/841) fix(examples): make checkpoints and dataset caches loadable with torch.load weights_only default
-- [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) fix(cache): make task fingerprints deterministic and collision-free
-- [openrag #1525](https://github.com/linagora/openrag/pull/1525) fix(chunking): count the replayed row before adding it to a table chunk
-- [spikingjelly #840](https://github.com/fangwei123456/spikingjelly/pull/840) fix(neuron): build FlexSN Triton kernels on a first call under torch.compile
-
-[… and 38 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
@@ -104,6 +93,7 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 | [lnccbrown/HSSM #1371](https://github.com/lnccbrown/HSSM/pull/1371) | Parameter order permuted between HSSM and ssm-simulators: fits were fine, predictive draws silently wrong; fix + test over 21 model/likelihood pairs | "Looks good, and thanks for catching the issue." |
 | [lnccbrown/HSSM #1411](https://github.com/lnccbrown/HSSM/pull/1411) | The balanced-panel error message suggested `sort_values('participant_id')`, an unstable sort that scrambles each participant's trial order (which the RL likelihood reads) and still passes validation; stable sort suggested, docstrings, tests | "…this is a real bug and a clean fix." |
 | [lnccbrown/HSSM #1415](https://github.com/lnccbrown/HSSM/pull/1415) | Follow-up to #1411 from the maintainer's review: the test of the balanced-panel check sorted with the default (unstable) sort that #1410 warns against; it now uses `kind="stable"` | "lgtm! thanks @AxelNoun" |
+| [lnccbrown/HSSM #1414](https://github.com/lnccbrown/HSSM/pull/1414) | fix(plotting): simulate cartoon predicted RTs at the simulator's default step | merged |
 | [DeepLabCut #3445](https://github.com/DeepLabCut/DeepLabCut/pull/3445) | pandas 3 Copy-on-Write: ten in-place mutations on read-only arrays made safe across eight modules | "definitely correct and very helpful!" |
 | [brian-team/brian2 #1861](https://github.com/brian-team/brian2/pull/1861) | ~80 ms `gc.collect()` per `Network.run()` skipped when the warning it served is disabled; regression test | "This makes perfect sense to me, and everything looks good." |
 | [brian-team/brian2 #1885](https://github.com/brian-team/brian2/pull/1885) | Developer guidelines refresh (scope I proposed in #1827/#1829) | "Thanks, LGTM!" |

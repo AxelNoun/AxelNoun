@@ -259,9 +259,9 @@
    "repo": "lnccbrown/HSSM",
    "number": 1414,
    "title": "fix(plotting): simulate cartoon predicted RTs at the simulator's default step",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": null,
+   "merged": "2026-11-28",
    "review": "APPROVED",
    "by_author": true
   },
