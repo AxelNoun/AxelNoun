@@ -44,17 +44,28 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
-- `2026-11-28` **[lnccbrown/HSSM #1414](https://github.com/lnccbrown/HSSM/pull/1414)**: fix(plotting): simulate cartoon predicted RTs at the simulator's default step
-- `2026-11-28` **[lnccbrown/HSSM #1503](https://github.com/lnccbrown/HSSM/pull/1503)**: fix(dist): simulate fixed-vector parameters with their values
-- `2026-11-27` **[lnccbrown/HSSM #1502](https://github.com/lnccbrown/HSSM/pull/1502)**: fix(utils): refuse Bambi's multi-column responses in log_likelihood
-- `2026-11-27` **[lnccbrown/HSSM #1454](https://github.com/lnccbrown/HSSM/pull/1454)**: fix(rldm): give the angle LAN -1/1 choices for 0/1 responses
-- `2026-11-27` **[lnccbrown/HSSM #1455](https://github.com/lnccbrown/HSSM/pull/1455)**: fix(hssm): reorder fixed-vector parameters with the rows _rearrange_data moves
+- `2026-11-29` **[braindecode/braindecode #1834](https://github.com/braindecode/braindecode/pull/1834)**: FIX create_fixed_length_windows: refuse offsets outside the recording
+- `2026-11-29` **[braindecode/braindecode #1833](https://github.com/braindecode/braindecode/pull/1833)**: FIX EEGRegressor: compare squeezed predictions with their own target
+- `2026-11-29` **[braindecode/braindecode #1832](https://github.com/braindecode/braindecode/pull/1832)**: FIX FilterBankLayer: default iir_params output to ba and keep the caller's dict
+- `2026-11-29` **[braindecode/braindecode #1828](https://github.com/braindecode/braindecode/pull/1828)**: FIX NMT: match Labels.csv by record name without recording_ids too
+- `2026-11-29` **[braindecode/braindecode #1825](https://github.com/braindecode/braindecode/pull/1825)**: FIX filterbank: mark the frequency bands of bad channels as bad
 
 <sub>Refreshed daily by GitHub Actions · last run 2026-11-29</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (40):**
+
+- [braindecode #1839](https://github.com/braindecode/braindecode/pull/1839) FIX aggregate_probas: do not read outside the buffer of Fortran-ordered logits
+- [PCNtoolkit #672](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pull/672) fix: plot only variables in scatter data
+- [PCNtoolkit #671](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pull/671) fix: raise an error when a Runner job fails
+- [openrag #1524](https://github.com/linagora/openrag/pull/1524) fix(chunking): keep the indentation and line breaks of code blocks
+- [spikingjelly #842](https://github.com/fangwei123456/spikingjelly/pull/842) fix(examples): repair argument defaults, class counts and plots in classification examples
+- [spikingjelly #841](https://github.com/fangwei123456/spikingjelly/pull/841) fix(examples): make checkpoints and dataset caches loadable with torch.load weights_only default
+- [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) fix(cache): make task fingerprints deterministic and collision-free
+- [openrag #1525](https://github.com/linagora/openrag/pull/1525) fix(chunking): count the replayed row before adding it to a table chunk
+
+[… and 32 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
