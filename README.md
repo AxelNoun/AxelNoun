@@ -44,17 +44,28 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-01` **[fangwei123456/spikingjelly #838](https://github.com/fangwei123456/spikingjelly/pull/838)**: test: skip native CUDA layout cases when the extension is not built
+- `2026-12-01` **[sunlabuiuc/PyHealth #1774](https://github.com/sunlabuiuc/PyHealth/pull/1774)**: Add an HBN-EEG response time regression task
+- `2026-11-30` **[braindecode/braindecode #1860](https://github.com/braindecode/braindecode/pull/1860)**: FIX models: printing or get_output_shape() no longer builds lazy layers
+- `2026-11-30` **[sunlabuiuc/PyHealth #1767](https://github.com/sunlabuiuc/PyHealth/pull/1767)**: Add the HBN-EEG dataset and a psychopathology regression task
 - `2026-11-30` **[braindecode/braindecode #1849](https://github.com/braindecode/braindecode/pull/1849)**: FIX MOABBDataset: add interval\[0\] once to trials that MOABB already shifted
-- `2026-11-30` **[braindecode/braindecode #1848](https://github.com/braindecode/braindecode/pull/1848)**: FIX ChannelLayer: do not copy a positioned scalp derivation into its anode
-- `2026-11-30` **[braindecode/braindecode #1839](https://github.com/braindecode/braindecode/pull/1839)**: FIX aggregate_probas: do not read outside the buffer of Fortran-ordered logits
-- `2026-11-30` **[sunlabuiuc/PyHealth #1766](https://github.com/sunlabuiuc/PyHealth/pull/1766)**: Add Brain Network Transformer for connectome classification
-- `2026-11-30` **[fangwei123456/spikingjelly #842](https://github.com/fangwei123456/spikingjelly/pull/842)**: fix(examples): repair argument defaults, class counts and plots in classification examples
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-11-30</sub>
+<sub>Refreshed daily by GitHub Actions · last run 2026-12-01</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (43):**
+
+- [braindecode #1869](https://github.com/braindecode/braindecode/pull/1869) FIX Pratibha2: a constant channel z-scores to 0 at any finite value
+- [braindecode #1868](https://github.com/braindecode/braindecode/pull/1868) FIX MEDFormer: size the patch position table by the largest patch count
+- [braindecode #1867](https://github.com/braindecode/braindecode/pull/1867) FIX AttentionBaseNet: size fca and ge attention for even temporal kernels
+- [braindecode #1866](https://github.com/braindecode/braindecode/pull/1866) FIX CodeBrain: keep the kernel norm in a copy fed through its buffers
+- [executorch #25878](https://github.com/pytorch/executorch/pull/25878) Take the optimized dequantize_per_channel path only for a float output
+- [executorch #25874](https://github.com/pytorch/executorch/pull/25874) Accept float32 scales in the quantized quantize and dequantize kernels
+- [executorch #25824](https://github.com/pytorch/executorch/pull/25824) Support bfloat16 in the quantized quantize and dequantize kernels
+- [NIR #220](https://github.com/neuromorphs/NIR/pull/220) fix: treat 0-d array conv and pool arguments as scalars
+
+[… and 35 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
