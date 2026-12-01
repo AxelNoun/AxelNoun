@@ -54,18 +54,7 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (39):**
-
-- [PyHealth #1767](https://github.com/sunlabuiuc/PyHealth/pull/1767) Add the HBN-EEG dataset and a psychopathology regression task
-- [executorch #25824](https://github.com/pytorch/executorch/pull/25824) Support bfloat16 in the quantized quantize and dequantize kernels
-- [NIR #220](https://github.com/neuromorphs/NIR/pull/220) fix: treat 0-d array conv and pool arguments as scalars
-- [NIR #216](https://github.com/neuromorphs/NIR/pull/216) fix: copy node weights only once in NIRGraph.to_dict
-- [NIR #219](https://github.com/neuromorphs/NIR/pull/219) fix: read files that contain a single node
-- [executorch #25674](https://github.com/pytorch/executorch/pull/25674) Serialize and enforce per-dim lower bounds and divisibility for DYNAMIC_BOUND inputs
-- [PCNtoolkit #672](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pull/672) fix: plot only variables in scatter data
-- [PCNtoolkit #671](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pull/671) fix: raise an error when a Runner job fails
-
-[… and 31 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
