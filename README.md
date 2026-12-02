@@ -54,18 +54,7 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (45):**
-
-- [executorch #25824](https://github.com/pytorch/executorch/pull/25824) Support bfloat16 in the quantized quantize and dequantize kernels
-- [executorch #25874](https://github.com/pytorch/executorch/pull/25874) Accept float32 scales in the quantized quantize and dequantize kernels
-- [executorch #25900](https://github.com/pytorch/executorch/pull/25900) Scale the kept elements in portable native_dropout
-- [executorch #25903](https://github.com/pytorch/executorch/pull/25903) Convert between complex widths in portable _to_dim_order_copy
-- [executorch #25878](https://github.com/pytorch/executorch/pull/25878) Take the optimized dequantize_per_channel path only for a float output
-- [executorch #25911](https://github.com/pytorch/executorch/pull/25911) Add ne, sym_and and sym_or prim ops for symbolic comparisons
-- [genn #787](https://github.com/genn-team/genn/pull/787) Copy duplicated variable references in batched remove_synapse
-- [genn #786](https://github.com/genn-team/genn/pull/786) Fix gamma distribution for shapes below 1 with CUDA and HIP
-
-[… and 37 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
