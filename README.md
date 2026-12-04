@@ -44,17 +44,28 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-03` **[predictive-clinical-neuroscience/PCNtoolkit #656](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pull/656)**: fix: use log mean density for HBR logp
 - `2026-12-01` **[braindecode/braindecode #1871](https://github.com/braindecode/braindecode/pull/1871)**: FIX get_config: keep NumPy scalar arguments as Python numbers
 - `2026-12-01` **[braindecode/braindecode #1867](https://github.com/braindecode/braindecode/pull/1867)**: FIX AttentionBaseNet: size fca and ge attention for even temporal kernels
 - `2026-12-01` **[braindecode/braindecode #1869](https://github.com/braindecode/braindecode/pull/1869)**: FIX Pratibha2: a constant channel z-scores to 0 at any finite value
 - `2026-12-01` **[braindecode/braindecode #1868](https://github.com/braindecode/braindecode/pull/1868)**: FIX MEDFormer: size the patch position table by the largest patch count
-- `2026-12-01` **[braindecode/braindecode #1866](https://github.com/braindecode/braindecode/pull/1866)**: FIX CodeBrain: keep the kernel norm in a copy fed through its buffers
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-12-03</sub>
+<sub>Refreshed daily by GitHub Actions · last run 2026-12-04</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (50):**
+
+- [spikeinterface #4985](https://github.com/SpikeInterface/spikeinterface/pull/4985) Fix spike labels in `export_to_phy` when the sorting has empty units
+- [nengo.github.io #171](https://github.com/nengo/nengo.github.io/pull/171) Add myself to people.md
+- [spikeinterface #4984](https://github.com/SpikeInterface/spikeinterface/pull/4984) Accept arrays in `BaseSorting.time_to_sample_index` without a recording
+- [spikeinterface #4983](https://github.com/SpikeInterface/spikeinterface/pull/4983) Fix partial reads of channel-major binary files (`time_axis=1`)
+- [openrag #1524](https://github.com/linagora/openrag/pull/1524) fix(chunking): keep the indentation and line breaks of code blocks
+- [openrag #1525](https://github.com/linagora/openrag/pull/1525) fix(chunking): count the replayed row before adding it to a table chunk
+- [executorch #25824](https://github.com/pytorch/executorch/pull/25824) Support bfloat16 in the quantized quantize and dequantize kernels
+- [executorch #25970](https://github.com/pytorch/executorch/pull/25970) Fix quantize_arm for zero points far from the quantized range
+
+[… and 42 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
