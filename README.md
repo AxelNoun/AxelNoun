@@ -54,7 +54,18 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (56):**
+
+- [executorch #26067](https://github.com/pytorch/executorch/pull/26067) Require the default dim order in the softmax and log_softmax argument check
+- [executorch #25874](https://github.com/pytorch/executorch/pull/25874) Accept float32 scales in the quantized quantize and dequantize kernels
+- [executorch #25911](https://github.com/pytorch/executorch/pull/25911) Add ne, sym_and and sym_or prim ops for symbolic comparisons
+- [spikeinterface #4995](https://github.com/SpikeInterface/spikeinterface/pull/4995) Keep repeated steps in `get_preprocessing_list_from_file`
+- [spikeinterface #4994](https://github.com/SpikeInterface/spikeinterface/pull/4994) Fix `depth_order` with `channel_ids`
+- [spikeinterface #4993](https://github.com/SpikeInterface/spikeinterface/pull/4993) Keep the requested channel order in `aggregate_channels`
+- [spikeinterface #4992](https://github.com/SpikeInterface/spikeinterface/pull/4992) Pass `percentage` and `maximum_rate` to the `random_spikes` selection
+- [executorch #25970](https://github.com/pytorch/executorch/pull/25970) Fix quantize_arm for zero points far from the quantized range
+
+[… and 48 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
