@@ -58,18 +58,7 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (62):**
-
-- [openrag #1524](https://github.com/linagora/openrag/pull/1524) fix(chunking): keep the indentation and line breaks of code blocks
-- [executorch #26129](https://github.com/pytorch/executorch/pull/26129) Accumulate double gemm in double without BLAS
-- [executorch #26122](https://github.com/pytorch/executorch/pull/26122) Propagate NaN in portable max_pool2d_with_indices
-- [executorch #26120](https://github.com/pytorch/executorch/pull/26120) Match eager for NaN in portable bucketize
-- [spikeinterface #5013](https://github.com/SpikeInterface/spikeinterface/pull/5013) Fix the pykilosort, spykingcircus and rtsort wrappers
-- [spikeinterface #5012](https://github.com/SpikeInterface/spikeinterface/pull/5012) Keep the time bins of `interpolate_motion` when the recording is rebuilt
-- [executorch #26118](https://github.com/pytorch/executorch/pull/26118) Return integer inputs unchanged in portable trunc, ceil and floor
-- [executorch #26067](https://github.com/pytorch/executorch/pull/26067) Require the default dim order in the softmax and log_softmax argument check
-
-[… and 54 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
