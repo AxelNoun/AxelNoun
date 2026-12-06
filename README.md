@@ -58,7 +58,18 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (69):**
+
+- [executorch #26122](https://github.com/pytorch/executorch/pull/26122) Propagate NaN in portable max_pool2d_with_indices
+- [executorch #26129](https://github.com/pytorch/executorch/pull/26129) Accumulate double gemm in double without BLAS
+- [norse #479](https://github.com/norse/norse/pull/479) Fixed NIR export of parameters with broadcastable shapes
+- [norse #477](https://github.com/norse/norse/pull/477) Fixed NIR export of models on the GPU
+- [norse #475](https://github.com/norse/norse/pull/475) Fixed NIR export of LICell with per-neuron parameters
+- [norse #473](https://github.com/norse/norse/pull/473) Fixed SynOps count for convolutions
+- [spyx #84](https://github.com/kmheckel/spyx/pull/84) fix(data): angle_code never fires its last channel below max_val
+- [nengo #1717](https://github.com/nengo/nengo/pull/1717) Raise ValidationError for all-zero activities in regularized solvers
+
+[… and 61 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
