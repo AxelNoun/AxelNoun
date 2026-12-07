@@ -48,17 +48,28 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-07` **[SpikeInterface/spikeinterface #5013](https://github.com/SpikeInterface/spikeinterface/pull/5013)**: Fix the pykilosort, spykingcircus and rtsort wrappers
 - `2026-12-05` **[pytorch/executorch #26072](https://github.com/pytorch/executorch/pull/26072)**: Return early on empty input in optimized log_softmax
 - `2026-12-04` **[linagora/openrag #1525](https://github.com/linagora/openrag/pull/1525)**: fix(chunking): count the replayed row before adding it to a table chunk
 - `2026-12-04` **[SpikeInterface/spikeinterface #4984](https://github.com/SpikeInterface/spikeinterface/pull/4984)**: Accept arrays in `BaseSorting.time_to_sample_index` without a recording
 - `2026-12-04` **[sunlabuiuc/PyHealth #1805](https://github.com/sunlabuiuc/PyHealth/pull/1805)**: Follow the paper's fine-tuning schedule in the LaBraM TUH example
-- `2026-12-03` **[predictive-clinical-neuroscience/PCNtoolkit #656](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pull/656)**: fix: use log mean density for HBR logp
 
 <sub>Refreshed daily by GitHub Actions · last run 2026-12-07</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (68):**
+
+- [genn #780](https://github.com/genn-team/genn/pull/780) Fix num_post in host code of custom connectivity updates
+- [genn #785](https://github.com/genn-team/genn/pull/785) Include custom connectivity host updates in the model hash
+- [openrag #1524](https://github.com/linagora/openrag/pull/1524) fix(chunking): keep the indentation and line breaks of code blocks
+- [executorch #26122](https://github.com/pytorch/executorch/pull/26122) Propagate NaN in portable max_pool2d_with_indices
+- [executorch #26129](https://github.com/pytorch/executorch/pull/26129) Accumulate double gemm in double without BLAS
+- [norse #479](https://github.com/norse/norse/pull/479) Fixed NIR export of parameters with broadcastable shapes
+- [norse #477](https://github.com/norse/norse/pull/477) Fixed NIR export of models on the GPU
+- [norse #475](https://github.com/norse/norse/pull/475) Fixed NIR export of LICell with per-neuron parameters
+
+[… and 60 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
