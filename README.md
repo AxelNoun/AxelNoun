@@ -48,17 +48,28 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-07` **[pytorch/executorch #25878](https://github.com/pytorch/executorch/pull/25878)**: Take the optimized dequantize_per_channel path only for a float output
+- `2026-12-07` **[SpikeInterface/spikeinterface #4994](https://github.com/SpikeInterface/spikeinterface/pull/4994)**: Fix `depth_order` with `channel_ids`
+- `2026-12-07` **[SpikeInterface/spikeinterface #4992](https://github.com/SpikeInterface/spikeinterface/pull/4992)**: Pass `percentage` and `maximum_rate` to the `random_spikes` selection
 - `2026-12-07` **[SpikeInterface/spikeinterface #5013](https://github.com/SpikeInterface/spikeinterface/pull/5013)**: Fix the pykilosort, spykingcircus and rtsort wrappers
 - `2026-12-05` **[pytorch/executorch #26072](https://github.com/pytorch/executorch/pull/26072)**: Return early on empty input in optimized log_softmax
-- `2026-12-04` **[linagora/openrag #1525](https://github.com/linagora/openrag/pull/1525)**: fix(chunking): count the replayed row before adding it to a table chunk
-- `2026-12-04` **[SpikeInterface/spikeinterface #4984](https://github.com/SpikeInterface/spikeinterface/pull/4984)**: Accept arrays in `BaseSorting.time_to_sample_index` without a recording
-- `2026-12-04` **[sunlabuiuc/PyHealth #1805](https://github.com/sunlabuiuc/PyHealth/pull/1805)**: Follow the paper's fine-tuning schedule in the LaBraM TUH example
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-12-07</sub>
+<sub>Refreshed daily by GitHub Actions · last run 2026-12-08</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (66):**
+
+- [executorch #25911](https://github.com/pytorch/executorch/pull/25911) Add ne, sym_and and sym_or prim ops for symbolic comparisons
+- [executorch #25824](https://github.com/pytorch/executorch/pull/25824) Support bfloat16 in the quantized quantize and dequantize kernels
+- [spikeinterface #5012](https://github.com/SpikeInterface/spikeinterface/pull/5012) Keep the time bins of `interpolate_motion` when the recording is rebuilt
+- [spyx #86](https://github.com/kmheckel/spyx/pull/86) fix(nir): export conv dilation, groups and strided SAME padding
+- [openrag #1524](https://github.com/linagora/openrag/pull/1524) fix(chunking): keep the indentation and line breaks of code blocks
+- [executorch #25900](https://github.com/pytorch/executorch/pull/25900) Scale the kept elements in portable native_dropout
+- [executorch #25874](https://github.com/pytorch/executorch/pull/25874) Accept float32 scales in the quantized quantize and dequantize kernels
+- [genn #780](https://github.com/genn-team/genn/pull/780) Fix num_post in host code of custom connectivity updates
+
+[… and 58 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
