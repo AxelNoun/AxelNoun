@@ -48,17 +48,28 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-08` **[pytorch/executorch #25900](https://github.com/pytorch/executorch/pull/25900)**: Scale the kept elements in portable native_dropout
 - `2026-12-08` **[SpikeInterface/spikeinterface #5012](https://github.com/SpikeInterface/spikeinterface/pull/5012)**: Keep the time bins of `interpolate_motion` when the recording is rebuilt
 - `2026-12-07` **[pytorch/executorch #25878](https://github.com/pytorch/executorch/pull/25878)**: Take the optimized dequantize_per_channel path only for a float output
 - `2026-12-07` **[SpikeInterface/spikeinterface #4994](https://github.com/SpikeInterface/spikeinterface/pull/4994)**: Fix `depth_order` with `channel_ids`
 - `2026-12-07` **[SpikeInterface/spikeinterface #4992](https://github.com/SpikeInterface/spikeinterface/pull/4992)**: Pass `percentage` and `maximum_rate` to the `random_spikes` selection
-- `2026-12-07` **[SpikeInterface/spikeinterface #5013](https://github.com/SpikeInterface/spikeinterface/pull/5013)**: Fix the pykilosort, spykingcircus and rtsort wrappers
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-12-08</sub>
+<sub>Refreshed daily by GitHub Actions · last run 2026-12-09</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (66):**
+
+- [executorch #25824](https://github.com/pytorch/executorch/pull/25824) Support bfloat16 in the quantized quantize and dequantize kernels
+- [executorch #26067](https://github.com/pytorch/executorch/pull/26067) Require the default dim order in the softmax and log_softmax argument check
+- [executorch #25970](https://github.com/pytorch/executorch/pull/25970) Fix quantize_arm for zero points far from the quantized range
+- [PyHealth #1833](https://github.com/sunlabuiuc/PyHealth/pull/1833) Relax the MNE pin from ~=1.10.0 to >=1.10,<2
+- [spikeinterface #4985](https://github.com/SpikeInterface/spikeinterface/pull/4985) Fix spike labels in `export_to_phy` when the sorting has empty units
+- [executorch #26267](https://github.com/pytorch/executorch/pull/26267) Propagate NaN in portable pdist and cdist like eager
+- [genn #786](https://github.com/genn-team/genn/pull/786) Fix gamma distribution for shapes below 1 with CUDA and HIP
+- [executorch #25911](https://github.com/pytorch/executorch/pull/25911) Add ne, sym_and and sym_or prim ops for symbolic comparisons
+
+[… and 58 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
