@@ -48,17 +48,28 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-09` **[SpikeInterface/spikeinterface #4985](https://github.com/SpikeInterface/spikeinterface/pull/4985)**: Fix spike labels in `export_to_phy` when the sorting has empty units
+- `2026-12-09` **[SpikeInterface/spikeinterface #5023](https://github.com/SpikeInterface/spikeinterface/pull/5023)**: Use `delta_time` for the agreement spike trains of `compare_multiple_sorters`
 - `2026-12-08` **[pytorch/executorch #25900](https://github.com/pytorch/executorch/pull/25900)**: Scale the kept elements in portable native_dropout
 - `2026-12-08` **[SpikeInterface/spikeinterface #5012](https://github.com/SpikeInterface/spikeinterface/pull/5012)**: Keep the time bins of `interpolate_motion` when the recording is rebuilt
 - `2026-12-07` **[pytorch/executorch #25878](https://github.com/pytorch/executorch/pull/25878)**: Take the optimized dequantize_per_channel path only for a float output
-- `2026-12-07` **[SpikeInterface/spikeinterface #4994](https://github.com/SpikeInterface/spikeinterface/pull/4994)**: Fix `depth_order` with `channel_ids`
-- `2026-12-07` **[SpikeInterface/spikeinterface #4992](https://github.com/SpikeInterface/spikeinterface/pull/4992)**: Pass `percentage` and `maximum_rate` to the `random_spikes` selection
 
 <sub>Refreshed daily by GitHub Actions · last run 2026-12-09</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (70):**
+
+- [spikeinterface #5029](https://github.com/SpikeInterface/spikeinterface/pull/5029) Fix correlogram order in `plot_potential_merges`
+- [spikeinterface #5028](https://github.com/SpikeInterface/spikeinterface/pull/5028) Copy binary recordings with a file offset in Kilosort wrappers
+- [spikeinterface #5027](https://github.com/SpikeInterface/spikeinterface/pull/5027) Build the pre-peeler sorting with one array per segment in `tridesclous2` and `lupin`
+- [spikeinterface #5026](https://github.com/SpikeInterface/spikeinterface/pull/5026) Check the output folder on the host in `run_sorter_container`
+- [spikeinterface #5025](https://github.com/SpikeInterface/spikeinterface/pull/5025) Return only the requested channels in `directional_derivative`
+- [spikeinterface #4983](https://github.com/SpikeInterface/spikeinterface/pull/4983) Fix partial reads of channel-major binary files (`time_axis=1`)
+- [genn #782](https://github.com/genn-team/genn/pull/782) Fix NumericValue construction with pybind11 3.1.0
+- [spikeinterface #4995](https://github.com/SpikeInterface/spikeinterface/pull/4995) Keep repeated steps in `get_preprocessing_list_from_file`
+
+[… and 62 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
