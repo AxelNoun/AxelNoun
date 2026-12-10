@@ -54,11 +54,22 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 - `2026-12-08` **[SpikeInterface/spikeinterface #5012](https://github.com/SpikeInterface/spikeinterface/pull/5012)**: Keep the time bins of `interpolate_motion` when the recording is rebuilt
 - `2026-12-07` **[pytorch/executorch #25878](https://github.com/pytorch/executorch/pull/25878)**: Take the optimized dequantize_per_channel path only for a float output
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-12-09</sub>
+<sub>Refreshed daily by GitHub Actions · last run 2026-12-10</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (75):**
+
+- [executorch #25081](https://github.com/pytorch/executorch/pull/25081) Do not elide views of control flow submodule inputs
+- [aqnwb #408](https://github.com/NeurodataWithoutBorders/aqnwb/pull/408) Fix ElectricalSeries.electrodes storing global indices instead of table rows
+- [executorch #25824](https://github.com/pytorch/executorch/pull/25824) Support bfloat16 in the quantized quantize and dequantize kernels
+- [executorch #25674](https://github.com/pytorch/executorch/pull/25674) Serialize and enforce per-dim lower bounds and divisibility for DYNAMIC_BOUND inputs
+- [executorch #26067](https://github.com/pytorch/executorch/pull/26067) Require the default dim order in the softmax and log_softmax argument check
+- [aqnwb #407](https://github.com/NeurodataWithoutBorders/aqnwb/pull/407) Fix writeDataBlock writing one element for a block of length 0
+- [aqnwb #406](https://github.com/NeurodataWithoutBorders/aqnwb/pull/406) Create the electrode groups of all channels in createElectrodesTable
+- [pynwb #2288](https://github.com/NeurodataWithoutBorders/pynwb/pull/2288) Fix creating an electrode table region from a slice
+
+[… and 67 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
