@@ -49,18 +49,7 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (77):**
-
-- [pynwb #2290](https://github.com/NeurodataWithoutBorders/pynwb/pull/2290) Fix get_unit_spike_times with a negative index and in_interval
-- [pynwb #2288](https://github.com/NeurodataWithoutBorders/pynwb/pull/2288) Fix creating an electrode table region from a slice
-- [aqnwb #407](https://github.com/NeurodataWithoutBorders/aqnwb/pull/407) Fix writeDataBlock writing one element for a block of length 0
-- [aqnwb #408](https://github.com/NeurodataWithoutBorders/aqnwb/pull/408) Fix ElectricalSeries.electrodes storing global indices instead of table rows
-- [aqnwb #409](https://github.com/NeurodataWithoutBorders/aqnwb/pull/409) Fix createAttribute reading past the data when an attribute changes size
-- [aqnwb #406](https://github.com/NeurodataWithoutBorders/aqnwb/pull/406) Create the electrode groups of all channels in createElectrodesTable
-- [executorch #25081](https://github.com/pytorch/executorch/pull/25081) Do not elide views of control flow submodule inputs
-- [neuroconv #2362](https://github.com/catalystneuro/neuroconv/pull/2362) Read multi-animal CSV files in `DeepLabCutInterface`
-
-[… and 69 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
