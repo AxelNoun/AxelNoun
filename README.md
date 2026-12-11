@@ -1,19 +1,14 @@
-<p align="center"><img src="assets/banner-dark.svg" width="100%" alt="Axel Coiffard-Donaty. Machine learning engineer: spiking neural networks, computational neuroscience, efficient inference."></p>
-<p align="center"><img src="assets/typing-dark.svg" width="100%" alt="I find the bugs that don't crash. Spiking neural networks, on-device inference, computational neuroscience. Open to full-time roles and contracts."></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="Axel Coiffard-Donaty. Machine learning engineer. I find the bugs that don't crash. Spiking neural networks, on-device inference, computational neuroscience. Open to full-time roles and contracts."></p>
+
+<p align="center"><a href="https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Amerged+-user%3AAxelNoun&type=pullrequests"><img src="assets/counters.svg" width="100%" alt="Pull requests merged upstream, pull requests in review, open-source projects, and Qwen3.5 decode from 73 to 80 tok/s in ExecuTorch. Counts refreshed by GitHub Actions."></a></p>
 
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Amerged+-user%3AAxelNoun&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3AAxelNoun%20is%3Apr%20is%3Amerged%20-user%3AAxelNoun&label=PRs%20merged%20upstream&style=for-the-badge&color=35B779&labelColor=161B22&logo=github&logoColor=white" alt="Live count of pull requests merged upstream"></a>
-  <a href="https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3AAxelNoun%20is%3Apr%20is%3Aopen%20-user%3AAxelNoun&label=in%20review&style=for-the-badge&color=FDE725&labelColor=161B22&logo=github&logoColor=white" alt="Live count of pull requests in review"></a>
-  <a href="https://github.com/AxelNoun?tab=followers"><img src="https://img.shields.io/github/followers/AxelNoun?label=followers&style=for-the-badge&color=21918C&labelColor=161B22&logo=github&logoColor=white" alt="Followers"></a>
-  <a href="https://github.com/AxelNoun?tab=repositories"><img src="https://img.shields.io/github/stars/AxelNoun?label=stars&style=for-the-badge&color=21918C&labelColor=161B22&logo=github&logoColor=white" alt="Stars"></a>
-  <img src="https://komarev.com/ghpvc/?username=AxelNoun&label=profile%20views&color=35b779&style=for-the-badge&abbreviated=true" alt="Profile views">
+  <a href="mailto:axel.cffrd.dnty@icloud.com"><img src="assets/tag-email.svg" height="38" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/axel-coiffard-donaty-208a9a183/"><img src="assets/tag-linkedin.svg" height="38" alt="LinkedIn"></a>
+  <a href="https://x.com/AxelNoun"><img src="assets/tag-x.svg" height="38" alt="X: @AxelNoun"></a>
+  <a href="#what-im-looking-for"><img src="assets/tag-open.svg" height="38" alt="Open to full-time roles and contracts"></a>
 </p>
-<p align="center">
-  <a href="mailto:axel.cffrd.dnty@icloud.com"><img src="https://img.shields.io/badge/email-axel.cffrd.dnty%40icloud.com-35B779?style=for-the-badge&labelColor=161B22&logo=icloud&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/axel-coiffard-donaty-208a9a183/"><img src="https://img.shields.io/badge/LinkedIn-Axel_Coiffard--Donaty-0A66C2?style=for-the-badge&labelColor=161B22" alt="LinkedIn"></a>
-  <a href="https://x.com/AxelNoun"><img src="https://img.shields.io/badge/X-@AxelNoun-E6EDF3?style=for-the-badge&labelColor=161B22&logo=x&logoColor=white" alt="X"></a>
-  <a href="#what-im-looking-for"><img src="https://img.shields.io/badge/open_to-full--time_roles_%26_contracts-E36209?style=for-the-badge&labelColor=161B22" alt="Open to full-time roles and contracts"></a>
-</p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=AxelNoun&label=profile%20views&color=8b7cff&style=for-the-badge&abbreviated=true" alt="Profile views"></p>
 
 ### I find the bugs that don't crash.
 
@@ -21,14 +16,10 @@ A parameter order that silently permutes a model's predictive draws. A CI step t
 
 I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now neuromorphic computing. With no lab behind me, I built my track record where anyone can check it: in other people's code, reviewed and merged by their maintainers.
 
-**100 merged pull requests** in 16 projects, reached on 4 December 2026 (live count below).
-
-<p align="center"><img src="assets/stats-dark.svg" width="100%" alt="Pull requests merged upstream, number of open-source projects, and Qwen3.5 decode from 73 to 80 tok/s in ExecuTorch. Counts refreshed daily."></p>
-
-<p align="center"><img src="assets/triptych-dark.svg" width="100%" alt="Animated: a Neuropixels probe records spikes; a neuromorphic chip wakes only on spike events; a mixture-of-experts router sends tokens to experts."></p>
+<p align="center"><img src="assets/triptych.svg" width="100%" alt="Animated: a Neuropixels probe records spikes; a neuromorphic chip wakes only on spike events; a mixture-of-experts router sends tokens to experts."></p>
 <p align="center"><sub>Where my work sits: recording brains, chips that compute on events, and models that only activate what they need.</sub></p>
 
-<p align="center"><img src="assets/axon-dark.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## Selected contributions
 
@@ -48,50 +39,50 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-10` **[SpikeInterface/spikeinterface #4995](https://github.com/SpikeInterface/spikeinterface/pull/4995)**: Keep repeated steps in `get_preprocessing_list_from_file`
+- `2026-12-10` **[SpikeInterface/spikeinterface #5026](https://github.com/SpikeInterface/spikeinterface/pull/5026)**: Check the output folder on the host in `run_sorter_container`
+- `2026-12-10` **[SpikeInterface/spikeinterface #5028](https://github.com/SpikeInterface/spikeinterface/pull/5028)**: Copy binary recordings with a file offset in Kilosort wrappers
+- `2026-12-10` **[SpikeInterface/spikeinterface #5025](https://github.com/SpikeInterface/spikeinterface/pull/5025)**: Return only the requested channels in `directional_derivative`
 - `2026-12-09` **[SpikeInterface/spikeinterface #4985](https://github.com/SpikeInterface/spikeinterface/pull/4985)**: Fix spike labels in `export_to_phy` when the sorting has empty units
-- `2026-12-09` **[SpikeInterface/spikeinterface #5023](https://github.com/SpikeInterface/spikeinterface/pull/5023)**: Use `delta_time` for the agreement spike trains of `compare_multiple_sorters`
-- `2026-12-08` **[pytorch/executorch #25900](https://github.com/pytorch/executorch/pull/25900)**: Scale the kept elements in portable native_dropout
-- `2026-12-08` **[SpikeInterface/spikeinterface #5012](https://github.com/SpikeInterface/spikeinterface/pull/5012)**: Keep the time bins of `interpolate_motion` when the recording is rebuilt
-- `2026-12-07` **[pytorch/executorch #25878](https://github.com/pytorch/executorch/pull/25878)**: Take the optimized dequantize_per_channel path only for a float output
 
 <sub>Refreshed daily by GitHub Actions · last run 2026-12-10</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (75):**
+**In review right now (78):**
 
-- [executorch #25081](https://github.com/pytorch/executorch/pull/25081) Do not elide views of control flow submodule inputs
-- [aqnwb #408](https://github.com/NeurodataWithoutBorders/aqnwb/pull/408) Fix ElectricalSeries.electrodes storing global indices instead of table rows
-- [executorch #25824](https://github.com/pytorch/executorch/pull/25824) Support bfloat16 in the quantized quantize and dequantize kernels
-- [executorch #25674](https://github.com/pytorch/executorch/pull/25674) Serialize and enforce per-dim lower bounds and divisibility for DYNAMIC_BOUND inputs
-- [executorch #26067](https://github.com/pytorch/executorch/pull/26067) Require the default dim order in the softmax and log_softmax argument check
-- [aqnwb #407](https://github.com/NeurodataWithoutBorders/aqnwb/pull/407) Fix writeDataBlock writing one element for a block of length 0
-- [aqnwb #406](https://github.com/NeurodataWithoutBorders/aqnwb/pull/406) Create the electrode groups of all channels in createElectrodesTable
+- [pynwb #2291](https://github.com/NeurodataWithoutBorders/pynwb/pull/2291) Skip empty items when splitting a tags string in add_interval
+- [pynwb #2290](https://github.com/NeurodataWithoutBorders/pynwb/pull/2290) Fix get_unit_spike_times with a negative index and in_interval
 - [pynwb #2288](https://github.com/NeurodataWithoutBorders/pynwb/pull/2288) Fix creating an electrode table region from a slice
+- [aqnwb #407](https://github.com/NeurodataWithoutBorders/aqnwb/pull/407) Fix writeDataBlock writing one element for a block of length 0
+- [aqnwb #408](https://github.com/NeurodataWithoutBorders/aqnwb/pull/408) Fix ElectricalSeries.electrodes storing global indices instead of table rows
+- [aqnwb #409](https://github.com/NeurodataWithoutBorders/aqnwb/pull/409) Fix createAttribute reading past the data when an attribute changes size
+- [aqnwb #406](https://github.com/NeurodataWithoutBorders/aqnwb/pull/406) Create the electrode groups of all channels in createElectrodesTable
+- [executorch #25081](https://github.com/pytorch/executorch/pull/25081) Do not elide views of control flow submodule inputs
 
-[… and 67 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+[… and 70 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
 
 | Project | Field | Merged (live) |
 |:--|:--|:--:|
-| [PyTorch ExecuTorch](https://github.com/pytorch/executorch/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | on-device inference runtime (Meta) | [![merged PRs in PyTorch ExecuTorch](https://img.shields.io/github/issues-search/pytorch/executorch?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/pytorch/executorch/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
-| [pyhgf](https://github.com/ComputationalPsychiatry/pyhgf/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | hierarchical Gaussian filters, computational psychiatry | [![merged PRs in pyhgf](https://img.shields.io/github/issues-search/ComputationalPsychiatry/pyhgf?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/ComputationalPsychiatry/pyhgf/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
-| [Brian2](https://github.com/brian-team/brian2/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | spiking neural network simulator | [![merged PRs in Brian2](https://img.shields.io/github/issues-search/brian-team/brian2?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/brian-team/brian2/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
-| [HSSM](https://github.com/lnccbrown/HSSM/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | hierarchical sequential sampling models (Brown) | [![merged PRs in HSSM](https://img.shields.io/github/issues-search/lnccbrown/HSSM?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/lnccbrown/HSSM/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
-| [python-neo](https://github.com/NeuralEnsemble/python-neo/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | electrophysiology file I/O | [![merged PRs in python-neo](https://img.shields.io/github/issues-search/NeuralEnsemble/python-neo?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/NeuralEnsemble/python-neo/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
-| [PyHealth](https://github.com/sunlabuiuc/PyHealth/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | clinical machine learning (UIUC) | [![merged PRs in PyHealth](https://img.shields.io/github/issues-search/sunlabuiuc/PyHealth?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/sunlabuiuc/PyHealth/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
-| [SpikingJelly](https://github.com/fangwei123456/spikingjelly/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | spiking neural network framework | [![merged PRs in SpikingJelly](https://img.shields.io/github/issues-search/fangwei123456/spikingjelly?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/fangwei123456/spikingjelly/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
-| [NeuroConv](https://github.com/catalystneuro/neuroconv/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | neurophysiology data to NWB | [![merged PRs in NeuroConv](https://img.shields.io/github/issues-search/catalystneuro/neuroconv?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/catalystneuro/neuroconv/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
-| [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | markerless pose estimation | [![merged PRs in DeepLabCut](https://img.shields.io/github/issues-search/DeepLabCut/DeepLabCut?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/DeepLabCut/DeepLabCut/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
-| [braindecode](https://github.com/braindecode/braindecode/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | deep learning on EEG (Inria) | [![merged PRs in braindecode](https://img.shields.io/github/issues-search/braindecode/braindecode?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/braindecode/braindecode/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
-| [SpikeInterface](https://github.com/SpikeInterface/spikeinterface/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | spike sorting and electrophysiology | [![merged PRs in SpikeInterface](https://img.shields.io/github/issues-search/SpikeInterface/spikeinterface?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/SpikeInterface/spikeinterface/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
-| [PCNtoolkit](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | normative modelling (Donders) | [![merged PRs in PCNtoolkit](https://img.shields.io/github/issues-search/predictive-clinical-neuroscience/PCNtoolkit?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
-| [ssm-simulators](https://github.com/lnccbrown/ssm-simulators/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | sequential sampling simulators (Brown) | [![merged PRs in ssm-simulators](https://img.shields.io/github/issues-search/lnccbrown/ssm-simulators?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/lnccbrown/ssm-simulators/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
-| [GeNN](https://github.com/genn-team/genn/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | GPU-enhanced neuronal networks | [![merged PRs in GeNN](https://img.shields.io/github/issues-search/genn-team/genn?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/genn-team/genn/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
-| [NIR](https://github.com/neuromorphs/NIR/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | neuromorphic intermediate representation | [![merged PRs in NIR](https://img.shields.io/github/issues-search/neuromorphs/NIR?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/neuromorphs/NIR/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
-| [OpenRAG](https://github.com/linagora/openrag/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | retrieval-augmented generation (Linagora) | [![merged PRs in OpenRAG](https://img.shields.io/github/issues-search/linagora/openrag?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=35B779&labelColor=161B22)](https://github.com/linagora/openrag/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [PyTorch ExecuTorch](https://github.com/pytorch/executorch/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | on-device inference runtime (Meta) | [![merged PRs in PyTorch ExecuTorch](https://img.shields.io/github/issues-search/pytorch/executorch?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/pytorch/executorch/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [pyhgf](https://github.com/ComputationalPsychiatry/pyhgf/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | hierarchical Gaussian filters, computational psychiatry | [![merged PRs in pyhgf](https://img.shields.io/github/issues-search/ComputationalPsychiatry/pyhgf?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/ComputationalPsychiatry/pyhgf/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [Brian2](https://github.com/brian-team/brian2/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | spiking neural network simulator | [![merged PRs in Brian2](https://img.shields.io/github/issues-search/brian-team/brian2?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/brian-team/brian2/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [HSSM](https://github.com/lnccbrown/HSSM/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | hierarchical sequential sampling models (Brown) | [![merged PRs in HSSM](https://img.shields.io/github/issues-search/lnccbrown/HSSM?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/lnccbrown/HSSM/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [python-neo](https://github.com/NeuralEnsemble/python-neo/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | electrophysiology file I/O | [![merged PRs in python-neo](https://img.shields.io/github/issues-search/NeuralEnsemble/python-neo?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/NeuralEnsemble/python-neo/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [PyHealth](https://github.com/sunlabuiuc/PyHealth/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | clinical machine learning (UIUC) | [![merged PRs in PyHealth](https://img.shields.io/github/issues-search/sunlabuiuc/PyHealth?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/sunlabuiuc/PyHealth/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [SpikingJelly](https://github.com/fangwei123456/spikingjelly/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | spiking neural network framework | [![merged PRs in SpikingJelly](https://img.shields.io/github/issues-search/fangwei123456/spikingjelly?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/fangwei123456/spikingjelly/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [NeuroConv](https://github.com/catalystneuro/neuroconv/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | neurophysiology data to NWB | [![merged PRs in NeuroConv](https://img.shields.io/github/issues-search/catalystneuro/neuroconv?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/catalystneuro/neuroconv/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | markerless pose estimation | [![merged PRs in DeepLabCut](https://img.shields.io/github/issues-search/DeepLabCut/DeepLabCut?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/DeepLabCut/DeepLabCut/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [braindecode](https://github.com/braindecode/braindecode/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | deep learning on EEG (Inria) | [![merged PRs in braindecode](https://img.shields.io/github/issues-search/braindecode/braindecode?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/braindecode/braindecode/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [SpikeInterface](https://github.com/SpikeInterface/spikeinterface/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | spike sorting and electrophysiology | [![merged PRs in SpikeInterface](https://img.shields.io/github/issues-search/SpikeInterface/spikeinterface?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/SpikeInterface/spikeinterface/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [PCNtoolkit](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | normative modelling (Donders) | [![merged PRs in PCNtoolkit](https://img.shields.io/github/issues-search/predictive-clinical-neuroscience/PCNtoolkit?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [ssm-simulators](https://github.com/lnccbrown/ssm-simulators/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | sequential sampling simulators (Brown) | [![merged PRs in ssm-simulators](https://img.shields.io/github/issues-search/lnccbrown/ssm-simulators?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/lnccbrown/ssm-simulators/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [GeNN](https://github.com/genn-team/genn/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | GPU-enhanced neuronal networks | [![merged PRs in GeNN](https://img.shields.io/github/issues-search/genn-team/genn?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/genn-team/genn/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [NIR](https://github.com/neuromorphs/NIR/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | neuromorphic intermediate representation | [![merged PRs in NIR](https://img.shields.io/github/issues-search/neuromorphs/NIR?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/neuromorphs/NIR/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
+| [OpenRAG](https://github.com/linagora/openrag/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) | retrieval-augmented generation (Linagora) | [![merged PRs in OpenRAG](https://img.shields.io/github/issues-search/linagora/openrag?query=is%3Apr%20author%3AAxelNoun%20is%3Amerged&label=merged&style=flat-square&color=8B7CFF&labelColor=1C1548)](https://github.com/linagora/openrag/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) |
 
 <details>
 <summary><b>All merged pull requests, one line each</b></summary>
@@ -138,14 +129,14 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 - [ml-explore/mlx-lm #1700](https://github.com/ml-explore/mlx-lm/issues/1700) — fused Metal KL/JS kernels reused one threadgroup buffer for max and sum exchanges without a barrier; my fix ([#1719](https://github.com/ml-explore/mlx-lm/pull/1719)) was reproduced independently on an M5 Max (26/50 → 0/50 mismatches). Closed by the maintainers for review capacity, not on technical grounds.
 - [PCNtoolkit #600](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/issues/600) — MLL/MSLL used the posterior mean of log p instead of log p(y | D, x) (Jensen bias). Collaborator: "To me it makes sense… I would change it."
 
-<p align="center"><img src="assets/axon-dark.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## Built in the open
 
 My own repositories say what has been validated and what hasn't. A clean negative result counts as a result.
 
-<p align="center"><a href="https://github.com/AxelNoun/neurovis3d"><img src="assets/card-neurovis3d-dark.svg" width="49%" alt="NeuroVis3D: live diagnostics for spiking neural networks trained with surrogate gradients"></a>&nbsp;<a href="https://github.com/AxelNoun/tpl-lab"><img src="assets/card-tpl-lab-dark.svg" width="49%" alt="TPL-Lab: a pre-registered falsification test on Allen Neuropixels data"></a></p>
-<p align="center"><a href="https://github.com/AxelNoun/kinoscope"><img src="assets/card-kinoscope-dark.svg" width="49%" alt="KinoScope: kinase-inhibitor affinity prediction under a leakage-free evaluation protocol"></a>&nbsp;<a href="https://github.com/AxelNoun/discoursekit"><img src="assets/card-discoursekit-dark.svg" width="49%" alt="discoursekit: linguistic measures for discourse research"></a></p>
+<p align="center"><a href="https://github.com/AxelNoun/neurovis3d"><img src="assets/card-neurovis3d.svg" width="49%" alt="NeuroVis3D: live diagnostics for spiking neural networks trained with surrogate gradients"></a>&nbsp;<a href="https://github.com/AxelNoun/tpl-lab"><img src="assets/card-tpl-lab.svg" width="49%" alt="TPL-Lab: a pre-registered falsification test on Allen Neuropixels data"></a></p>
+<p align="center"><a href="https://github.com/AxelNoun/kinoscope"><img src="assets/card-kinoscope.svg" width="49%" alt="KinoScope: kinase-inhibitor affinity prediction under a leakage-free evaluation protocol"></a>&nbsp;<a href="https://github.com/AxelNoun/discoursekit"><img src="assets/card-discoursekit.svg" width="49%" alt="discoursekit: linguistic measures for discourse research"></a></p>
 
 <!-- projects:start -->
 - [discoursekit](https://github.com/AxelNoun/discoursekit) — linguistic measures for discourse research; UAX #29 tokenizer that passes the official conformance test, MATTR, embedding-based coherence, permutation-test segmentation. 344 tests, `ruff` and `mypy` clean, doctests run as tests.
@@ -154,29 +145,29 @@ My own repositories say what has been validated and what hasn't. A clean negativ
 - [neurovis3d](https://github.com/AxelNoun/neurovis3d) — diagnostics for spiking neural networks (snnTorch): dead-neuron ratio, sparsity, temporal gradient signature. Work in progress; indicators not yet validated against analytical ground truth.
 <!-- projects:end -->
 
-<p align="center"><img src="assets/axon-dark.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## Activity <sub>· live</sub>
 
-<p align="center"><img src="assets/activity-dark.svg" width="100%" alt="My GitHub contributions over the last 12 months, drawn as a spike raster. Refreshed daily."></p>
+<p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions over the last 12 months, drawn as a spike raster. Refreshed daily."></p>
 
 ## Toolbox
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Cython-2B2B2B?style=for-the-badge" alt="Cython">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/ExecuTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="ExecuTorch">
-  <img src="https://img.shields.io/badge/MLX-000000?style=for-the-badge&logo=apple&logoColor=white" alt="MLX">
-  <img src="https://img.shields.io/badge/snnTorch-35B779?style=for-the-badge" alt="snnTorch">
-  <img src="https://img.shields.io/badge/Brian2-21918C?style=for-the-badge" alt="Brian2">
-  <img src="https://img.shields.io/badge/SpikingJelly-3B528B?style=for-the-badge" alt="SpikingJelly">
-  <img src="https://img.shields.io/badge/NWB-440154?style=for-the-badge" alt="NWB">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Python-1C1548?style=for-the-badge&logo=python&logoColor=C9B8FF" alt="Python">
+  <img src="https://img.shields.io/badge/C++-1C1548?style=for-the-badge&logo=cplusplus&logoColor=C9B8FF" alt="C++">
+  <img src="https://img.shields.io/badge/Cython-1C1548?style=for-the-badge" alt="Cython">
+  <img src="https://img.shields.io/badge/PyTorch-1C1548?style=for-the-badge&logo=pytorch&logoColor=C9B8FF" alt="PyTorch">
+  <img src="https://img.shields.io/badge/ExecuTorch-1C1548?style=for-the-badge&logo=pytorch&logoColor=C9B8FF" alt="ExecuTorch">
+  <img src="https://img.shields.io/badge/MLX-1C1548?style=for-the-badge&logo=apple&logoColor=C9B8FF" alt="MLX">
+  <img src="https://img.shields.io/badge/snnTorch-1C1548?style=for-the-badge" alt="snnTorch">
+  <img src="https://img.shields.io/badge/Brian2-1C1548?style=for-the-badge" alt="Brian2">
+  <img src="https://img.shields.io/badge/SpikingJelly-1C1548?style=for-the-badge" alt="SpikingJelly">
+  <img src="https://img.shields.io/badge/NWB-1C1548?style=for-the-badge" alt="NWB">
+  <img src="https://img.shields.io/badge/NumPy-1C1548?style=for-the-badge&logo=numpy&logoColor=C9B8FF" alt="NumPy">
+  <img src="https://img.shields.io/badge/pandas-1C1548?style=for-the-badge&logo=pandas&logoColor=C9B8FF" alt="pandas">
+  <img src="https://img.shields.io/badge/pytest-1C1548?style=for-the-badge&logo=pytest&logoColor=C9B8FF" alt="pytest">
+  <img src="https://img.shields.io/badge/GitHub_Actions-1C1548?style=for-the-badge&logo=githubactions&logoColor=C9B8FF" alt="GitHub Actions">
 </p>
 
 | | |
@@ -186,7 +177,7 @@ My own repositories say what has been validated and what hasn't. A clean negativ
 | **Health & bio data** | PyHealth · MEDS · PTB-XL · MIMIC-IV · RDKit · ESM-2 · PyTorch Geometric |
 | **Engineering practice** | pytest & Hypothesis · mypy `--strict` · ruff · CI · packaging · pre-registration |
 
-<p align="center"><img src="assets/axon-dark.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## What I'm looking for
 
@@ -196,4 +187,4 @@ Based in France (CET). French native, English for written work. Long term, I wan
 
 The fastest way to reach me is [email](mailto:axel.cffrd.dnty@icloud.com). I'm glad to start with a written exchange or a short trial task on your codebase.
 
-<p align="center"><img src="assets/footer-dark.svg" width="100%" alt="Thanks for reading. A small spiking network passes spikes from layer to layer."></p>
+<p align="center"><img src="assets/footer.svg" width="100%" alt="Thanks for reading. Let's build things that compute only when something happens."></p>
