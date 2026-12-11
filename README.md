@@ -39,19 +39,18 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-11` **[NeurodataWithoutBorders/pynwb #2291](https://github.com/NeurodataWithoutBorders/pynwb/pull/2291)**: Skip empty items when splitting a tags string in add_interval
 - `2026-12-10` **[SpikeInterface/spikeinterface #4995](https://github.com/SpikeInterface/spikeinterface/pull/4995)**: Keep repeated steps in `get_preprocessing_list_from_file`
 - `2026-12-10` **[SpikeInterface/spikeinterface #5026](https://github.com/SpikeInterface/spikeinterface/pull/5026)**: Check the output folder on the host in `run_sorter_container`
 - `2026-12-10` **[SpikeInterface/spikeinterface #5028](https://github.com/SpikeInterface/spikeinterface/pull/5028)**: Copy binary recordings with a file offset in Kilosort wrappers
 - `2026-12-10` **[SpikeInterface/spikeinterface #5025](https://github.com/SpikeInterface/spikeinterface/pull/5025)**: Return only the requested channels in `directional_derivative`
-- `2026-12-09` **[SpikeInterface/spikeinterface #4985](https://github.com/SpikeInterface/spikeinterface/pull/4985)**: Fix spike labels in `export_to_phy` when the sorting has empty units
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-12-10</sub>
+<sub>Refreshed daily by GitHub Actions · last run 2026-12-11</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (78):**
+**In review right now (77):**
 
-- [pynwb #2291](https://github.com/NeurodataWithoutBorders/pynwb/pull/2291) Skip empty items when splitting a tags string in add_interval
 - [pynwb #2290](https://github.com/NeurodataWithoutBorders/pynwb/pull/2290) Fix get_unit_spike_times with a negative index and in_interval
 - [pynwb #2288](https://github.com/NeurodataWithoutBorders/pynwb/pull/2288) Fix creating an electrode table region from a slice
 - [aqnwb #407](https://github.com/NeurodataWithoutBorders/aqnwb/pull/407) Fix writeDataBlock writing one element for a block of length 0
@@ -59,8 +58,9 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 - [aqnwb #409](https://github.com/NeurodataWithoutBorders/aqnwb/pull/409) Fix createAttribute reading past the data when an attribute changes size
 - [aqnwb #406](https://github.com/NeurodataWithoutBorders/aqnwb/pull/406) Create the electrode groups of all channels in createElectrodesTable
 - [executorch #25081](https://github.com/pytorch/executorch/pull/25081) Do not elide views of control flow submodule inputs
+- [neuroconv #2362](https://github.com/catalystneuro/neuroconv/pull/2362) Read multi-animal CSV files in `DeepLabCutInterface`
 
-[… and 70 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+[… and 69 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
