@@ -39,17 +39,28 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-11` **[pytorch/executorch #26067](https://github.com/pytorch/executorch/pull/26067)**: Require the default dim order in the softmax and log_softmax argument check
+- `2026-12-11` **[NeurodataWithoutBorders/aqnwb #408](https://github.com/NeurodataWithoutBorders/aqnwb/pull/408)**: Fix ElectricalSeries.electrodes storing global indices instead of table rows
+- `2026-12-11` **[NeurodataWithoutBorders/aqnwb #407](https://github.com/NeurodataWithoutBorders/aqnwb/pull/407)**: Fix writeDataBlock writing one element for a block of length 0
+- `2026-12-11` **[SpikeInterface/spikeinterface #4983](https://github.com/SpikeInterface/spikeinterface/pull/4983)**: Fix partial reads of channel-major binary files (`time_axis=1`)
 - `2026-12-11` **[NeurodataWithoutBorders/pynwb #2290](https://github.com/NeurodataWithoutBorders/pynwb/pull/2290)**: Fix get_unit_spike_times with a negative index and in_interval
-- `2026-12-11` **[NeurodataWithoutBorders/pynwb #2288](https://github.com/NeurodataWithoutBorders/pynwb/pull/2288)**: Fix creating an electrode table region from a slice
-- `2026-12-11` **[NeurodataWithoutBorders/pynwb #2291](https://github.com/NeurodataWithoutBorders/pynwb/pull/2291)**: Skip empty items when splitting a tags string in add_interval
-- `2026-12-10` **[SpikeInterface/spikeinterface #4995](https://github.com/SpikeInterface/spikeinterface/pull/4995)**: Keep repeated steps in `get_preprocessing_list_from_file`
-- `2026-12-10` **[SpikeInterface/spikeinterface #5026](https://github.com/SpikeInterface/spikeinterface/pull/5026)**: Check the output folder on the host in `run_sorter_container`
 
 <sub>Refreshed daily by GitHub Actions · last run 2026-12-11</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (78):**
+
+- [aqnwb #409](https://github.com/NeurodataWithoutBorders/aqnwb/pull/409) Fix createAttribute reading past the data when an attribute changes size
+- [spikingjelly #847](https://github.com/fangwei123456/spikingjelly/pull/847) fix(ops): validate neuron parameters on every provider and match Triton surrogates exactly
+- [aqnwb #406](https://github.com/NeurodataWithoutBorders/aqnwb/pull/406) Create the electrode groups of all channels in createElectrodesTable
+- [aqnwb #411](https://github.com/NeurodataWithoutBorders/aqnwb/pull/411) Convert NaN samples to 0 in transformToInt16
+- [spikingjelly #846](https://github.com/fangwei123456/spikingjelly/pull/846) fix(torch2triton): use round-half-to-even and emit non-finite float constants
+- [spikeinterface #5040](https://github.com/SpikeInterface/spikeinterface/pull/5040) Add `is_categorical_` to every tree of GradientBoosting models on load
+- [spikeinterface #5029](https://github.com/SpikeInterface/spikeinterface/pull/5029) Fix correlogram order in `plot_potential_merges`
+- [spikeinterface #5027](https://github.com/SpikeInterface/spikeinterface/pull/5027) Build the pre-peeler sorting with one array per segment in `tridesclous2` and `lupin`
+
+[… and 70 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
