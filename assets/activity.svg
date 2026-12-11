@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 310" width="1280" height="310" role="img" aria-label="GitHub activity over the last 12 months as a spike raster: 832 contributions."><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C0B1F"/><stop offset="1" stop-color="#1C1548"/></linearGradient><linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B7CFF"/><stop offset=".55" stop-color="#FF7AB6"/><stop offset="1" stop-color="#FFC56B"/></linearGradient><filter id="bl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="60"/></filter><filter id="gl" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="atr" x1="0" x2="1"><stop offset="0" stop-color="#FF7AB6" stop-opacity="0"/><stop offset="1" stop-color="#FF7AB6" stop-opacity=".18"/></linearGradient></defs>
+<style>.k{opacity:.85;animation:fk 9.0s linear infinite}@keyframes fk{0%{fill:#FFFFFF;opacity:1}6%{opacity:1}12%{fill:var(--c)}45%,100%{fill:var(--c);opacity:.6}}.cur{animation:sw 9.0s linear infinite}@keyframes sw{0%{transform:translateX(0);opacity:0}2%{opacity:1}97%{opacity:1}100%{transform:translateX(1113px);opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="cp"><rect x="0" y="0" width="1280" height="310" rx="18"/></clipPath>
+<g clip-path="url(#cp)"><rect x="0" y="0" width="1280" height="310" fill="url(#bg)"/>
+<circle class="" cx="1160" cy="40" r="150" fill="#8B7CFF" opacity="0.22" filter="url(#bl)"/>
+</g>
+<rect x="0.5" y="0.5" width="1279" height="309" rx="18" fill="none" stroke="#FFFFFF" stroke-opacity=".12"/>
+<text x="34" y="46" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" letter-spacing="3" fill="#A6A2C9">ACTIVITY · LAST 12 MONTHS</text>
+<text x="34" y="78" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#F3F1FF">832 contributions, one spike per active day</text>
+<text x="1246" y="46" text-anchor="end" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#7E7AA6">updated 2026-12-10</text>
+<text x="96" y="112" text-anchor="end" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Sun</text>
+<text x="96" y="134" text-anchor="end" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Mon</text>
+<text x="96" y="178" text-anchor="end" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Wed</text>
+<text x="96" y="222" text-anchor="end" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Fri</text>
+<line x1="112" x2="1225" y1="108" y2="108" stroke="#FFFFFF" stroke-opacity=".07"/>
+<line x1="112" x2="1225" y1="130" y2="130" stroke="#FFFFFF" stroke-opacity=".07"/>
+<line x1="112" x2="1225" y1="152" y2="152" stroke="#FFFFFF" stroke-opacity=".07"/>
+<line x1="112" x2="1225" y1="174" y2="174" stroke="#FFFFFF" stroke-opacity=".07"/>
+<line x1="112" x2="1225" y1="196" y2="196" stroke="#FFFFFF" stroke-opacity=".07"/>
+<line x1="112" x2="1225" y1="218" y2="218" stroke="#FFFFFF" stroke-opacity=".07"/>
+<line x1="112" x2="1225" y1="240" y2="240" stroke="#FFFFFF" stroke-opacity=".07"/>
+<text x="116.5" y="272" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Dec</text>
+<text x="200.5" y="272" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Jan</text>
+<text x="284.5" y="272" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Feb</text>
+<text x="368.5" y="272" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Mar</text>
+<text x="473.5" y="272" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Apr</text>
+<text x="557.5" y="272" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">May</text>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-5.18s" x="583.1" y="187.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-5.18s" x="583.1" y="209.5" width="2.8" height="17.0" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-5.18s" x="583.1" y="231.2" width="2.8" height="17.7" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-4.84s" x="625.1" y="122.3" width="2.8" height="15.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#FFC56B;animation-delay:-4.84s" x="625.1" y="143.0" width="2.8" height="18.0" rx="1.4" fill="#FFC56B"/>
+<rect class="k" style="--c:#FFC56B;animation-delay:-4.84s" x="625.1" y="165.0" width="2.8" height="18.0" rx="1.4" fill="#FFC56B"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-4.84s" x="625.1" y="187.2" width="2.8" height="17.7" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FFC56B;animation-delay:-4.84s" x="625.1" y="209.0" width="2.8" height="18.0" rx="1.4" fill="#FFC56B"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-4.84s" x="625.1" y="234.3" width="2.8" height="11.3" rx="1.4" fill="#8B7CFF"/>
+<text x="662.5" y="272" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Jun</text>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-4.33s" x="688.1" y="147.5" width="2.8" height="9.0" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-4.33s" x="688.1" y="234.3" width="2.8" height="11.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-4.16s" x="709.1" y="191.5" width="2.8" height="9.0" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-3.99s" x="730.1" y="191.5" width="2.8" height="9.0" rx="1.4" fill="#8B7CFF"/>
+<text x="746.5" y="272" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Jul</text>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-3.65s" x="772.1" y="168.3" width="2.8" height="11.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-3.65s" x="772.1" y="187.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-3.65s" x="772.1" y="232.9" width="2.8" height="14.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-3.48s" x="793.1" y="102.3" width="2.8" height="11.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-3.48s" x="793.1" y="235.5" width="2.8" height="9.0" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-3.31s" x="814.1" y="125.5" width="2.8" height="9.0" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-3.31s" x="814.1" y="190.3" width="2.8" height="11.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-3.31s" x="814.1" y="209.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-3.31s" x="814.1" y="234.3" width="2.8" height="11.3" rx="1.4" fill="#8B7CFF"/>
+<text x="830.5" y="272" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Aug</text>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-3.14s" x="835.1" y="213.5" width="2.8" height="9.0" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-2.97s" x="856.1" y="103.5" width="2.8" height="9.0" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-2.97s" x="856.1" y="144.9" width="2.8" height="14.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#FFC56B;animation-delay:-2.97s" x="856.1" y="165.0" width="2.8" height="18.0" rx="1.4" fill="#FFC56B"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-2.97s" x="856.1" y="187.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-2.80s" x="877.1" y="213.5" width="2.8" height="9.0" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-2.63s" x="898.1" y="123.5" width="2.8" height="13.0" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-2.63s" x="898.1" y="146.3" width="2.8" height="11.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-2.63s" x="898.1" y="166.9" width="2.8" height="14.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-2.46s" x="919.1" y="103.5" width="2.8" height="9.0" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#FFC56B;animation-delay:-2.46s" x="919.1" y="143.0" width="2.8" height="18.0" rx="1.4" fill="#FFC56B"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-2.46s" x="919.1" y="165.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-2.46s" x="919.1" y="188.9" width="2.8" height="14.3" rx="1.4" fill="#8B7CFF"/>
+<text x="935.5" y="272" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Sep</text>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-2.29s" x="940.1" y="191.5" width="2.8" height="9.0" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-2.12s" x="961.1" y="125.5" width="2.8" height="9.0" rx="1.4" fill="#8B7CFF"/>
+<text x="1019.5" y="272" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Oct</text>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-1.61s" x="1024.1" y="143.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-1.61s" x="1024.1" y="165.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-1.61s" x="1024.1" y="212.3" width="2.8" height="11.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-1.61s" x="1024.1" y="232.3" width="2.8" height="15.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-1.44s" x="1045.1" y="99.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-1.44s" x="1045.1" y="124.3" width="2.8" height="11.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-1.44s" x="1045.1" y="144.9" width="2.8" height="14.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-1.44s" x="1045.1" y="166.3" width="2.8" height="15.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-1.27s" x="1066.1" y="122.3" width="2.8" height="15.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-1.27s" x="1066.1" y="143.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-1.27s" x="1066.1" y="166.3" width="2.8" height="15.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-1.10s" x="1087.1" y="125.5" width="2.8" height="9.0" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-1.10s" x="1087.1" y="143.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-1.10s" x="1087.1" y="165.5" width="2.8" height="17.0" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-1.10s" x="1087.1" y="188.3" width="2.8" height="15.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-1.10s" x="1087.1" y="234.3" width="2.8" height="11.3" rx="1.4" fill="#8B7CFF"/>
+<text x="1103.5" y="272" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Nov</text>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.93s" x="1108.1" y="143.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FFC56B;animation-delay:-0.93s" x="1108.1" y="165.0" width="2.8" height="18.0" rx="1.4" fill="#FFC56B"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.93s" x="1108.1" y="187.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.76s" x="1129.1" y="121.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-0.76s" x="1129.1" y="144.9" width="2.8" height="14.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-0.76s" x="1129.1" y="169.5" width="2.8" height="9.0" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-0.76s" x="1129.1" y="188.9" width="2.8" height="14.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.76s" x="1129.1" y="209.2" width="2.8" height="17.7" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FFC56B;animation-delay:-0.76s" x="1129.1" y="231.0" width="2.8" height="18.0" rx="1.4" fill="#FFC56B"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.59s" x="1150.1" y="121.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.59s" x="1150.1" y="143.2" width="2.8" height="17.7" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.59s" x="1150.1" y="165.2" width="2.8" height="17.7" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.59s" x="1150.1" y="187.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-0.59s" x="1150.1" y="212.3" width="2.8" height="11.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.59s" x="1150.1" y="231.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.42s" x="1171.1" y="99.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.42s" x="1171.1" y="121.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FFC56B;animation-delay:-0.42s" x="1171.1" y="143.0" width="2.8" height="18.0" rx="1.4" fill="#FFC56B"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.42s" x="1171.1" y="165.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FFC56B;animation-delay:-0.42s" x="1171.1" y="187.0" width="2.8" height="18.0" rx="1.4" fill="#FFC56B"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.42s" x="1171.1" y="209.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FFC56B;animation-delay:-0.42s" x="1171.1" y="231.0" width="2.8" height="18.0" rx="1.4" fill="#FFC56B"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.25s" x="1192.1" y="99.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FFC56B;animation-delay:-0.25s" x="1192.1" y="121.0" width="2.8" height="18.0" rx="1.4" fill="#FFC56B"/>
+<rect class="k" style="--c:#FFC56B;animation-delay:-0.25s" x="1192.1" y="143.0" width="2.8" height="18.0" rx="1.4" fill="#FFC56B"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-0.25s" x="1192.1" y="166.9" width="2.8" height="14.3" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#8B7CFF;animation-delay:-0.25s" x="1192.1" y="187.9" width="2.8" height="16.2" rx="1.4" fill="#8B7CFF"/>
+<rect class="k" style="--c:#FFC56B;animation-delay:-0.25s" x="1192.1" y="209.0" width="2.8" height="18.0" rx="1.4" fill="#FFC56B"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.25s" x="1192.1" y="231.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<text x="1208.5" y="272" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#7E7AA6">Dec</text>
+<rect class="k" style="--c:#FFC56B;animation-delay:-0.08s" x="1213.1" y="99.0" width="2.8" height="18.0" rx="1.4" fill="#FFC56B"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.08s" x="1213.1" y="121.2" width="2.8" height="17.7" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.08s" x="1213.1" y="143.2" width="2.8" height="17.7" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FF7AB6;animation-delay:-0.08s" x="1213.1" y="165.0" width="2.8" height="18.0" rx="1.4" fill="#FF7AB6"/>
+<rect class="k" style="--c:#FFC56B;animation-delay:-0.08s" x="1213.1" y="187.0" width="2.8" height="18.0" rx="1.4" fill="#FFC56B"/>
+<g class="cur"><rect x="52" y="92" width="60" height="164" fill="url(#atr)"/><line x1="112" x2="112" y1="90" y2="258" stroke="#FF7AB6" opacity=".8"/></g></svg>

@@ -1,7 +1,7 @@
 """Refresh the live parts of the profile from the GitHub API (run daily by .github/workflows/live.yml).
 
-- assets/stats-dark.svg     merged-PR count and number of upstream projects
-- assets/activity-dark.svg  last 12 months of contributions, drawn as a spike raster
+- assets/counters.svg  merged PRs, PRs in review, number of upstream projects (one source for all three)
+- assets/activity.svg  last 12 months of contributions, drawn as a spike raster
 - README.md                 <!-- live:start --> latest merges, <!-- open:start --> PRs in review
 
 Needs GH_TOKEN (the workflow passes github.token). Standard library only.
@@ -20,6 +20,7 @@ import urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
 import make_animations  # noqa: E402
 import make_assets  # noqa: E402
+import nocturne  # noqa: E402
 
 USER = os.environ.get("PROFILE_USER", "AxelNoun")
 ROOT = os.path.join(os.path.dirname(__file__), "..")
@@ -67,6 +68,7 @@ def md(s: str) -> str:
 def main() -> None:
     today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     readme = open(README, encoding="utf-8").read()
+    counts: dict[str, int] = {}  # counters.svg is redrawn only when every number was fetched in this run
 
     # ---- merged upstream PRs
     try:
@@ -74,10 +76,7 @@ def main() -> None:
         merged.sort(key=lambda i: i.get("closed_at") or "", reverse=True)
         repos = sorted({repo_of(i) for i in merged})
         print(f"merged: {len(merged)} PRs in {len(repos)} repos")
-        make_assets.STATS[0] = (str(len(merged)), "", "pull requests merged upstream", f"live count · updated {today}")
-        make_assets.STATS[1] = (str(len(repos)), "", "open-source projects", " · ".join(r.split("/")[1] for r in repos[:4]) + " · …")
-        with open(os.path.join(make_assets.OUT, "stats-dark.svg"), "w") as f:
-            f.write(make_assets.stats("dark"))
+        counts["merged"], counts["projects"] = len(merged), len(repos)
         lines = []
         for i in merged[:5]:
             date = (i.get("closed_at") or "")[:10]
@@ -91,6 +90,7 @@ def main() -> None:
         opened = search(f"is:pr author:{USER} is:open -user:{USER} archived:false")
         opened.sort(key=lambda i: i.get("updated_at") or "", reverse=True)
         print(f"open: {len(opened)}")
+        counts["open"] = len(opened)
         if opened:
             parts = [f"[{repo_of(i).split('/')[1]} #{i['number']}]({i['html_url']}) {md(i['title'])}" for i in opened[:8]]
             search_open = f"https://github.com/search?q=is%3Apr+author%3A{USER}+is%3Aopen+-user%3A{USER}&type=pullrequests"
@@ -102,6 +102,12 @@ def main() -> None:
     except Exception as e:
         print("open PRs: skipped:", e)
 
+    if len(counts) == 3:
+        with open(os.path.join(make_assets.OUT, "counters.svg"), "w", encoding="utf-8") as f:
+            f.write(nocturne.counters(counts["merged"], counts["open"], counts["projects"], today))
+    else:
+        print("counters: skipped, previous image kept")
+
     # ---- contribution calendar
     try:
         q = """query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{
@@ -109,8 +115,8 @@ def main() -> None:
         data = api("https://api.github.com/graphql", {"query": q, "variables": {"login": USER}})
         cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
         days = [{"date": d["date"], "count": d["contributionCount"]} for w in cal["weeks"] for d in w["contributionDays"]]
-        with open(os.path.join(make_assets.OUT, "activity-dark.svg"), "w") as f:
-            f.write(make_animations.activity("dark", days, cal["totalContributions"], today))
+        with open(os.path.join(make_assets.OUT, "activity.svg"), "w", encoding="utf-8") as f:
+            f.write(nocturne.activity(days, cal["totalContributions"], today))
         print(f"activity: {cal['totalContributions']} contributions")
     except Exception as e:
         print("activity: skipped:", e)

@@ -1,7 +1,7 @@
 name: live
 
-# Refreshes the live parts of the profile README every 2 hours: merged-PR count and project count
-# (assets/stats-dark.svg), the activity raster (assets/activity-dark.svg), the latest merges and
+# Refreshes the live parts of the profile README every 2 hours: merged PRs, PRs in review and project count
+# (assets/counters.svg), the activity raster (assets/activity.svg), the latest merges and
 # the PRs in review (README blocks "live" and "open"). Manual run: Actions tab > live > Run workflow.
 
 on:
