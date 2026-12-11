@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 262" width="630" height="262" role="img" aria-label="NeuroVis3D: Live diagnostics for SNNs trained with surrogate gradients: dead neurons, sparsity collapse and temporal gradient decay, via PyTorch hooks."><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C0B1F"/><stop offset="1" stop-color="#1C1548"/></linearGradient><linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B7CFF"/><stop offset=".55" stop-color="#FF7AB6"/><stop offset="1" stop-color="#FFC56B"/></linearGradient><filter id="bl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="60"/></filter><filter id="gl" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<style>.gh{opacity:.25;animation:gh 4s ease-in-out infinite}@keyframes gh{0%,100%{opacity:.2}40%{opacity:1}}.gx{stroke-width:1.8;stroke-linecap:round;stroke-dasharray:16;stroke-dashoffset:16;animation:gx 7s linear infinite}@keyframes gx{0%{stroke-dashoffset:16}6%{stroke-dashoffset:0}82%{stroke-dashoffset:0}88%,100%{stroke-dashoffset:16}}.gt{transform-box:fill-box;transform-origin:left center;animation:gt 6s ease-in-out infinite}@keyframes gt{0%{transform:scaleX(0)}30%,80%{transform:scaleX(1)}100%{transform:scaleX(0)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="cp"><rect x="0" y="0" width="630" height="262" rx="18"/></clipPath>
+<g clip-path="url(#cp)"><rect x="0" y="0" width="630" height="262" fill="url(#bg)"/>
+<circle class="" cx="540" cy="70" r="110" fill="#8B7CFF" opacity="0.3" filter="url(#bl)"/>
+</g>
+<rect x="0.5" y="0.5" width="629" height="261" rx="18" fill="none" stroke="#FFFFFF" stroke-opacity=".12"/>
+<text x="34" y="50" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" letter-spacing="2.4" fill="#A6A2C9">SPIKING NETWORKS · DIAGNOSTICS</text>
+<text x="33" y="96" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="35" font-weight="600" fill="#F3F1FF">NeuroVis3D</text>
+<text x="34" y="130" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" fill="#A6A2C9">Live diagnostics for SNNs trained with surrogate</text>
+<text x="34" y="154" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" fill="#A6A2C9">gradients: dead neurons, sparsity collapse and</text>
+<text x="34" y="178" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" fill="#A6A2C9">temporal gradient decay, via PyTorch hooks.</text>
+<rect x="34.0" y="208" width="73.2" height="32" rx="16" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".16"/>
+<text x="70.6" y="229" text-anchor="middle" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#F3F1FF">Python</text>
+<rect x="115.2" y="208" width="88.3" height="32" rx="16" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".16"/>
+<text x="159.4" y="229" text-anchor="middle" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#F3F1FF">snnTorch</text>
+<rect x="211.6" y="208" width="148.6" height="32" rx="16" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".16"/>
+<text x="285.9" y="229" text-anchor="middle" font-family="'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#F3F1FF">work in progress</text>
+<rect class="gh" x="488" y="36" width="17" height="17" rx="5" fill="#FFC56B" style="animation-delay:-1.66s"/>
+<rect class="gh" x="510" y="36" width="17" height="17" rx="5" fill="#FF7AB6" style="animation-delay:-3.84s"/>
+<rect class="gh" x="532" y="36" width="17" height="17" rx="5" fill="#FF7AB6" style="animation-delay:-0.70s"/>
+<rect class="gh" x="554" y="36" width="17" height="17" rx="5" fill="#FFC56B" style="animation-delay:-2.82s"/>
+<rect class="gh" x="576" y="36" width="17" height="17" rx="5" fill="#FFC56B" style="animation-delay:-1.11s"/>
+<rect class="gh" x="488" y="58" width="17" height="17" rx="5" fill="#8B7CFF" style="animation-delay:-1.00s"/>
+<rect class="gh" x="510" y="58" width="17" height="17" rx="5" fill="#FFC56B" style="animation-delay:-1.68s"/>
+<rect class="gh" x="532" y="58" width="17" height="17" rx="5" fill="#FFC56B" style="animation-delay:-3.21s"/>
+<rect class="gh" x="554" y="58" width="17" height="17" rx="5" fill="#FFC56B" style="animation-delay:-3.39s"/>
+<rect class="gh" x="576" y="58" width="17" height="17" rx="5" fill="#FFC56B" style="animation-delay:-1.61s"/>
+<rect class="gh" x="488" y="80" width="17" height="17" rx="5" fill="#FFC56B" style="animation-delay:-0.25s"/>
+<rect class="gh" x="510" y="80" width="17" height="17" rx="5" fill="#8B7CFF" style="animation-delay:-0.60s"/>
+<rect class="gh" x="532" y="80" width="17" height="17" rx="5" fill="#FFC56B" style="animation-delay:-2.13s"/>
+<rect class="gh" x="554" y="80" width="17" height="17" rx="5" fill="#FFC56B" style="animation-delay:-0.84s"/>
+<rect class="gh" x="576" y="80" width="17" height="17" rx="5" fill="#FFC56B" style="animation-delay:-0.49s"/>
+<rect class="gh" x="488" y="102" width="17" height="17" rx="5" fill="#FFC56B" style="animation-delay:-2.56s"/>
+<rect class="gh" x="510" y="102" width="17" height="17" rx="5" fill="#FF7AB6" style="animation-delay:-1.64s"/>
+<rect class="gh" x="532" y="102" width="17" height="17" rx="5" fill="#FFC56B" style="animation-delay:-3.76s"/>
+<rect class="gh" x="554" y="102" width="17" height="17" rx="5" fill="#FF7AB6" style="animation-delay:-2.56s"/>
+<rect class="gh" x="576" y="102" width="17" height="17" rx="5" fill="#FFC56B" style="animation-delay:-0.57s"/></svg>
