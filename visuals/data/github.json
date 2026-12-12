@@ -328,7 +328,7 @@
    "state": "MERGED",
    "draft": false,
    "merged": "2026-08-01",
-   "review": "APPROVED",
+   "review": "REVIEW_REQUIRED",
    "by_author": true
   },
   {
