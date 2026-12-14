@@ -45,11 +45,22 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 - `2026-12-12` **[fangwei123456/spikingjelly #846](https://github.com/fangwei123456/spikingjelly/pull/846)**: fix(torch2triton): use round-half-to-even and emit non-finite float constants
 - `2026-12-11` **[pytorch/executorch #26067](https://github.com/pytorch/executorch/pull/26067)**: Require the default dim order in the softmax and log_softmax argument check
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-12-13</sub>
+<sub>Refreshed daily by GitHub Actions · last run 2026-12-14</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (80):**
+
+- [spikeinterface #5040](https://github.com/SpikeInterface/spikeinterface/pull/5040) Add `is_categorical_` to every tree of GradientBoosting models on load
+- [spikeinterface #5047](https://github.com/SpikeInterface/spikeinterface/pull/5047) Search the whole chunk in `matched_filtering` peak detection
+- [universal-brain #32](https://github.com/facebookresearch/universal-brain/pull/32) Read exponent overrides such as 1e-3 as floats
+- [universal-brain #33](https://github.com/facebookresearch/universal-brain/pull/33) Warn when a device has no installed study
+- [universal-brain #30](https://github.com/facebookresearch/universal-brain/pull/30) Name the bad argument for an unknown device or an fMRI Raw
+- [universal-brain #29](https://github.com/facebookresearch/universal-brain/pull/29) Refresh the Processor cache of a rewritten recording
+- [universal-brain #26](https://github.com/facebookresearch/universal-brain/pull/26) Warn of channels without a position in Processor
+- [aqnwb #409](https://github.com/NeurodataWithoutBorders/aqnwb/pull/409) Fix createAttribute reading past the data when an attribute changes size
+
+[… and 72 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
