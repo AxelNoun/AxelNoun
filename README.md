@@ -45,11 +45,22 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 - `2026-12-12` **[fangwei123456/spikingjelly #846](https://github.com/fangwei123456/spikingjelly/pull/846)**: fix(torch2triton): use round-half-to-even and emit non-finite float constants
 - `2026-12-11` **[pytorch/executorch #26067](https://github.com/pytorch/executorch/pull/26067)**: Require the default dim order in the softmax and log_softmax argument check
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-12-14</sub>
+<sub>Refreshed daily by GitHub Actions · last run 2026-12-15</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (88):**
+
+- [spikingjelly #851](https://github.com/fangwei123456/spikingjelly/pull/851) fix(neuron): keep MPBN threshold folding exact under soft reset
+- [spikingjelly #855](https://github.com/fangwei123456/spikingjelly/pull/855) fix(profiler, op_counter): fix hook profiler crashes and let Lemaire strict mode accept Flatten
+- [spikingjelly #853](https://github.com/fangwei123456/spikingjelly/pull/853) fix(op_counter): divide NeuroMC conv MACs by groups, as the reference does
+- [spikingjelly #854](https://github.com/fangwei123456/spikingjelly/pull/854) fix(lynxi_exchange): honor non-zero v_reset and BatchNorm track_running_stats
+- [spikingjelly #852](https://github.com/fangwei123456/spikingjelly/pull/852) fix(neuron): validate sequence length in fixed-T neurons
+- [spikingjelly #850](https://github.com/fangwei123456/spikingjelly/pull/850) fix(neuron): stop ILC nodes from mutating their input sequence
+- [executorch #26122](https://github.com/pytorch/executorch/pull/26122) Propagate NaN in portable max_pool2d_with_indices
+- [executorch #26267](https://github.com/pytorch/executorch/pull/26267) Propagate NaN in portable pdist and cdist like eager
+
+[… and 80 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
