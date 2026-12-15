@@ -49,18 +49,7 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (88):**
-
-- [spikingjelly #851](https://github.com/fangwei123456/spikingjelly/pull/851) fix(neuron): keep MPBN threshold folding exact under soft reset
-- [spikingjelly #855](https://github.com/fangwei123456/spikingjelly/pull/855) fix(profiler, op_counter): fix hook profiler crashes and let Lemaire strict mode accept Flatten
-- [spikingjelly #853](https://github.com/fangwei123456/spikingjelly/pull/853) fix(op_counter): divide NeuroMC conv MACs by groups, as the reference does
-- [spikingjelly #854](https://github.com/fangwei123456/spikingjelly/pull/854) fix(lynxi_exchange): honor non-zero v_reset and BatchNorm track_running_stats
-- [spikingjelly #852](https://github.com/fangwei123456/spikingjelly/pull/852) fix(neuron): validate sequence length in fixed-T neurons
-- [spikingjelly #850](https://github.com/fangwei123456/spikingjelly/pull/850) fix(neuron): stop ILC nodes from mutating their input sequence
-- [executorch #26122](https://github.com/pytorch/executorch/pull/26122) Propagate NaN in portable max_pool2d_with_indices
-- [executorch #26267](https://github.com/pytorch/executorch/pull/26267) Propagate NaN in portable pdist and cdist like eager
-
-[… and 80 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
