@@ -39,17 +39,28 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-16` **[catalystneuro/neuroconv #2362](https://github.com/catalystneuro/neuroconv/pull/2362)**: Read multi-animal CSV files in `DeepLabCutInterface`
+- `2026-12-16` **[SpikeInterface/spikeinterface #5047](https://github.com/SpikeInterface/spikeinterface/pull/5047)**: Search the whole chunk in `matched_filtering` peak detection
 - `2026-12-16` **[fangwei123456/spikingjelly #851](https://github.com/fangwei123456/spikingjelly/pull/851)**: fix(neuron): keep MPBN threshold folding exact under soft reset
 - `2026-12-15` **[fangwei123456/spikingjelly #850](https://github.com/fangwei123456/spikingjelly/pull/850)**: fix(neuron): stop ILC nodes from mutating their input sequence
 - `2026-12-15` **[pytorch/executorch #26120](https://github.com/pytorch/executorch/pull/26120)**: Match eager for NaN in portable bucketize
-- `2026-12-15` **[SpikeInterface/spikeinterface #5029](https://github.com/SpikeInterface/spikeinterface/pull/5029)**: Fix correlogram order in `plot_potential_merges`
-- `2026-12-15` **[SpikeInterface/spikeinterface #5052](https://github.com/SpikeInterface/spikeinterface/pull/5052)**: Keep all init arguments in the kwargs of the Phy and Kilosort extractors
 
 <sub>Refreshed daily by GitHub Actions · last run 2026-12-16</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (119):**
+
+- [universal-brain #41](https://github.com/facebookresearch/universal-brain/pull/41) Let load_processor read fNIRS positions already in MNI305
+- [executorch #26822](https://github.com/pytorch/executorch/pull/26822) \[XNNPACK\] Support PReLU and 2D pooling on inputs that are not 4D
+- [executorch #26786](https://github.com/pytorch/executorch/pull/26786) Keep the state of each method separate in the Python Runtime
+- [executorch #26787](https://github.com/pytorch/executorch/pull/26787) Respect the dim order in executorch_prim::et_copy_index
+- [executorch #26788](https://github.com/pytorch/executorch/pull/26788) Report errors and accept half input in choose_qparams
+- [executorch #26789](https://github.com/pytorch/executorch/pull/26789) Read source in logical order in portable masked_scatter
+- [executorch #26790](https://github.com/pytorch/executorch/pull/26790) Support channels_last in portable max_pool2d_with_indices_backward
+- [executorch #26797](https://github.com/pytorch/executorch/pull/26797) \[XNNPACK\] Fuse batch norm into grouped transposed convolutions
+
+[… and 111 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
