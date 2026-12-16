@@ -405,7 +405,7 @@
    "state": "OPEN",
    "draft": false,
    "merged": null,
-   "review": "CHANGES_REQUESTED",
+   "review": "REVIEW_REQUIRED",
    "by_author": true
   },
   {

@@ -49,18 +49,7 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (99):**
-
-- [executorch #26755](https://github.com/pytorch/executorch/pull/26755) Accept channels_last tensors in portable full_like
-- [executorch #26754](https://github.com/pytorch/executorch/pull/26754) Round the scalar to the tensor dtype in portable comparisons
-- [executorch #26753](https://github.com/pytorch/executorch/pull/26753) Support channels_last and reject empty dims in portable replication_pad
-- [executorch #26752](https://github.com/pytorch/executorch/pull/26752) Accumulate portable mean in double
-- [executorch #26751](https://github.com/pytorch/executorch/pull/26751) Compute portable group_norm moments in two passes
-- [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) fix(kg_emb): port kg_emb to the 2.0 dataset pipeline
-- [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) fix(cache): make task fingerprints deterministic and collision-free
-- [executorch #26122](https://github.com/pytorch/executorch/pull/26122) Propagate NaN in portable max_pool2d_with_indices
-
-[… and 91 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
