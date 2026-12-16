@@ -49,7 +49,18 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (119):**
+
+- [executorch #26820](https://github.com/pytorch/executorch/pull/26820) Stay on the encoder frame until blank in RNN-T decoding
+- [executorch #26822](https://github.com/pytorch/executorch/pull/26822) \[XNNPACK\] Only partition PReLU and 2D pooling on 4D inputs
+- [executorch #26821](https://github.com/pytorch/executorch/pull/26821) \[XNNPACK\] Do not partition max.dim with an unsupported dim or keepdim
+- [executorch #26819](https://github.com/pytorch/executorch/pull/26819) Use the recorded strides when Inspector reads a tensor
+- [executorch #26818](https://github.com/pytorch/executorch/pull/26818) Keep inputs set with Module::set_input across executions
+- [executorch #26812](https://github.com/pytorch/executorch/pull/26812) \[XNNPACK\] Do not replace a cached weight that a loaded model uses
+- [executorch #26811](https://github.com/pytorch/executorch/pull/26811) Write back a buffer that is copied into another buffer
+- [executorch #26810](https://github.com/pytorch/executorch/pull/26810) \[XNNPACK\] Do not delegate ops with uint8, int16 or int32 activations
+
+[… and 111 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
