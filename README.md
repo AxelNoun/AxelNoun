@@ -39,17 +39,28 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
-- `2026-12-12` **[sunlabuiuc/PyHealth #1833](https://github.com/sunlabuiuc/PyHealth/pull/1833)**: Relax the MNE pin from ~=1.10.0 to >=1.10,<2
-- `2026-12-12` **[sunlabuiuc/PyHealth #1507](https://github.com/sunlabuiuc/PyHealth/pull/1507)**: Stop float error in split ratios from changing split sizes
-- `2026-12-12` **[fangwei123456/spikingjelly #847](https://github.com/fangwei123456/spikingjelly/pull/847)**: fix(ops): validate neuron parameters on every provider and match Triton surrogates exactly
-- `2026-12-12` **[fangwei123456/spikingjelly #846](https://github.com/fangwei123456/spikingjelly/pull/846)**: fix(torch2triton): use round-half-to-even and emit non-finite float constants
-- `2026-12-11` **[pytorch/executorch #26067](https://github.com/pytorch/executorch/pull/26067)**: Require the default dim order in the softmax and log_softmax argument check
+- `2026-12-16` **[fangwei123456/spikingjelly #851](https://github.com/fangwei123456/spikingjelly/pull/851)**: fix(neuron): keep MPBN threshold folding exact under soft reset
+- `2026-12-15` **[fangwei123456/spikingjelly #850](https://github.com/fangwei123456/spikingjelly/pull/850)**: fix(neuron): stop ILC nodes from mutating their input sequence
+- `2026-12-15` **[pytorch/executorch #26120](https://github.com/pytorch/executorch/pull/26120)**: Match eager for NaN in portable bucketize
+- `2026-12-15` **[SpikeInterface/spikeinterface #5029](https://github.com/SpikeInterface/spikeinterface/pull/5029)**: Fix correlogram order in `plot_potential_merges`
+- `2026-12-15` **[SpikeInterface/spikeinterface #5052](https://github.com/SpikeInterface/spikeinterface/pull/5052)**: Keep all init arguments in the kwargs of the Phy and Kilosort extractors
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-12-15</sub>
+<sub>Refreshed daily by GitHub Actions · last run 2026-12-16</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (99):**
+
+- [executorch #26755](https://github.com/pytorch/executorch/pull/26755) Accept channels_last tensors in portable full_like
+- [executorch #26754](https://github.com/pytorch/executorch/pull/26754) Round the scalar to the tensor dtype in portable comparisons
+- [executorch #26753](https://github.com/pytorch/executorch/pull/26753) Support channels_last and reject empty dims in portable replication_pad
+- [executorch #26752](https://github.com/pytorch/executorch/pull/26752) Accumulate portable mean in double
+- [executorch #26751](https://github.com/pytorch/executorch/pull/26751) Compute portable group_norm moments in two passes
+- [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) fix(kg_emb): port kg_emb to the 2.0 dataset pipeline
+- [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) fix(cache): make task fingerprints deterministic and collision-free
+- [executorch #26122](https://github.com/pytorch/executorch/pull/26122) Propagate NaN in portable max_pool2d_with_indices
+
+[… and 91 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
