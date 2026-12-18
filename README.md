@@ -49,18 +49,7 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (118):**
-
-- [universal-brain #41](https://github.com/facebookresearch/universal-brain/pull/41) Let load_processor read fNIRS positions already in MNI305
-- [executorch #26820](https://github.com/pytorch/executorch/pull/26820) Stay on the encoder frame until blank in RNN-T decoding
-- [executorch #26821](https://github.com/pytorch/executorch/pull/26821) \[XNNPACK\] Lower max.dim without indices to a static reduction
-- [executorch #26822](https://github.com/pytorch/executorch/pull/26822) \[XNNPACK\] Support PReLU and 2D pooling on inputs that are not 4D
-- [braindecode #1935](https://github.com/braindecode/braindecode/pull/1935) FIX Labram decoder mode: ignore ch_names and refuse patch_size > n_times at construction
-- [braindecode #1934](https://github.com/braindecode/braindecode/pull/1934) FIX NeuroRVQ, NeuroRVQTokenizer: read an inferred rate within 1e-6 Hz of an integer as that integer
-- [braindecode #1933](https://github.com/braindecode/braindecode/pull/1933) FIX PBT: keep the fixed class token in a non-persistent buffer so .to() moves it
-- [braindecode #1932](https://github.com/braindecode/braindecode/pull/1932) FIX MEGGPT.encode_tokens: average features only over the kept steps before lengths
-
-[… and 110 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
