@@ -49,18 +49,7 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (106):**
-
-- [NIR #204](https://github.com/neuromorphs/NIR/pull/204) fix: Account for groups in Conv1d and Conv2d input channels
-- [NIR #219](https://github.com/neuromorphs/NIR/pull/219) fix: read files that contain a single node
-- [NIR #210](https://github.com/neuromorphs/NIR/pull/210) fix: do not mutate the input dictionary in from_dict
-- [NIR #220](https://github.com/neuromorphs/NIR/pull/220) fix: treat 0-d array conv and pool arguments as scalars
-- [NIR #215](https://github.com/neuromorphs/NIR/pull/215) fix: skip None values when writing a graph to HDF5
-- [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) fix(cache): make task fingerprints deterministic and collision-free
-- [executorch #25970](https://github.com/pytorch/executorch/pull/25970) Fix quantize_arm for zero points far from the quantized range
-- [universal-brain #41](https://github.com/facebookresearch/universal-brain/pull/41) Let load_processor read fNIRS positions already in MNI305
-
-[… and 98 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
@@ -92,7 +81,7 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 <!-- merged:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.png">
-  <img alt="Timeline of the merge dates of the pull requests listed below, one row per project, June to November 2026." src="assets/merged-light.png" width="100%">
+  <img alt="Timeline of the merge dates of the pull requests listed below, one row per project, June to December 2026." src="assets/merged-light.png" width="100%">
 </picture>
 
 | Project | What I fixed or built | Maintainer's words |
@@ -112,6 +101,7 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 | [brian-team/brian2 #1861](https://github.com/brian-team/brian2/pull/1861) | ~80 ms `gc.collect()` per `Network.run()` skipped when the warning it served is disabled; regression test | "This makes perfect sense to me, and everything looks good." |
 | [brian-team/brian2 #1885](https://github.com/brian-team/brian2/pull/1885) | Developer guidelines refresh (scope I proposed in #1827/#1829) | "Thanks, LGTM!" |
 | [brian-team/brian2 #1896](https://github.com/brian-team/brian2/pull/1896) | Dangling pointer diagnosed in #1893: the random state now stores the Cython random-number buffers by value instead of the address of a buffer freed on refill, so `restore()` no longer reads freed memory; older stored states handled with a warning; test | "Thanks, LGTM!" |
+| [brian-team/brian2 #1891](https://github.com/brian-team/brian2/pull/1891) | Fix BinomialFunction sampling in generated code (Cython bias for p > 0.5, exact constants, underflow check) | merged |
 | [NeuralEnsemble/python-neo #1891](https://github.com/NeuralEnsemble/python-neo/pull/1891) | `CedRawIO` broken by sonpy ≥ 1.9.12 (three import layouts by version and platform); CED tests re-enabled; test extra fixed | "Looks great. Thanks." — added to the neo 0.14.6 author list |
 | [NeuralEnsemble/python-neo #1912](https://github.com/NeuralEnsemble/python-neo/pull/1912) | CI step stayed green when `git ls-remote` failed (exit status of `echo`); `pipefail`, emptiness check, error annotation; backed by log counts | approved by two maintainers |
 | [NeuralEnsemble/python-neo #1911](https://github.com/NeuralEnsemble/python-neo/pull/1911) | Python 3.9 dropped from a matrix that had failed weekly since February | approved |

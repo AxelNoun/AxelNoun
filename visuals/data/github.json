@@ -127,10 +127,10 @@
    "repo": "brian-team/brian2",
    "number": 1891,
    "title": "Fix BinomialFunction sampling in generated code (Cython bias for p > 0.5, exact constants, underflow check)",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": null,
-   "review": "REVIEW_REQUIRED",
+   "merged": "2026-12-18",
+   "review": "APPROVED",
    "by_author": true
   },
   {
