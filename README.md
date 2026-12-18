@@ -39,17 +39,28 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-18` **[fangwei123456/spikingjelly #853](https://github.com/fangwei123456/spikingjelly/pull/853)**: fix(op_counter): divide NeuroMC conv MACs by groups, as the reference does
+- `2026-12-18` **[fangwei123456/spikingjelly #854](https://github.com/fangwei123456/spikingjelly/pull/854)**: fix(lynxi_exchange): honor non-zero v_reset and BatchNorm track_running_stats
+- `2026-12-18` **[fangwei123456/spikingjelly #852](https://github.com/fangwei123456/spikingjelly/pull/852)**: fix(neuron): validate sequence length in fixed-T neurons
+- `2026-12-18` **[SpikeInterface/spikeinterface #5040](https://github.com/SpikeInterface/spikeinterface/pull/5040)**: Add `is_categorical_` to every tree of GradientBoosting models on load
 - `2026-12-17` **[catalystneuro/neuroconv #2399](https://github.com/catalystneuro/neuroconv/pull/2399)**: Select the electrodes of the right units in `add_sorting_to_nwbfile`
-- `2026-12-17` **[SpikeInterface/spikeinterface #4993](https://github.com/SpikeInterface/spikeinterface/pull/4993)**: Keep the requested channel order in `aggregate_channels`
-- `2026-12-17` **[SpikeInterface/spikeinterface #5027](https://github.com/SpikeInterface/spikeinterface/pull/5027)**: Build the pre-peeler sorting with one array per segment in `tridesclous2` and `lupin`
-- `2026-12-17` **[NeurodataWithoutBorders/pynwb #2292](https://github.com/NeurodataWithoutBorders/pynwb/pull/2292)**: Fix a zero-rate TimeSeries whose data length is not known
-- `2026-12-17` **[NeurodataWithoutBorders/pynwb #2294](https://github.com/NeurodataWithoutBorders/pynwb/pull/2294)**: Do not check 2D SpikeEventSeries data against the electrodes
 
 <sub>Refreshed daily by GitHub Actions · last run 2026-12-18</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [brian2 #1891](https://github.com/brian-team/brian2/pull/1891) (Cython Binomial sampler wrong for p > 0.5 and non-terminating on underflow), [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (114):**
+
+- [executorch #25970](https://github.com/pytorch/executorch/pull/25970) Fix quantize_arm for zero points far from the quantized range
+- [universal-brain #41](https://github.com/facebookresearch/universal-brain/pull/41) Let load_processor read fNIRS positions already in MNI305
+- [executorch #26820](https://github.com/pytorch/executorch/pull/26820) Stay on the encoder frame until blank in RNN-T decoding
+- [executorch #26821](https://github.com/pytorch/executorch/pull/26821) \[XNNPACK\] Lower max.dim without indices to a static reduction
+- [executorch #26822](https://github.com/pytorch/executorch/pull/26822) \[XNNPACK\] Support PReLU and 2D pooling on inputs that are not 4D
+- [braindecode #1935](https://github.com/braindecode/braindecode/pull/1935) FIX Labram decoder mode: ignore ch_names and refuse patch_size > n_times at construction
+- [braindecode #1934](https://github.com/braindecode/braindecode/pull/1934) FIX NeuroRVQ, NeuroRVQTokenizer: read an inferred rate within 1e-6 Hz of an integer as that integer
+- [braindecode #1933](https://github.com/braindecode/braindecode/pull/1933) FIX PBT: keep the fixed class token in a non-persistent buffer so .to() moves it
+
+[… and 106 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
