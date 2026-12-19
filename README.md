@@ -39,17 +39,28 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-19` **[fangwei123456/spikingjelly #869](https://github.com/fangwei123456/spikingjelly/pull/869)**: fix(model): pass fc_hw only to the OTTT VGG classifier and split SpikeDHS get_params
 - `2026-12-18` **[brian-team/brian2 #1891](https://github.com/brian-team/brian2/pull/1891)**: Fix BinomialFunction sampling in generated code (Cython bias for p > 0.5, exact constants, underflow check)
 - `2026-12-18` **[fangwei123456/spikingjelly #868](https://github.com/fangwei123456/spikingjelly/pull/868)**: fix(datasets): fix SpeechCommands weights, Bullying10k split order, NAV Gesture event loss and sub-dataset links
 - `2026-12-18` **[fangwei123456/spikingjelly #870](https://github.com/fangwei123456/spikingjelly/pull/870)**: fix(neuron): seed GatedLIFNode with Torch, support soft reset in SimpleLIFNode, and clean extra_repr
 - `2026-12-18` **[fangwei123456/spikingjelly #865](https://github.com/fangwei123456/spikingjelly/pull/865)**: fix(functional): let t_last_seq_to_ann_forward run random modules such as Dropout
-- `2026-12-18` **[fangwei123456/spikingjelly #872](https://github.com/fangwei123456/spikingjelly/pull/872)**: docs: note the TE GELU approximation in FP8 conversion and BatchNorm with temporal chunks
 
 <sub>Refreshed daily by GitHub Actions · last run 2026-12-19</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (104):**
+
+- [spikingjelly #866](https://github.com/fangwei123456/spikingjelly/pull/866) fix(neuron): reject state shape changes in stateful modules outside BaseNode
+- [NIR #219](https://github.com/neuromorphs/NIR/pull/219) fix: read files that contain a single node
+- [NIR #204](https://github.com/neuromorphs/NIR/pull/204) fix: Account for groups in Conv1d and Conv2d input channels
+- [NIR #210](https://github.com/neuromorphs/NIR/pull/210) fix: do not mutate the input dictionary in from_dict
+- [NIR #220](https://github.com/neuromorphs/NIR/pull/220) fix: treat 0-d array conv and pool arguments as scalars
+- [NIR #215](https://github.com/neuromorphs/NIR/pull/215) fix: skip None values when writing a graph to HDF5
+- [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) fix(cache): make task fingerprints deterministic and collision-free
+- [executorch #25970](https://github.com/pytorch/executorch/pull/25970) Fix quantize_arm for zero points far from the quantized range
+
+[… and 96 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
