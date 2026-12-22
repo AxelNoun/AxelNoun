@@ -47,22 +47,22 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 - `2026-12-19` **[fangwei123456/spikingjelly #875](https://github.com/fangwei123456/spikingjelly/pull/875)**: fix(ann2snn): follow nn.MultiheadAttention when attn_mask and is_causal are both given
 - `2026-12-19` **[fangwei123456/spikingjelly #871](https://github.com/fangwei123456/spikingjelly/pull/871)**: fix: small fixes in lava_exchange, Gaussian kernel shapes and ChannelShardBatchNorm momentum
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-12-21</sub>
+<sub>Refreshed daily by GitHub Actions · last run 2026-12-22</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (108):**
+**In review right now (109):**
 
-- [spikeinterface #5101](https://github.com/SpikeInterface/spikeinterface/pull/5101) Raise an error when labels are not in `unit_ids` in `NumpySorting.from_samples_and_labels`
-- [NIR #204](https://github.com/neuromorphs/NIR/pull/204) fix: Account for groups in Conv1d and Conv2d input channels
-- [NIR #215](https://github.com/neuromorphs/NIR/pull/215) fix: skip None values when writing a graph to HDF5
-- [NIR #220](https://github.com/neuromorphs/NIR/pull/220) fix: treat 0-d array conv and pool arguments as scalars
-- [NIR #210](https://github.com/neuromorphs/NIR/pull/210) fix: do not mutate the input dictionary in from_dict
-- [NIR #219](https://github.com/neuromorphs/NIR/pull/219) fix: read files that contain a single node
-- [spikeinterface #5104](https://github.com/SpikeInterface/spikeinterface/pull/5104) Fix the dict format of `merges` and `splits` in a curation loaded from JSON
-- [spikeinterface #5103](https://github.com/SpikeInterface/spikeinterface/pull/5103) Fix `compute_motion` and `correct_motion` with `select_kwargs`
+- [executorch #27164](https://github.com/pytorch/executorch/pull/27164) Resolve the conj and neg bits of constants before emitting them
+- [executorch #26822](https://github.com/pytorch/executorch/pull/26822) \[XNNPACK\] Support PReLU and 2D pooling on inputs that are not 4D
+- [executorch #25911](https://github.com/pytorch/executorch/pull/25911) Add ne, sym_and and sym_or prim ops for symbolic comparisons
+- [braindecode #1935](https://github.com/braindecode/braindecode/pull/1935) FIX Labram decoder mode: ignore ch_names and refuse patch_size > n_times at construction
+- [braindecode #1934](https://github.com/braindecode/braindecode/pull/1934) FIX NeuroRVQ, NeuroRVQTokenizer: read an inferred rate within 1e-6 Hz of an integer as that integer
+- [braindecode #1933](https://github.com/braindecode/braindecode/pull/1933) FIX PBT: keep the fixed class token in a non-persistent buffer so .to() moves it
+- [braindecode #1932](https://github.com/braindecode/braindecode/pull/1932) FIX MEGGPT.encode_tokens: average features only over the kept steps before lengths
+- [braindecode #1931](https://github.com/braindecode/braindecode/pull/1931) FIX EEGDINO: refuse more input channels than n_channel_embeddings
 
-[… and 100 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+[… and 101 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
