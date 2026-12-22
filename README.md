@@ -41,17 +41,28 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
-- `2026-12-21` **[pytorch/executorch #26751](https://github.com/pytorch/executorch/pull/26751)**: Compute portable group_norm moments in two passes
-- `2026-12-20` **[fangwei123456/spikingjelly #874](https://github.com/fangwei123456/spikingjelly/pull/874)**: fix(ann2snn): convert indexed MultiheadAttention outputs and restart single-step SDPA accumulation
-- `2026-12-19` **[fangwei123456/spikingjelly #855](https://github.com/fangwei123456/spikingjelly/pull/855)**: fix(profiler, op_counter): fix hook profiler crashes and let Lemaire strict mode accept Flatten
-- `2026-12-19` **[fangwei123456/spikingjelly #875](https://github.com/fangwei123456/spikingjelly/pull/875)**: fix(ann2snn): follow nn.MultiheadAttention when attn_mask and is_causal are both given
-- `2026-12-19` **[fangwei123456/spikingjelly #871](https://github.com/fangwei123456/spikingjelly/pull/871)**: fix: small fixes in lava_exchange, Gaussian kernel shapes and ChannelShardBatchNorm momentum
+- `2026-12-22` **[SpikeInterface/spikeinterface #5103](https://github.com/SpikeInterface/spikeinterface/pull/5103)**: Fix `compute_motion` and `correct_motion` with `select_kwargs`
+- `2026-12-22` **[SpikeInterface/spikeinterface #5098](https://github.com/SpikeInterface/spikeinterface/pull/5098)**: Fix `SortingAnalyzer.compute` when an extension class is unknown
+- `2026-12-22` **[SpikeInterface/spikeinterface #5102](https://github.com/SpikeInterface/spikeinterface/pull/5102)**: Use templates in uV in `estimate_sparsity`
+- `2026-12-22` **[braindecode/braindecode #1935](https://github.com/braindecode/braindecode/pull/1935)**: FIX Labram decoder mode: ignore ch_names and refuse patch_size > n_times at construction
+- `2026-12-22` **[braindecode/braindecode #1934](https://github.com/braindecode/braindecode/pull/1934)**: FIX NeuroRVQ, NeuroRVQTokenizer: read an inferred rate within 1e-6 Hz of an integer as that integer
 
 <sub>Refreshed daily by GitHub Actions · last run 2026-12-22</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (105):**
+
+- [executorch #26822](https://github.com/pytorch/executorch/pull/26822) \[XNNPACK\] Support PReLU and 2D pooling on inputs that are not 4D
+- [executorch #25970](https://github.com/pytorch/executorch/pull/25970) Fix quantize_arm for zero points far from the quantized range
+- [executorch #26821](https://github.com/pytorch/executorch/pull/26821) \[XNNPACK\] Lower max.dim without indices to a static reduction
+- [spikeinterface #5100](https://github.com/SpikeInterface/spikeinterface/pull/5100) Docs: fix the examples for preprocessing and sorting by channel group
+- [executorch #27164](https://github.com/pytorch/executorch/pull/27164) Resolve the conj and neg bits of constants before emitting them
+- [executorch #27169](https://github.com/pytorch/executorch/pull/27169) Do not fuse a quantized cat that has other users
+- [executorch #27172](https://github.com/pytorch/executorch/pull/27172) Keep the sign of a -0.0 scalar in the serialized program
+- [executorch #27178](https://github.com/pytorch/executorch/pull/27178) Do not elide views of cond outputs
+
+[… and 97 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
