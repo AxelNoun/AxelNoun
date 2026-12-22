@@ -1,4 +1,4 @@
-"""Nocturne art direction: every SVG image of the profile README.
+"""Archive art direction (charcoal, hairlines, luminous wireframes): every SVG image of the profile README.
 
 Reads:   project cards from make_assets.CARDS; live numbers are passed in by tools/live.py.
 Writes:  assets/{hero,triptych,divider,footer}.svg, assets/card-<slug>.svg, assets/tag-<name>.svg,
@@ -20,13 +20,15 @@ from make_assets import CARDS, OUT
 # ------------------------------------------------------------------ parameters
 SEED = 7                 # one seed: every drawing is identical from one run to the next
 W = 1280                 # canvas width shared by the full-width images
-C = dict(bg0="#0C0B1F", bg1="#1C1548", fg="#F3F1FF", muted="#A6A2C9", faint="#7E7AA6",
-         v="#8B7CFF", p="#FF7AB6", a="#FFC56B")
-SANS = "'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
-MONO = "ui-monospace,SFMono-Regular,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace"
+C = dict(bg0="#151617", bg1="#242524", fg="#F2F2EE", muted="#A2A39E", faint="#7D7E7A",
+         v="#8EC3E6", p="#CFCFCA", a="#E8C27E")
+SANS = "Inter,'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
+SERIF = "Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif"
+MONO = "'JetBrains Mono',ui-monospace,SFMono-Regular,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace"
 
 NAME = "Axel Coiffard-Donaty"
-KICKER = "MACHINE LEARNING ENGINEER"
+KICKER = "SELF-TAUGHT · INDEPENDENT RESEARCH"
+ARCHIVE = "AXN · VOL. I CONSCIOUSNESS · VOL. II SPIKING NETWORKS · VOL. III OPEN TOOLS"
 TAGLINE = "I find the bugs that don’t crash."
 ROTATING = [             # shown one after the other under the tagline
     "Spiking neural networks · Brian2 · SpikingJelly · snnTorch",
@@ -65,9 +67,9 @@ def panel(uid: str, x: float, y: float, w: float, h: float, blobs: list[tuple] =
     o = [f'<clipPath id="{uid}"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}"/></clipPath>',
          f'<g clip-path="url(#{uid})"><rect x="{x}" y="{y}" width="{w}" height="{h}" fill="url(#bg)"/>']
     for cx, cy, rad, col, op, cls in blobs:
-        o.append(f'<circle class="{cls}" cx="{cx}" cy="{cy}" r="{rad}" fill="{col}" opacity="{op}" filter="url(#bl)"/>')
+        o.append(f'<circle class="{cls}" cx="{cx}" cy="{cy}" r="{rad}" fill="#FFFFFF" opacity="{op*.32:.3f}" filter="url(#bl)"/>')
     o.append('</g>')
-    o.append(f'<rect x="{x+.5}" y="{y+.5}" width="{w-1}" height="{h-1}" rx="{r}" fill="none" stroke="#FFFFFF" stroke-opacity=".12"/>')
+    o.append(f'<rect x="{x+.5}" y="{y+.5}" width="{w-1}" height="{h-1}" rx="{r}" fill="none" stroke="#FFFFFF" stroke-opacity=".08"/>')
     return o
 
 
@@ -115,7 +117,8 @@ def network(rng: random.Random, xs: list[tuple], y0: float, y1: float, routes: i
     o += halos
     for layer in layers:
         for x, y in layer:
-            o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="8.5" fill="{C["bg1"]}" stroke="url(#g1)" stroke-width="1.6"/>')
+            o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="7" fill="{C["bg0"]}" stroke="{C["fg"]}" stroke-opacity=".55" stroke-width="1.1"/>')
+            o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="1.8" fill="{C["fg"]}"/>')
     return o
 
 
@@ -139,23 +142,44 @@ def pill_width(text: str, size: float, pad: float) -> float:
 
 
 # ======================================================================== hero
+def orbits(cx: float, cy: float, rng: random.Random) -> list[str]:
+    """Thin rotating ellipses with a lit satellite each: the archive motif around the network."""
+    o = []
+    for k, (rx, ry, rot, dur, dash) in enumerate([(250, 92, -18, 60, ""), (215, 150, 24, 80, ""), (285, 60, 6, 46, "3 9")]):
+        o.append(f'<g class="orb" style="transform-origin:{cx}px {cy}px;animation-duration:{dur}s;animation-direction:{"reverse" if k % 2 else "normal"}">'
+                 f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" transform="rotate({rot} {cx} {cy})" fill="none" stroke="#FFFFFF" '
+                 f'stroke-opacity="{.18 if k == 1 else .1}" stroke-dasharray="{dash}"/>')
+        a = rng.uniform(0, 2 * math.pi)
+        px = cx + rx * math.cos(a) * math.cos(math.radians(rot)) - ry * math.sin(a) * math.sin(math.radians(rot))
+        py = cy + rx * math.cos(a) * math.sin(math.radians(rot)) + ry * math.sin(a) * math.cos(math.radians(rot))
+        o.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="2.6" fill="{C["fg"]}" filter="url(#gl)"/></g>')
+    return o
+
+
 def hero() -> str:
-    rng, H = random.Random(SEED), 420
+    rng, H = random.Random(SEED), 440
     cyc = ROTATE_SLOT * len(ROTATING)
     on = ROTATE_SLOT / cyc * 100
     o = [defs(), f"<style>{DRIFT}.pd{{animation:pd 2.4s ease-in-out infinite}}@keyframes pd{{0%,100%{{opacity:.35}}50%{{opacity:1}}}}"
+                 f".orb{{animation:orb 60s linear infinite}}@keyframes orb{{to{{transform:rotate(360deg)}}}}"
                  f".r{{opacity:0;animation:r {cyc:.1f}s linear infinite}}@keyframes r{{0%{{opacity:0}}3%{{opacity:1}}{on-3:.1f}%{{opacity:1}}{on:.1f}%{{opacity:0}}100%{{opacity:0}}}}{RM}</style>"]
-    o += panel("cp", 0, 0, W, H, [(980, 90, 170, C["v"], .34, "b1"), (1180, 340, 150, C["p"], .22, "b2"), (120, 440, 140, C["v"], .16, "b1")])
-    o.append(f'<text x="72" y="92" font-family="{SANS}" font-size="15" letter-spacing="3.4" fill="{C["muted"]}">{KICKER}</text>')
-    o.append(f'<text x="69" y="168" font-family="{SANS}" font-size="66" font-weight="300" fill="{C["fg"]}">{NAME}</text>')
-    o.append(f'<text x="72" y="226" font-family="{SANS}" font-size="33" font-weight="600" fill="url(#g1)">{TAGLINE}</text>')
+    o += panel("cp", 0, 0, W, H, [(1020, 210, 210, C["fg"], .5, "b1"), (160, 470, 150, C["fg"], .25, "b2")])
+    o.append(f'<line x1="72" x2="{W-72}" y1="58" y2="58" stroke="#FFFFFF" stroke-opacity=".08"/>')
+    o.append(f'<text x="72" y="42" font-family="{MONO}" font-size="12.5" letter-spacing="1.5" fill="{C["muted"]}">{esc(ARCHIVE)}</text>')
+    o.append(f'<text x="{W-72}" y="42" text-anchor="end" font-family="{MONO}" font-size="12.5" letter-spacing="1.5" fill="{C["muted"]}">github.com/AxelNoun</text>')
+    o.append(f'<text x="72" y="108" font-family="{MONO}" font-size="13.5" letter-spacing="3" fill="{C["v"]}">{KICKER}</text>')
+    o.append(f'<text x="70" y="172" font-family="{SANS}" font-size="44" font-weight="200" letter-spacing="9" fill="{C["fg"]}">{NAME.upper()}</text>')
+    o.append(f'<text x="72" y="226" font-family="{SERIF}" font-size="31" font-style="italic" fill="{C["fg"]}">{TAGLINE}</text>')
     for i, line in enumerate(ROTATING):
-        o.append(f'<text class="r" style="animation-delay:{i*ROTATE_SLOT:.1f}s" x="72" y="272" font-family="{SANS}" font-size="21" fill="{C["fg"]}" fill-opacity=".86">{esc(line)}</text>')
-    pw = pill_width(OPEN_TO, 17, 22) + 22
-    o.append(f'<rect x="72" y="314" width="{pw:.0f}" height="44" rx="22" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".16"/>')
-    o.append(f'<circle class="pd" cx="97" cy="336" r="5" fill="{C["a"]}" filter="url(#gl)"/>')
-    o.append(f'<text x="114" y="342" font-family="{SANS}" font-size="17" fill="{C["fg"]}">{esc(OPEN_TO)}</text>')
-    o += network(rng, [(820, 3), (945, 4), (1070, 4), (1195, 3)], 70, 350, 7)
+        o.append(f'<text class="r" style="animation-delay:{i*ROTATE_SLOT:.1f}s" x="72" y="270" font-family="{SANS}" font-size="19" font-weight="300" fill="{C["p"]}">{esc(line)}</text>')
+    pw = pill_width(OPEN_TO, 16, 22) + 22
+    o.append(f'<rect x="72" y="318" width="{pw:.0f}" height="42" rx="6" fill="{C["bg0"]}" fill-opacity=".6" stroke="#FFFFFF" stroke-opacity=".32"/>')
+    o.append(f'<circle class="pd" cx="96" cy="339" r="4.5" fill="{C["a"]}" filter="url(#gl)"/>')
+    o.append(f'<text x="112" y="345" font-family="{SANS}" font-size="16" fill="{C["fg"]}">{esc(OPEN_TO)}</text>')
+    o.append(f'<line x1="72" x2="{W-72}" y1="{H-40}" y2="{H-40}" stroke="#FFFFFF" stroke-opacity=".08"/>')
+    o.append(f'<text x="72" y="{H-16}" font-family="{MONO}" font-size="12.5" letter-spacing="1" fill="{C["faint"]}">Now: an open spiking model to test whether consciousness starts in the brainstem or the cortex</text>')
+    o += orbits(1030, 214, random.Random(SEED + 9))
+    o += network(rng, [(870, 3), (980, 4), (1090, 4), (1200, 3)], 84, 344, 7)
     return svg(W, H, f"{NAME}. {KICKER.capitalize()}. {TAGLINE} {' / '.join(ROTATING)}. {OPEN_TO}.", o)
 
 
@@ -209,10 +233,10 @@ def tag(text: str, hot: bool) -> str:
     w = math.ceil(pill_width(text, 17, 24))
     o = [defs()]
     if hot:
-        o.append(f'<rect x=".75" y=".75" width="{w-1.5}" height="44.5" rx="22.25" fill="url(#g1)"/>')
+        o.append(f'<rect x=".75" y=".75" width="{w-1.5}" height="44.5" rx="6" fill="{C["fg"]}"/>')
     else:
-        o.append(f'<rect x=".75" y=".75" width="{w-1.5}" height="44.5" rx="22.25" fill="{C["bg1"]}" stroke="url(#g1)" stroke-width="1.5"/>')
-    o.append(f'<text x="{w/2:.1f}" y="29" text-anchor="middle" font-family="{SANS}" font-size="17" font-weight="{600 if hot else 400}" fill="{C["bg0"] if hot else C["fg"]}">{esc(text)}</text>')
+        o.append(f'<rect x=".75" y=".75" width="{w-1.5}" height="44.5" rx="6" fill="{C["bg0"]}" stroke="#FFFFFF" stroke-opacity=".32" stroke-width="1.2"/>')
+    o.append(f'<text x="{w/2:.1f}" y="29" text-anchor="middle" font-family="{SANS}" font-size="17" font-weight="{500 if hot else 400}" fill="{C["bg0"] if hot else C["fg"]}">{esc(text)}</text>')
     return svg(w, 46, text, o)
 
 
@@ -290,7 +314,7 @@ def triptych() -> str:
 # ===================================================================== divider
 def divider() -> str:
     H = 36
-    o = [defs(), f'<rect x="0" y="17.25" width="{W}" height="1.5" fill="url(#g1)" opacity=".55"/>',
+    o = [defs(), f'<rect x="0" y="17.5" width="{W}" height="1" fill="#FFFFFF" opacity=".18"/>',
          f'<circle cy="18" r="4" fill="{C["fg"]}" filter="url(#gl)"><animate attributeName="cx" from="-10" to="{W+10}" dur="6s" repeatCount="indefinite"/></circle>']
     return svg(W, H, "", o)
 
@@ -391,7 +415,7 @@ def footer() -> str:
     o = [defs(), f"<style>{DRIFT}{RM}</style>"]
     o += panel("cp", 0, 0, W, H, [(1040, 60, 160, C["p"], .22, "b2"), (240, 260, 150, C["v"], .22, "b1")])
     o.append(f'<text x="70" y="112" font-family="{SANS}" font-size="52" font-weight="300" fill="{C["fg"]}">Thanks for reading.</text>')
-    o.append(f'<text x="72" y="160" font-family="{SANS}" font-size="22" font-weight="600" fill="url(#g1)">Let’s build things that compute only when something happens.</text>')
+    o.append(f'<text x="72" y="160" font-family="{SERIF}" font-size="26" font-style="italic" fill="{C["p"]}">Let’s build things that compute only when something happens.</text>')
     o += network(rng, [(880, 2), (990, 3), (1100, 3), (1210, 2)], 40, 210, 5)
     return svg(W, H, "Thanks for reading. Let’s build things that compute only when something happens.", o)
 
