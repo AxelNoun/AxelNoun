@@ -362,7 +362,15 @@ def card(cd: dict) -> str:
         o.append(f'<rect x="{x:.1f}" y="208" width="{w:.1f}" height="32" rx="16" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".16"/>')
         o.append(f'<text x="{x+w/2:.1f}" y="229" text-anchor="middle" font-family="{SANS}" font-size="14.5" fill="{C["fg"]}">{esc(chip)}</text>')
         x += w + 8
-    o += glyph(cd["glyph"], 540, 78, rng)
+    plate = os.path.join(os.path.dirname(OUT), "assets", "plates", f'{cd["slug"]}.jpg')
+    if os.path.exists(plate):                          # a net-sculpture plate rendered by AXN Studio
+        import base64
+        b64 = base64.b64encode(open(plate, "rb").read()).decode()
+        o.append(f'<clipPath id="pc"><rect x="452" y="14" width="164" height="164" rx="10"/></clipPath>'
+                 f'<image clip-path="url(#pc)" x="452" y="14" width="164" height="164" href="data:image/jpeg;base64,{b64}"/>'
+                 f'<rect x="452.5" y="14.5" width="163" height="163" rx="10" fill="none" stroke="#FFFFFF" stroke-opacity=".12"/>')
+    else:
+        o += glyph(cd["glyph"], 540, 78, rng)
     return svg(CW, H, f'{cd["title"]}: {" ".join(cd["desc"])}', o)
 
 

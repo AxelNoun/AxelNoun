@@ -18,7 +18,7 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 
 Right now I'm chasing the question I can't put down: does the *feeling* of being conscious start in the brainstem or in the cortex? I'm building open spiking models of both theories to see exactly where they disagree, and I post every step on [X](https://x.com/AxelNoun).
 
-<p align="center"><img src="assets/triptych.svg" width="100%" alt="Animated: a Neuropixels probe records spikes; a neuromorphic chip wakes only on spike events; a mixture-of-experts router sends tokens to experts."></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/plate-neuro-dark.webp"><img src="assets/plate-neuro-light.webp" width="32%" alt="Vol. I, neuroscience: listening to neurons. A brain sculpted in a fine wire net, circled by beaded orbits."></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/plate-neuromorphic-dark.webp"><img src="assets/plate-neuromorphic-light.webp" width="32%" alt="Vol. II, neuromorphic: compute only on events. Stacked wave-shaped layers in a fine wire net."></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/plate-ai-dark.webp"><img src="assets/plate-ai-light.webp" width="32%" alt="Vol. III, AI: route tokens, sort by expert. A knot sculpted in a fine wire net."></picture></p>
 <p align="center"><sub>Where my work sits: recording brains, chips that compute on events, and models that only activate what they need.</sub></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
@@ -191,4 +191,4 @@ Based in France (CET). French native, English for written work. Long term, I wan
 
 The fastest way to reach me is [email](mailto:axel.cffrd.dnty@icloud.com). I'm glad to start with a written exchange or a short trial task on your codebase.
 
-<p align="center"><img src="assets/footer.svg" width="100%" alt="Thanks for reading. Let's build things that compute only when something happens."></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.webp"><img src="assets/footer-light.webp" width="100%" alt="Thanks for reading. Let’s build things that compute only when something happens."></picture></p>
