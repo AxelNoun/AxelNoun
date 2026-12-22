@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp"><img src="assets/hero-light.webp" width="100%" alt="Axel Coiffard-Donaty. Self-taught, independent research. I find the bugs that don't crash. Spiking neural networks, on-device inference, computational neuroscience. Open to full-time roles and contracts."></picture></p>
+<p align="center"><picture><img src="assets/hero-dark.webp" width="100%" alt="Axel Coiffard-Donaty. Self-taught, independent research. I find the bugs that don't crash. Spiking neural networks, on-device inference, computational neuroscience. Open to full-time roles and contracts."></picture></p>
 
 <p align="center"><a href="https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Amerged+-user%3AAxelNoun&type=pullrequests"><img src="assets/counters.svg" width="100%" alt="Pull requests merged upstream, pull requests in review, open-source projects, and Qwen3.5 decode from 73 to 80 tok/s in ExecuTorch. Counts refreshed by GitHub Actions."></a></p>
 
@@ -18,7 +18,7 @@ I'm self-taught: oncology, then bioinformatics, then AI for proteins, and now ne
 
 Right now I'm chasing the question I can't put down: does the *feeling* of being conscious start in the brainstem or in the cortex? I'm building open spiking models of both theories to see exactly where they disagree, and I post every step on [X](https://x.com/AxelNoun).
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/plate-neuro-dark.webp"><img src="assets/plate-neuro-light.webp" width="32%" alt="Vol. I, neuroscience: listening to neurons. A brain sculpted in a fine wire net, circled by beaded orbits."></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/plate-neuromorphic-dark.webp"><img src="assets/plate-neuromorphic-light.webp" width="32%" alt="Vol. II, neuromorphic: compute only on events. Stacked wave-shaped layers in a fine wire net."></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/plate-ai-dark.webp"><img src="assets/plate-ai-light.webp" width="32%" alt="Vol. III, AI: route tokens, sort by expert. A knot sculpted in a fine wire net."></picture></p>
+<p align="center"><picture><img src="assets/plate-neuro-dark.webp" width="32%" alt="Vol. I, neuroscience: listening to neurons. A brain sculpted in a fine wire net, circled by beaded orbits."></picture>&nbsp;<picture><img src="assets/plate-neuromorphic-dark.webp" width="32%" alt="Vol. II, neuromorphic: compute only on events. Stacked wave-shaped layers in a fine wire net."></picture>&nbsp;<picture><img src="assets/plate-ai-dark.webp" width="32%" alt="Vol. III, AI: route tokens, sort by expert. A knot sculpted in a fine wire net."></picture></p>
 <p align="center"><sub>Where my work sits: recording brains, chips that compute on events, and models that only activate what they need.</sub></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
@@ -191,4 +191,4 @@ Based in France (CET). French native, English for written work. Long term, I wan
 
 The fastest way to reach me is [email](mailto:axel.cffrd.dnty@icloud.com). I'm glad to start with a written exchange or a short trial task on your codebase.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.webp"><img src="assets/footer-light.webp" width="100%" alt="Thanks for reading. Let’s build things that compute only when something happens."></picture></p>
+<p align="center"><picture><img src="assets/footer-dark.webp" width="100%" alt="Thanks for reading. Let’s build things that compute only when something happens."></picture></p>
