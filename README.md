@@ -51,18 +51,7 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (109):**
-
-- [executorch #27164](https://github.com/pytorch/executorch/pull/27164) Resolve the conj and neg bits of constants before emitting them
-- [executorch #26822](https://github.com/pytorch/executorch/pull/26822) \[XNNPACK\] Support PReLU and 2D pooling on inputs that are not 4D
-- [executorch #25911](https://github.com/pytorch/executorch/pull/25911) Add ne, sym_and and sym_or prim ops for symbolic comparisons
-- [braindecode #1935](https://github.com/braindecode/braindecode/pull/1935) FIX Labram decoder mode: ignore ch_names and refuse patch_size > n_times at construction
-- [braindecode #1934](https://github.com/braindecode/braindecode/pull/1934) FIX NeuroRVQ, NeuroRVQTokenizer: read an inferred rate within 1e-6 Hz of an integer as that integer
-- [braindecode #1933](https://github.com/braindecode/braindecode/pull/1933) FIX PBT: keep the fixed class token in a non-persistent buffer so .to() moves it
-- [braindecode #1932](https://github.com/braindecode/braindecode/pull/1932) FIX MEGGPT.encode_tokens: average features only over the kept steps before lengths
-- [braindecode #1931](https://github.com/braindecode/braindecode/pull/1931) FIX EEGDINO: refuse more input channels than n_channel_embeddings
-
-[… and 101 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
