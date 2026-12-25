@@ -51,18 +51,7 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (108):**
-
-- [pycrostates #311](https://github.com/vferat/pycrostates/pull/311) Fix memory usage and short histories in excess_entropy_rate
-- [pycrostates #312](https://github.com/vferat/pycrostates/pull/312) Fix bias of the (partial) auto-information with unlabeled samples
-- [pycrostates #313](https://github.com/vferat/pycrostates/pull/313) Reject duplicated cluster names and deprecate norm_gfp
-- [brainprep #72](https://github.com/brainprepdesk/brainprep/pull/72) brainprep/workflow/sbm: apply euler_threshold in group-level SBM
-- [brainprep #71](https://github.com/brainprepdesk/brainprep/pull/71) brainprep/interfaces/qualcheck: fix mask inversion in maskdiff
-- [brainprep #70](https://github.com/brainprepdesk/brainprep/pull/70) brainprep/interfaces/qualcheck: correlate the subject image in meancorr
-- [vbi #104](https://github.com/ins-amu/vbi/pull/104) Restore local excitation of the inhibitory population in Wong-Wang
-- [vbi #103](https://github.com/ins-amu/vbi/pull/103) Sum firing rates in the Jansen-Rit coupling (Numba and CuPy)
-
-[… and 100 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
