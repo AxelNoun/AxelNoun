@@ -41,17 +41,28 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-25` **[fangwei123456/spikingjelly #904](https://github.com/fangwei123456/spikingjelly/pull/904)**: fix(neuron): skip the voltage buffer in explicit-precision IF and PLIF
+- `2026-12-25` **[kmheckel/spyx #86](https://github.com/kmheckel/spyx/pull/86)**: fix(nir): export conv dilation, groups and strided SAME padding
+- `2026-12-25` **[kmheckel/spyx #84](https://github.com/kmheckel/spyx/pull/84)**: fix(data): angle_code never fires its last channel below max_val
+- `2026-12-25` **[kmheckel/spyx #83](https://github.com/kmheckel/spyx/pull/83)**: fix(nir): raise instead of skipping layers to_nir cannot export
 - `2026-12-23` **[INM-6/microcircuit-PD14-model #111](https://github.com/INM-6/microcircuit-PD14-model/pull/111)**: Describe how thalamocortical inputs scale in the model description
-- `2026-12-23` **[fangwei123456/spikingjelly #891](https://github.com/fangwei123456/spikingjelly/pull/891)**: fix(datasets): report sub-dataset copies and warn before NAV Gesture rebuilds
-- `2026-12-23` **[fangwei123456/spikingjelly #890](https://github.com/fangwei123456/spikingjelly/pull/890)**: fix(model): reject fc_hw with the full OTTT VGG classifier
-- `2026-12-23` **[pytorch/executorch #26821](https://github.com/pytorch/executorch/pull/26821)**: \[XNNPACK\] Lower max.dim without indices to a static reduction
-- `2026-12-23` **[pytorch/executorch #26822](https://github.com/pytorch/executorch/pull/26822)**: \[XNNPACK\] Support PReLU and 2D pooling on inputs that are not 4D
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-12-24</sub>
+<sub>Refreshed daily by GitHub Actions · last run 2026-12-25</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (100):**
+
+- [mistral-common #722](https://github.com/mistralai/mistral-common/pull/722) Constrain strict tool arguments to JSON objects when the schema has no type
+- [executorch #27178](https://github.com/pytorch/executorch/pull/27178) Do not elide views of cond outputs
+- [spikeinterface #5107](https://github.com/SpikeInterface/spikeinterface/pull/5107) Allow `split_by` on a recording or sorting that was already split
+- [spikeinterface #5095](https://github.com/SpikeInterface/spikeinterface/pull/5095) Fix the scale of the units injected by `generate_hybrid_recording`
+- [executorch #27169](https://github.com/pytorch/executorch/pull/27169) Do not fuse a quantized cat that has other users
+- [microcircuit-PD14-model #110](https://github.com/INM-6/microcircuit-PD14-model/pull/110) Record the packages of the running interpreter in requirements.txt
+- [microcircuit-PD14-model #109](https://github.com/INM-6/microcircuit-PD14-model/pull/109) Remove pytest plugins that fail to load with pytest 9
+- [spikeinterface #5100](https://github.com/SpikeInterface/spikeinterface/pull/5100) Docs: fix the examples for preprocessing and sorting by channel group
+
+[… and 92 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
