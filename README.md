@@ -51,18 +51,7 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (126):**
-
-- [DeepLabCut #3677](https://github.com/DeepLabCut/DeepLabCut/pull/3677) Fix empty separator error in create_labeled_video_3d
-- [pycrostates #313](https://github.com/vferat/pycrostates/pull/313) Reject duplicated cluster names and deprecate norm_gfp
-- [pycrostates #312](https://github.com/vferat/pycrostates/pull/312) Fix bias of the (partial) auto-information with unlabeled samples
-- [pycrostates #311](https://github.com/vferat/pycrostates/pull/311) Fix memory usage and short histories in excess_entropy_rate
-- [pycrostates #317](https://github.com/vferat/pycrostates/pull/317) Fix time window and colormaps in segmentation plots
-- [pycrostates #316](https://github.com/vferat/pycrostates/pull/316) Fix channel information shared between ChData instances
-- [pycrostates #318](https://github.com/vferat/pycrostates/pull/318) Add clustering tests on simulated data with known maps
-- [DeepLabCut #3675](https://github.com/DeepLabCut/DeepLabCut/pull/3675) Fix memory replay failure when project bodyparts differ from SuperAnimal
-
-[… and 118 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
