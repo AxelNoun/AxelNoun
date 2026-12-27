@@ -47,11 +47,22 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 - `2026-12-25` **[kmheckel/spyx #83](https://github.com/kmheckel/spyx/pull/83)**: fix(nir): raise instead of skipping layers to_nir cannot export
 - `2026-12-23` **[INM-6/microcircuit-PD14-model #111](https://github.com/INM-6/microcircuit-PD14-model/pull/111)**: Describe how thalamocortical inputs scale in the model description
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-12-26</sub>
+<sub>Refreshed daily by GitHub Actions · last run 2026-12-27</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (124):**
+
+- [DeepLabCut #3677](https://github.com/DeepLabCut/DeepLabCut/pull/3677) Fix empty separator error in create_labeled_video_3d
+- [spyx #92](https://github.com/kmheckel/spyx/pull/92) fix(experimental): differentiate packed_quant_dense inside scan and jit
+- [spyx #91](https://github.com/kmheckel/spyx/pull/91) fix(phasor): decode spikes at the centre of their time bin
+- [spyx #90](https://github.com/kmheckel/spyx/pull/90) fix(quant): keep recurrent weights in fp32
+- [spyx #89](https://github.com/kmheckel/spyx/pull/89) fix(nir): connect recurrent subgraph input to the neuron
+- [spyx #88](https://github.com/kmheckel/spyx/pull/88) fix(data): stop GrainLoader after one epoch
+- [pycrostates #313](https://github.com/vferat/pycrostates/pull/313) Reject duplicated cluster names and deprecate norm_gfp
+- [pycrostates #312](https://github.com/vferat/pycrostates/pull/312) Fix bias of the (partial) auto-information with unlabeled samples
+
+[… and 116 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
