@@ -47,11 +47,22 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 - `2026-12-27` **[kmheckel/spyx #89](https://github.com/kmheckel/spyx/pull/89)**: fix(nir): connect recurrent subgraph input to the neuron
 - `2026-12-27` **[kmheckel/spyx #88](https://github.com/kmheckel/spyx/pull/88)**: fix(data): stop GrainLoader after one epoch
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-12-27</sub>
+<sub>Refreshed daily by GitHub Actions · last run 2026-12-28</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (122):**
+
+- [spyx #100](https://github.com/kmheckel/spyx/pull/100) fix(nir): refuse what from_nir cannot import
+- [spyx #96](https://github.com/kmheckel/spyx/pull/96) fix(nn): sum each class population in PopulationCode
+- [spyx #95](https://github.com/kmheckel/spyx/pull/95) fix(fn): compare mse_spikerate with a rate, not a spike count
+- [DeepLabCut #3677](https://github.com/DeepLabCut/DeepLabCut/pull/3677) Fix empty separator error in create_labeled_video_3d
+- [pycrostates #313](https://github.com/vferat/pycrostates/pull/313) Reject duplicated cluster names and deprecate norm_gfp
+- [pycrostates #312](https://github.com/vferat/pycrostates/pull/312) Fix bias of the (partial) auto-information with unlabeled samples
+- [pycrostates #311](https://github.com/vferat/pycrostates/pull/311) Fix memory usage and short histories in excess_entropy_rate
+- [pycrostates #317](https://github.com/vferat/pycrostates/pull/317) Fix time window and colormaps in segmentation plots
+
+[… and 114 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
