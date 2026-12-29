@@ -41,17 +41,28 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-29` **[open-neuromorphic/ops-bots #6](https://github.com/open-neuromorphic/ops-bots/pull/6)**: fix(social): grey out review buttons while a video is being published
+- `2026-12-29` **[open-neuromorphic/ops-bots #5](https://github.com/open-neuromorphic/ops-bots/pull/5)**: fix(onr): retry license lookups after transient arXiv failures instead of caching them as unknown
+- `2026-12-29` **[open-neuromorphic/ops-bots #4](https://github.com/open-neuromorphic/ops-bots/pull/4)**: fix(social): keep published state when another platform is saved
+- `2026-12-29` **[open-neuromorphic/open-neuromorphic.github.io #585](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/585)**: fix(hardware): correct ODIN and ROLLS synapse counts and py-spinnaker2 link
 - `2026-12-27` **[kmheckel/spyx #92](https://github.com/kmheckel/spyx/pull/92)**: fix(experimental): differentiate packed_quant_dense inside scan and jit
-- `2026-12-27` **[kmheckel/spyx #91](https://github.com/kmheckel/spyx/pull/91)**: fix(phasor): decode spikes at the centre of their time bin
-- `2026-12-27` **[kmheckel/spyx #90](https://github.com/kmheckel/spyx/pull/90)**: fix(quant): keep recurrent weights in fp32
-- `2026-12-27` **[kmheckel/spyx #89](https://github.com/kmheckel/spyx/pull/89)**: fix(nir): connect recurrent subgraph input to the neuron
-- `2026-12-27` **[kmheckel/spyx #88](https://github.com/kmheckel/spyx/pull/88)**: fix(data): stop GrainLoader after one epoch
 
 <sub>Refreshed daily by GitHub Actions · last run 2026-12-29</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (126):**
+
+- [nirviz #7](https://github.com/open-neuromorphic/nirviz/pull/7) Fix invalid or wrong SVG output
+- [.github #3](https://github.com/open-neuromorphic/.github/pull/3) fix(profile): stop the build instead of publishing zero counts when the GitHub API fails
+- [snn-book #142](https://github.com/open-neuromorphic/snn-book/pull/142) Fix the chapter URLs in the citation blocks
+- [nirviz #6](https://github.com/open-neuromorphic/nirviz/pull/6) Fix default orientation lookup in the style file
+- [flashinfer #9733](https://github.com/flashinfer-ai/flashinfer/pull/9733) perf(sampling): read fp16/bf16 logits without a float32 copy in sampling_from_logits
+- [flashinfer #9776](https://github.com/flashinfer-ai/flashinfer/pull/9776) fix(sampling): reject unaligned inputs instead of faulting with a misaligned address
+- [spyx #100](https://github.com/kmheckel/spyx/pull/100) fix(nir): refuse what from_nir cannot import
+- [spyx #96](https://github.com/kmheckel/spyx/pull/96) fix(nn): sum each class population in PopulationCode
+
+[… and 118 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
