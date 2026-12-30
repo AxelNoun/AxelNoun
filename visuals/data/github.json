@@ -454,6 +454,13 @@
    "release": null
   },
   {
+   "name": "selector-or-gain",
+   "url": "https://github.com/AxelNoun/selector-or-gain",
+   "description": "Selector or gain: two models of the role of the brainstem in conscious access, tested on open data with predictions frozen in advance.",
+   "archived": false,
+   "release": null
+  },
+  {
    "name": "silent-failures",
    "url": "https://github.com/AxelNoun/silent-failures",
    "description": "A field guide to the bugs that pass the tests and falsify the results in scientific and ML code — 20 classes, each with a public specimen, plus sfradar, a static radar",

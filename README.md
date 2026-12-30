@@ -51,18 +51,7 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (132):**
-
-- [snn-book #142](https://github.com/open-neuromorphic/snn-book/pull/142) Fix the chapter URLs in the citation blocks
-- [communications #178](https://github.com/open-neuromorphic/communications/pull/178) fix(context): keep gitignored files out of the bundle and reject unknown --since refs
-- [ops-bots #10](https://github.com/open-neuromorphic/ops-bots/pull/10) fix(pr): keep the draft when GitHub does not open the PR
-- [ops-bots #9](https://github.com/open-neuromorphic/ops-bots/pull/9) fix(context): fail closed on unknown audience tiers in library queries and bundle builder
-- [ops-bots #8](https://github.com/open-neuromorphic/ops-bots/pull/8) fix(library): never overwrite library.json after a failed load
-- [open-neuromorphic #18](https://github.com/open-neuromorphic/open-neuromorphic/pull/18) Fix SpikingJelly link and update stale entries in README
-- [ops-bots #7](https://github.com/open-neuromorphic/ops-bots/pull/7) fix(context): redact more credential formats in context bundles
-- [nirviz #7](https://github.com/open-neuromorphic/nirviz/pull/7) Fix invalid or wrong SVG output
-
-[… and 124 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
@@ -147,6 +136,7 @@ My own repositories say what has been validated and what hasn't. A clean negativ
 - [kinoscope](https://github.com/AxelNoun/kinoscope) — kinase–inhibitor affinity prediction under a leakage-free, four-regime evaluation protocol (random, cold-drug, cold-target, temporal) with an automated leakage audit in CI and Hypothesis property tests. No model trained yet; the README says so.
 - [tpl-lab](https://github.com/AxelNoun/tpl-lab) — a pre-registered falsification test of a geometric conjecture on Allen Neuropixels recordings; decision rule frozen before the data; 12/12 refuted. Latest release: [v0.1.0](https://github.com/AxelNoun/tpl-lab/releases/tag/v0.1.0).
 - [neurovis3d](https://github.com/AxelNoun/neurovis3d) — diagnostics for spiking neural networks (snnTorch): dead-neuron ratio, sparsity, temporal gradient signature. Work in progress; indicators not yet validated against analytical ground truth.
+- [selector-or-gain](https://github.com/AxelNoun/selector-or-gain) — Selector or gain: two models of the role of the brainstem in conscious access, tested on open data with predictions frozen in advance.
 <!-- projects:end -->
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
