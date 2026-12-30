@@ -51,18 +51,7 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (144):**
-
-- [pynwb #2317](https://github.com/NeurodataWithoutBorders/pynwb/pull/2317) Fix external links created from a TimeSeries of another file
-- [pynwb #2316](https://github.com/NeurodataWithoutBorders/pynwb/pull/2316) Fix reading a linked Subject without an age
-- [pynwb #2315](https://github.com/NeurodataWithoutBorders/pynwb/pull/2315) Fix reading TimeSeries data or timestamps linked to another dataset
-- [pynwb #2313](https://github.com/NeurodataWithoutBorders/pynwb/pull/2313) Require the name source_channels for DecompositionSeries.source_channels
-- [pynwb #2314](https://github.com/NeurodataWithoutBorders/pynwb/pull/2314) Read the continuity of all TimeSeries types
-- [pynwb #2312](https://github.com/NeurodataWithoutBorders/pynwb/pull/2312) Size the image of PlaneSegmentation.pixel_to_image by the pixel coordinates
-- [braindecode #2127](https://github.com/braindecode/braindecode/pull/2127) FIX get_config: keep array and tensor arguments as lists
-- [braindecode #2123](https://github.com/braindecode/braindecode/pull/2123) FIX models: round an inferred sfreq within 1e-6 Hz of an integer
-
-[… and 136 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
@@ -147,7 +136,7 @@ My own repositories say what has been validated and what hasn't. A clean negativ
 - [kinoscope](https://github.com/AxelNoun/kinoscope) — kinase–inhibitor affinity prediction under a leakage-free, four-regime evaluation protocol (random, cold-drug, cold-target, temporal) with an automated leakage audit in CI and Hypothesis property tests. No model trained yet; the README says so.
 - [tpl-lab](https://github.com/AxelNoun/tpl-lab) — a pre-registered falsification test of a geometric conjecture on Allen Neuropixels recordings; decision rule frozen before the data; 12/12 refuted. Latest release: [v0.1.0](https://github.com/AxelNoun/tpl-lab/releases/tag/v0.1.0).
 - [neurovis3d](https://github.com/AxelNoun/neurovis3d) — diagnostics for spiking neural networks (snnTorch): dead-neuron ratio, sparsity, temporal gradient signature. Work in progress; indicators not yet validated against analytical ground truth.
-- [neurovisnn](https://github.com/AxelNoun/neurovisnn)
+- [neurovisnn](https://github.com/AxelNoun/neurovisnn) — Audited circuit animations for spiking neural networks: from a network and its spikes to a video you can trust.
 - [selector-or-gain](https://github.com/AxelNoun/selector-or-gain) — Selector or gain: two models of the role of the brainstem in conscious access, tested on open data with predictions frozen in advance.
 <!-- projects:end -->
 

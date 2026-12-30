@@ -456,7 +456,7 @@
   {
    "name": "neurovisnn",
    "url": "https://github.com/AxelNoun/neurovisnn",
-   "description": null,
+   "description": "Audited circuit animations for spiking neural networks: from a network and its spikes to a video you can trust.",
    "archived": false,
    "release": null
   },
