@@ -41,17 +41,28 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-30` **[open-neuromorphic/ops-bots #10](https://github.com/open-neuromorphic/ops-bots/pull/10)**: fix(pr): keep the draft when GitHub does not open the PR
+- `2026-12-30` **[open-neuromorphic/ops-bots #9](https://github.com/open-neuromorphic/ops-bots/pull/9)**: fix(context): fail closed on unknown audience tiers in library queries and bundle builder
+- `2026-12-30` **[open-neuromorphic/ops-bots #8](https://github.com/open-neuromorphic/ops-bots/pull/8)**: fix(library): never overwrite library.json after a failed load
+- `2026-12-30` **[open-neuromorphic/ops-bots #7](https://github.com/open-neuromorphic/ops-bots/pull/7)**: fix(context): redact more credential formats in context bundles
 - `2026-12-29` **[open-neuromorphic/ops-bots #6](https://github.com/open-neuromorphic/ops-bots/pull/6)**: fix(social): grey out review buttons while a video is being published
-- `2026-12-29` **[open-neuromorphic/ops-bots #5](https://github.com/open-neuromorphic/ops-bots/pull/5)**: fix(onr): retry license lookups after transient arXiv failures instead of caching them as unknown
-- `2026-12-29` **[open-neuromorphic/ops-bots #4](https://github.com/open-neuromorphic/ops-bots/pull/4)**: fix(social): keep published state when another platform is saved
-- `2026-12-29` **[open-neuromorphic/open-neuromorphic.github.io #585](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/585)**: fix(hardware): correct ODIN and ROLLS synapse counts and py-spinnaker2 link
-- `2026-12-27` **[kmheckel/spyx #92](https://github.com/kmheckel/spyx/pull/92)**: fix(experimental): differentiate packed_quant_dense inside scan and jit
 
 <sub>Refreshed daily by GitHub Actions · last run 2026-12-30</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (137):**
+
+- [executorch #25874](https://github.com/pytorch/executorch/pull/25874) Accept float32 scales in the quantized quantize and dequantize kernels
+- [braindecode #2113](https://github.com/braindecode/braindecode/pull/2113) FIX datasets: let BIDSDataset be the first import
+- [hdmf #1653](https://github.com/hdmf-dev/hdmf/pull/1653) Allow a `DynamicTableRegion` without a table to be added to a parent
+- [hdmf #1652](https://github.com/hdmf-dev/hdmf/pull/1652) Raise an error when a new container has no mapping in the TypeMap
+- [spikeinterface #5113](https://github.com/SpikeInterface/spikeinterface/pull/5113) Fix the units of the templates in `make_residual_recording`
+- [hdmf #1651](https://github.com/hdmf-dev/hdmf/pull/1651) Keep the chunk shape of a Zarr array written to HDF5
+- [hdmf #1650](https://github.com/hdmf-dev/hdmf/pull/1650) Load namespaces with incompatible extension specs
+- [spikeinterface #5112](https://github.com/SpikeInterface/spikeinterface/pull/5112) Fix the call to `detect_peaks` in `analyse_residual`
+
+[… and 129 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
