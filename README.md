@@ -47,11 +47,22 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 - `2026-12-29` **[open-neuromorphic/open-neuromorphic.github.io #585](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/585)**: fix(hardware): correct ODIN and ROLLS synapse counts and py-spinnaker2 link
 - `2026-12-27` **[kmheckel/spyx #92](https://github.com/kmheckel/spyx/pull/92)**: fix(experimental): differentiate packed_quant_dense inside scan and jit
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-12-29</sub>
+<sub>Refreshed daily by GitHub Actions · last run 2026-12-30</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (132):**
+
+- [snn-book #142](https://github.com/open-neuromorphic/snn-book/pull/142) Fix the chapter URLs in the citation blocks
+- [communications #178](https://github.com/open-neuromorphic/communications/pull/178) fix(context): keep gitignored files out of the bundle and reject unknown --since refs
+- [ops-bots #10](https://github.com/open-neuromorphic/ops-bots/pull/10) fix(pr): keep the draft when GitHub does not open the PR
+- [ops-bots #9](https://github.com/open-neuromorphic/ops-bots/pull/9) fix(context): fail closed on unknown audience tiers in library queries and bundle builder
+- [ops-bots #8](https://github.com/open-neuromorphic/ops-bots/pull/8) fix(library): never overwrite library.json after a failed load
+- [open-neuromorphic #18](https://github.com/open-neuromorphic/open-neuromorphic/pull/18) Fix SpikingJelly link and update stale entries in README
+- [ops-bots #7](https://github.com/open-neuromorphic/ops-bots/pull/7) fix(context): redact more credential formats in context bundles
+- [nirviz #7](https://github.com/open-neuromorphic/nirviz/pull/7) Fix invalid or wrong SVG output
+
+[… and 124 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
