@@ -41,17 +41,28 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 #### Latest merges <sub>· live</sub>
 
 <!-- live:start -->
+- `2026-12-30` **[braindecode/braindecode #2124](https://github.com/braindecode/braindecode/pull/2124)**: FIX TUHAbnormal, NMT: read labels from the dataset folders only
+- `2026-12-30` **[braindecode/braindecode #2125](https://github.com/braindecode/braindecode/pull/2125)**: FIX SleepPhysionetChallenge2018: refuse unknown subjects
+- `2026-12-30` **[open-neuromorphic/communications #178](https://github.com/open-neuromorphic/communications/pull/178)**: fix(context): keep gitignored files out of the bundle and reject unknown --since refs
 - `2026-12-30` **[open-neuromorphic/ops-bots #10](https://github.com/open-neuromorphic/ops-bots/pull/10)**: fix(pr): keep the draft when GitHub does not open the PR
 - `2026-12-30` **[open-neuromorphic/ops-bots #9](https://github.com/open-neuromorphic/ops-bots/pull/9)**: fix(context): fail closed on unknown audience tiers in library queries and bundle builder
-- `2026-12-30` **[open-neuromorphic/ops-bots #8](https://github.com/open-neuromorphic/ops-bots/pull/8)**: fix(library): never overwrite library.json after a failed load
-- `2026-12-30` **[open-neuromorphic/ops-bots #7](https://github.com/open-neuromorphic/ops-bots/pull/7)**: fix(context): redact more credential formats in context bundles
-- `2026-12-29` **[open-neuromorphic/ops-bots #6](https://github.com/open-neuromorphic/ops-bots/pull/6)**: fix(social): grey out review buttons while a video is being published
 
 <sub>Refreshed daily by GitHub Actions · last run 2026-12-30</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (144):**
+
+- [pynwb #2317](https://github.com/NeurodataWithoutBorders/pynwb/pull/2317) Fix external links created from a TimeSeries of another file
+- [pynwb #2316](https://github.com/NeurodataWithoutBorders/pynwb/pull/2316) Fix reading a linked Subject without an age
+- [pynwb #2315](https://github.com/NeurodataWithoutBorders/pynwb/pull/2315) Fix reading TimeSeries data or timestamps linked to another dataset
+- [pynwb #2313](https://github.com/NeurodataWithoutBorders/pynwb/pull/2313) Require the name source_channels for DecompositionSeries.source_channels
+- [pynwb #2314](https://github.com/NeurodataWithoutBorders/pynwb/pull/2314) Read the continuity of all TimeSeries types
+- [pynwb #2312](https://github.com/NeurodataWithoutBorders/pynwb/pull/2312) Size the image of PlaneSegmentation.pixel_to_image by the pixel coordinates
+- [braindecode #2127](https://github.com/braindecode/braindecode/pull/2127) FIX get_config: keep array and tensor arguments as lists
+- [braindecode #2123](https://github.com/braindecode/braindecode/pull/2123) FIX models: round an inferred sfreq within 1e-6 Hz of an integer
+
+[… and 136 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
