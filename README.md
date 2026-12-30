@@ -51,18 +51,7 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (137):**
-
-- [executorch #25874](https://github.com/pytorch/executorch/pull/25874) Accept float32 scales in the quantized quantize and dequantize kernels
-- [braindecode #2113](https://github.com/braindecode/braindecode/pull/2113) FIX datasets: let BIDSDataset be the first import
-- [hdmf #1653](https://github.com/hdmf-dev/hdmf/pull/1653) Allow a `DynamicTableRegion` without a table to be added to a parent
-- [hdmf #1652](https://github.com/hdmf-dev/hdmf/pull/1652) Raise an error when a new container has no mapping in the TypeMap
-- [spikeinterface #5113](https://github.com/SpikeInterface/spikeinterface/pull/5113) Fix the units of the templates in `make_residual_recording`
-- [hdmf #1651](https://github.com/hdmf-dev/hdmf/pull/1651) Keep the chunk shape of a Zarr array written to HDF5
-- [hdmf #1650](https://github.com/hdmf-dev/hdmf/pull/1650) Load namespaces with incompatible extension specs
-- [spikeinterface #5112](https://github.com/SpikeInterface/spikeinterface/pull/5112) Fix the call to `detect_peaks` in `analyse_residual`
-
-[… and 129 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
@@ -147,6 +136,7 @@ My own repositories say what has been validated and what hasn't. A clean negativ
 - [kinoscope](https://github.com/AxelNoun/kinoscope) — kinase–inhibitor affinity prediction under a leakage-free, four-regime evaluation protocol (random, cold-drug, cold-target, temporal) with an automated leakage audit in CI and Hypothesis property tests. No model trained yet; the README says so.
 - [tpl-lab](https://github.com/AxelNoun/tpl-lab) — a pre-registered falsification test of a geometric conjecture on Allen Neuropixels recordings; decision rule frozen before the data; 12/12 refuted. Latest release: [v0.1.0](https://github.com/AxelNoun/tpl-lab/releases/tag/v0.1.0).
 - [neurovis3d](https://github.com/AxelNoun/neurovis3d) — diagnostics for spiking neural networks (snnTorch): dead-neuron ratio, sparsity, temporal gradient signature. Work in progress; indicators not yet validated against analytical ground truth.
+- [neurovisnn](https://github.com/AxelNoun/neurovisnn)
 - [selector-or-gain](https://github.com/AxelNoun/selector-or-gain) — Selector or gain: two models of the role of the brainstem in conscious access, tested on open data with predictions frozen in advance.
 <!-- projects:end -->
 
