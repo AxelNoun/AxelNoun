@@ -343,6 +343,9 @@ Largest groups: [executorch](https://github.com/pytorch/executorch/pulls?q=is%3A
 | [neuromorphs/NIR #204](https://github.com/neuromorphs/NIR/pull/204) | fix: Account for groups in Conv1d and Conv2d input channels | merged |
 | [open-neuromorphic/communications #178](https://github.com/open-neuromorphic/communications/pull/178) | fix(context): keep gitignored files out of the bundle and reject unknown --since refs | merged |
 | [open-neuromorphic/open-neuromorphic.github.io #585](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/585) | fix(hardware): correct ODIN and ROLLS synapse counts and py-spinnaker2 link | merged |
+| [open-neuromorphic/open-neuromorphic.github.io #600](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/600) | docs(contributing): align the guide with the current content rules | merged |
+| [open-neuromorphic/open-neuromorphic.github.io #601](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/601) | fix(validators): fail on contributor slugs without a profile | merged |
+| [open-neuromorphic/open-neuromorphic.github.io #602](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/602) | fix(validators): check partial targets in every call form | merged |
 | [open-neuromorphic/ops-bots #4](https://github.com/open-neuromorphic/ops-bots/pull/4) | fix(social): keep published state when another platform is saved | merged |
 | [open-neuromorphic/ops-bots #5](https://github.com/open-neuromorphic/ops-bots/pull/5) | fix(onr): retry license lookups after transient arXiv failures instead of caching them as unknown | merged |
 | [open-neuromorphic/ops-bots #6](https://github.com/open-neuromorphic/ops-bots/pull/6) | fix(social): grey out review buttons while a video is being published | merged |
@@ -350,6 +353,9 @@ Largest groups: [executorch](https://github.com/pytorch/executorch/pulls?q=is%3A
 | [open-neuromorphic/ops-bots #7](https://github.com/open-neuromorphic/ops-bots/pull/7) | fix(context): redact more credential formats in context bundles | merged |
 | [open-neuromorphic/ops-bots #8](https://github.com/open-neuromorphic/ops-bots/pull/8) | fix(library): never overwrite library.json after a failed load | merged |
 | [open-neuromorphic/ops-bots #9](https://github.com/open-neuromorphic/ops-bots/pull/9) | fix(context): fail closed on unknown audience tiers in library queries and bundle builder | merged |
+| [open-neuromorphic/ops-bots #13](https://github.com/open-neuromorphic/ops-bots/pull/13) | fix(ingest): stop losing Discord messages in monthly logs | merged |
+| [open-neuromorphic/ops-bots #14](https://github.com/open-neuromorphic/ops-bots/pull/14) | fix(identity): do not replace another member's glossary entry | merged |
+| [open-neuromorphic/ops-bots #15](https://github.com/open-neuromorphic/ops-bots/pull/15) | fix(context): use max_tier_rank in the remaining tier checks | merged |
 | [predictive-clinical-neuroscience/PCNtoolkit #623](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pull/623) | fix: score compare_hbr_models on the fit data | merged |
 | [predictive-clinical-neuroscience/PCNtoolkit #645](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pull/645) | fix: account for offset uncertainty in BLR.transfer | merged |
 | [predictive-clinical-neuroscience/PCNtoolkit #656](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pull/656) | fix: use log mean density for HBR logp | merged |
