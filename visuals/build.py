@@ -180,7 +180,10 @@ def assemble(curated: dict, snapshot: dict, report: dict) -> tuple[dict, list[di
             key = repo.split("/")[1].lower()
             if key in {l["key"] for l in lanes}:
                 key = repo.lower()
-            lanes.append({"key": key, "label": repo if len(repo) <= LANE_LABEL_MAX else repo.split("/")[1]})
+            label = repo if len(repo) <= LANE_LABEL_MAX else repo.split("/")[1]
+            if len(label) > LANE_LABEL_MAX:  # un nom seul peut encore déborder sur deux lignes de la frise
+                label = label[:LANE_LABEL_MAX - 1] + "…"
+            lanes.append({"key": key, "label": label})
             lane_of_repo[repo] = key
         ref = f"{repo} #{p['number']}"
         # Aucun résumé n'est rédigé à votre place : le titre GitHub est affiché tel quel jusqu'à curation.
