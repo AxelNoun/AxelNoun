@@ -23,6 +23,8 @@ import make_assets  # noqa: E402
 import nocturne  # noqa: E402
 
 USER = os.environ.get("PROFILE_USER", "AxelNoun")
+OPEN_LIST_MAX = 8   # pull requests in review listed one by one; above that, a count per project
+OPEN_TOP_REPOS = 6  # projects named in that count
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 README = os.path.join(ROOT, "README.md")
 TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
@@ -92,10 +94,20 @@ def main() -> None:
         print(f"open: {len(opened)}")
         counts["open"] = len(opened)
         if opened:
-            parts = [f"[{repo_of(i).split('/')[1]} #{i['number']}]({i['html_url']}) {md(i['title'])}" for i in opened[:8]]
             search_open = f"https://github.com/search?q=is%3Apr+author%3A{USER}+is%3Aopen+-user%3A{USER}&type=pullrequests"
-            more = f"\n\n[… and {len(opened) - 8} more]({search_open})" if len(opened) > 8 else ""
-            body = f"**In review right now ({len(opened)}):**\n\n" + "\n".join(f"- {p}" for p in parts) + more
+            if len(opened) > OPEN_LIST_MAX:
+                # Too many to list one by one: give the count, the projects that hold most of them, and the search.
+                per_repo: dict[str, int] = {}
+                for i in opened:
+                    per_repo[repo_of(i)] = per_repo.get(repo_of(i), 0) + 1
+                top = sorted(per_repo.items(), key=lambda kv: (-kv[1], kv[0].lower()))[:OPEN_TOP_REPOS]
+                where = " · ".join(f"[{r.split('/')[1]}](https://github.com/{r}/pulls?q=is%3Apr+author%3A{USER}+is%3Aopen) ({n})"
+                                   for r, n in top)
+                body = (f"**In review right now: [{len(opened)} pull requests]({search_open}) in {len(per_repo)} projects.**\n\n"
+                        f"Largest groups: {where}.")
+            else:
+                parts = [f"[{repo_of(i).split('/')[1]} #{i['number']}]({i['html_url']}) {md(i['title'])}" for i in opened]
+                body = f"**In review right now ({len(opened)}):**\n\n" + "\n".join(f"- {p}" for p in parts)
         else:
             body = "_No pull request in review right now._"
         readme = replace_block(readme, "open", body)

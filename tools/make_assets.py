@@ -248,6 +248,10 @@ CARDS = [
          desc=["A network and its spikes in; a video, figures and",
                "the numbers behind them out, in the notation of", "Senk et al. (2022), recounted against the data."],
          chips=["Python", "NumPy", "pre-alpha"], glyph="circuit"),
+    dict(slug="selector-or-gain", title="selector-or-gain", tag="CONSCIOUS ACCESS · TWO MODELS",
+         desc=["Does the brainstem select what reaches the cortex,",
+               "or only set its gain? Two models, with predictions", "frozen before the open data were read."],
+         chips=["Python", "pre-registered", "open data"], glyph="fork"),
 ]
 
 

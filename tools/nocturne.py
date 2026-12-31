@@ -354,6 +354,17 @@ def glyph(kind: str, gx: float, gy: float, rng: random.Random) -> list[str]:
         for path, col, delay in ways:
             o.append(f'<circle r="3.6" fill="{col}" filter="url(#gl)"><animateMotion dur="3.6s" begin="-{delay:.1f}s" repeatCount="indefinite" path="{path}"/></circle>')
         o.append("</g>")
+    elif kind == "fork":                               # one cortex, two candidate roles for the brainstem below it
+        o.append('<rect x="452.5" y="14.5" width="163" height="163" rx="10" fill="#FFFFFF" fill-opacity=".03" stroke="#FFFFFF" stroke-opacity=".12"/>')
+        top, low = 52.0, 140.0
+        o.append(f'<rect x="478" y="{top-14:.0f}" width="112" height="28" rx="14" fill="{C["bg1"]}" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="1.6"/>')
+        for x, col, delay in ((502.0, cols[0], 0.0), (566.0, cols[2], 1.5)):
+            path = f"M{x:.1f},{low-17:.1f} L{x:.1f},{top+14:.1f}"
+            o.append(f'<path d="{path}" fill="none" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.4"/>')
+            o.append(f'<circle cx="{x:.1f}" cy="{low:.1f}" r="17" fill="{C["bg1"]}" stroke="{col}" stroke-width="1.8"/>')
+            o.append(f'<circle r="3.6" fill="{col}" filter="url(#gl)"><animateMotion dur="3s" begin="-{delay:.1f}s" repeatCount="indefinite" path="{path}"/></circle>')
+        for x, letter in ((502.0, "A"), (566.0, "B")):
+            o.append(f'<text x="{x:.1f}" y="{low+5.5:.1f}" text-anchor="middle" font-family="{SANS}" font-size="16" font-weight="600" fill="{C["fg"]}">{letter}</text>')
     else:                                              # lines of text being measured
         for r, wd in enumerate([96, 70, 104, 54, 84]):
             o.append(f'<rect x="{gx-52}" y="{gy-40+r*19}" width="{wd}" height="6" rx="3" fill="#FFFFFF" fill-opacity=".12"/>')

@@ -89,6 +89,7 @@ LANE_LABEL_MAX = 23
 MONTHS = {"en": list(calendar.month_name)[1:],
           "fr": ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
                  "septembre", "octobre", "novembre", "décembre"]}
+OPEN_LIST_MAX = 12  # PR en revue citées une à une dans le portfolio ; au-delà, un décompte
 ARCHIVED = {"readme": "Archived.", "en": "archived", "fr": "archivé"}
 
 
@@ -297,6 +298,17 @@ def portfolio_blocks(data: dict, registry: list[dict], open_pulls: list[dict], p
             item = (f"#{p['number']}" if label == prev else f"{esc(label)} #{p['number']}")
             parts.append(item + (f" ({approved})" if p["review"] == "APPROVED" else ""))
             prev = label
+        if len(parts) > OPEN_LIST_MAX:
+            # Au-delà de quelques PR, la liste des numéros est illisible : on donne les nombres.
+            n_proj = len({p["repo"] for p in open_pulls})
+            n_ok = sum(p["review"] == "APPROVED" for p in open_pulls)
+            if lang == "en":
+                blocks["open-en"] = (f"Open and under review: {len(parts)} pull requests in {n_proj} projects"
+                                     + (f", {n_ok} of them approved" if n_ok else "") + ".")
+            else:
+                blocks["open-fr"] = (f"En cours de revue : {len(parts)} pull requests dans {n_proj} projets"
+                                     + (f", dont {n_ok} approuvées" if n_ok else "") + ".")
+            continue
         blocks[f"open-{lang}"] = (lead + ", ".join(parts) + ".") if parts else ""
     for lang in ("en", "fr"):
         rows = []

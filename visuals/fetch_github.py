@@ -44,6 +44,7 @@ SNAPSHOT = DATA / "github.json"
 GITHUB_LOGIN = "AxelNoun"
 SEARCH_PAGE_SIZE = 100
 SEARCH_LIMIT = 1000  # plafond documenté de la recherche GitHub
+LOOKUP_CHUNK = 40      # PR lues par requête GraphQL dans la voie de secours
 
 PR_FIELDS = """
   url number title state isDraft mergedAt reviewDecision
@@ -125,9 +126,37 @@ def search_pulls() -> list[dict]:
         if not res["pageInfo"]["hasNextPage"]:
             break
         cursor = res["pageInfo"]["endCursor"]
-    # Trace kept in the CI log: a search that returns fewer nodes than it counts is a silent failure.
     print(f"  recherche : {res['issueCount']} PR comptées, {len(nodes)} reçues")
+    if len(nodes) < res["issueCount"]:
+        # Avec le jeton d'Actions, la recherche GraphQL compte les PR mais renvoie des nœuds nuls (constaté le
+        # 31/12/2026 : 280 comptées, 0 reçue), et l'instantané restait figé sans erreur. La recherche REST, elle,
+        # liste les PR avec ce même jeton ; leur état est ensuite lu une à une, comme pour les PR curées.
+        urls = rest_search_urls(q)
+        print(f"  recherche REST de secours : {len(urls)} PR")
+        records = []
+        for i in range(0, len(urls), LOOKUP_CHUNK):
+            records += lookup_pulls(urls[i:i + LOOKUP_CHUNK])[0]
+        return records
     return [pull_record(n) for n in nodes if is_upstream_public(n)]
+
+
+def rest_search_urls(q: str) -> list[str]:
+    """URL des PR d'une recherche, par l'API REST (même plafond de 1000 résultats que GraphQL)."""
+    gh = shutil.which("gh")
+    urls: list[str] = []
+    page = 1
+    while True:
+        out = subprocess.run([gh, "api", "-X", "GET", "search/issues", "-f", f"q={q}", "-f", f"per_page={SEARCH_PAGE_SIZE}",
+                              "-f", f"page={page}"], capture_output=True, text=True, encoding="utf-8")
+        try:
+            payload = json.loads(out.stdout)
+            items, total = payload["items"], payload["total_count"]
+        except (json.JSONDecodeError, KeyError):
+            sys.exit(f"échec de la recherche REST :\n{out.stdout.strip()[:300]}\n{out.stderr.strip()}")
+        urls += [i["html_url"] for i in items]
+        if not items or len(urls) >= total:
+            return urls
+        page += 1
 
 
 def lookup_pulls(urls: list[str]) -> tuple[list[dict], list[str]]:
