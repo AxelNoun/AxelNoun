@@ -4147,20 +4147,6 @@
    "release": null
   },
   {
-   "name": "kinoscope",
-   "url": "https://github.com/AxelNoun/kinoscope",
-   "description": "Modèle hybride GNN + ESM-2 pour la prédiction d'affinité kinase-inhibiteur, sous protocole d'évaluation sans fuite de données.",
-   "archived": false,
-   "release": null
-  },
-  {
-   "name": "neurovis3d",
-   "url": "https://github.com/AxelNoun/neurovis3d",
-   "description": "NeuroVis3D — SNN visualization and pathology indicators (D1/D2/D3)",
-   "archived": false,
-   "release": null
-  },
-  {
    "name": "neurovisnn",
    "url": "https://github.com/AxelNoun/neurovisnn",
    "description": "Audited circuit animations for spiking neural networks: from a network and its spikes to a video you can trust.",

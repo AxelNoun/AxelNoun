@@ -5,18 +5,10 @@
      "readme": "linguistic measures for discourse research; UAX #29 tokenizer that passes the official conformance test, MATTR, embedding-based coherence, permutation-test segmentation. 344 tests, `ruff` and `mypy` clean, doctests run as tests.",
      "en": ["linguistic measures for discourse research: UAX #29 tokenizer, MATTR, embedding coherence, permutation-test segmentation", "344 tests · ruff · mypy clean"],
      "fr": ["mesures linguistiques : tokenisation UAX #29, MATTR, cohérence sémantique, segmentation par permutation", "344 tests · ruff · mypy propres"]},
-    {"repo": "kinoscope",
-     "readme": "kinase–inhibitor affinity prediction under a leakage-free, four-regime evaluation protocol (random, cold-drug, cold-target, temporal) with an automated leakage audit in CI and Hypothesis property tests. No model trained yet; the README says so.",
-     "en": ["kinase–inhibitor affinity under a leakage-free four-regime protocol with a leakage audit in CI", "Hypothesis tests · mypy --strict · no model trained yet"],
-     "fr": ["affinité kinase–inhibiteur sous protocole à quatre régimes sans fuite, audit de fuite en CI", "tests Hypothesis · mypy --strict · modèle non entraîné"]},
     {"repo": "tpl-lab",
      "readme": "a pre-registered falsification test of a geometric conjecture on Allen Neuropixels recordings; decision rule frozen before the data; 12/12 refuted.",
      "en": ["pre-registered falsification test of a cortical-geometry conjecture on Allen Neuropixels data", "decision rule frozen before data · 12/12 refuted"],
      "fr": ["test pré-enregistré d'une conjecture géométrique sur Allen Neuropixels", "règle gelée avant les données · 12/12 réfutés"]},
-    {"repo": "neurovis3d",
-     "readme": "diagnostics for spiking neural networks (snnTorch): dead-neuron ratio, sparsity, temporal gradient signature. Work in progress; indicators not yet validated against analytical ground truth.",
-     "en": ["diagnostics for spiking neural networks (snnTorch)", "WIP · not validated · says so"],
-     "fr": ["diagnostics de réseaux de neurones à impulsions (snnTorch)", "en cours · non validé · déclaré"]},
     {"repo": "neurovisnn",
      "readme": "audited circuit animations for spiking neural networks: a network and its spikes in, a video, figures and the numbers behind them out, in the notation of Senk et al. (2022) and recounted against the data. Pre-alpha: the README lists what works and what does not.",
      "en": ["audited circuit animations for spiking neural networks, in the notation of Senk et al. (2022)", "pre-alpha · numbers recounted · says what works"],
@@ -26,5 +18,15 @@
      "en": ["two models of the role of the brainstem in conscious access, tested on open data", "predictions frozen before the data · 2 inconclusive · 1 for the selector"],
      "fr": ["deux modèles du rôle du tronc cérébral dans l'accès conscient, testés sur des données ouvertes", "prédictions gelées avant les données · 2 non concluants · 1 pour le sélecteur"]}
   ],
-  "exclude": ["silent-failures"]
+  "exclude": ["silent-failures"],
+  "_parked": [
+    {"repo": "kinoscope",
+     "readme": "kinase–inhibitor affinity prediction under a leakage-free, four-regime evaluation protocol (random, cold-drug, cold-target, temporal) with an automated leakage audit in CI and Hypothesis property tests. No model trained yet; the README says so.",
+     "en": ["kinase–inhibitor affinity under a leakage-free four-regime protocol with a leakage audit in CI", "Hypothesis tests · mypy --strict · no model trained yet"],
+     "fr": ["affinité kinase–inhibiteur sous protocole à quatre régimes sans fuite, audit de fuite en CI", "tests Hypothesis · mypy --strict · modèle non entraîné"]},
+    {"repo": "neurovis3d",
+     "readme": "diagnostics for spiking neural networks (snnTorch): dead-neuron ratio, sparsity, temporal gradient signature. Work in progress; indicators not yet validated against analytical ground truth.",
+     "en": ["diagnostics for spiking neural networks (snnTorch)", "WIP · not validated · says so"],
+     "fr": ["diagnostics de réseaux de neurones à impulsions (snnTorch)", "en cours · non validé · déclaré"]}
+  ]
 }
