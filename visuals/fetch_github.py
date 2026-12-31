@@ -125,6 +125,8 @@ def search_pulls() -> list[dict]:
         if not res["pageInfo"]["hasNextPage"]:
             break
         cursor = res["pageInfo"]["endCursor"]
+    # Trace kept in the CI log: a search that returns fewer nodes than it counts is a silent failure.
+    print(f"  recherche : {res['issueCount']} PR comptées, {len(nodes)} reçues")
     return [pull_record(n) for n in nodes if is_upstream_public(n)]
 
 
