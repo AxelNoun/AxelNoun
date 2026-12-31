@@ -255,14 +255,8 @@ def readme_blocks(data: dict, open_pulls: list[dict], curated: dict, projects: l
         "|---|---|---|\n"
         f"{table}\n")
 
-    lane_of_repo = {repo_of(m["url"]): m["lane"] for m in data["merged"]}
-    notes = curated.get("open_notes", {})
-    items = []
-    for p in sort_open(open_pulls, data["lanes"], lane_of_repo):
-        extra = [x for x in (notes.get(p["url"]), "approved" if p["review"] == "APPROVED" else None) if x]
-        label = f"{short_label(p['repo'], data['lanes'], lane_of_repo)} #{p['number']}"
-        items.append(f"[{label}]({p['url']})" + (f" ({', '.join(extra)})" if extra else ""))
-    open_block = "\n" + (f"Open and under review: {', '.join(items)}." if items else "") + "\n"
+    # The "open" block of the README is written by tools/live.py alone (live search, every 2 hours).
+    # Two writers made it flip between two forms; the snapshot used here also misses most open PRs.
 
     lines = []
     for pr in projects:
@@ -274,7 +268,7 @@ def readme_blocks(data: dict, open_pulls: list[dict], curated: dict, projects: l
         desc = f" — {pr['readme']}" if pr["readme"] else ""
         lines.append(f"- [{pr['name']}]({pr['url']}){desc}" + "".join(" " + f for f in facts))
     projects_block = "\n" + "\n".join(lines) + "\n"
-    return {"merged": merged_block, "open": open_block, "projects": projects_block}
+    return {"merged": merged_block, "projects": projects_block}
 
 
 def sort_open(open_pulls: list[dict], lanes: list[dict], lane_of_repo: dict) -> list[dict]:
