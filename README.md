@@ -73,7 +73,7 @@ EEG, spike sorting, data standards, and the clinical and cognitive models built 
 Spiking networks from training to simulation, and the formats that carry them to hardware.
 
 <!-- axis-neuromorphic:start -->
-**69 pull requests merged** · [SpikingJelly](https://github.com/fangwei123456/spikingjelly/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (33) · [Open Neuromorphic tooling](https://github.com/open-neuromorphic/ops-bots/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (10) · [Spyx](https://github.com/kmheckel/spyx/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (8) · [Brian2](https://github.com/brian-team/brian2/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (6) · [NIR](https://github.com/neuromorphs/NIR/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (5) · [Open Neuromorphic website](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (4) · [GeNN](https://github.com/genn-team/genn/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (1) · [Open Neuromorphic communications](https://github.com/open-neuromorphic/communications/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (1) · [PD14 microcircuit](https://github.com/INM-6/microcircuit-PD14-model/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (1)
+**71 pull requests merged** · [SpikingJelly](https://github.com/fangwei123456/spikingjelly/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (33) · [Open Neuromorphic tooling](https://github.com/open-neuromorphic/ops-bots/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (10) · [Spyx](https://github.com/kmheckel/spyx/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (8) · [Brian2](https://github.com/brian-team/brian2/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (6) · [NIR](https://github.com/neuromorphs/NIR/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (5) · [Open Neuromorphic website](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (4) · [GeNN](https://github.com/genn-team/genn/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (3) · [Open Neuromorphic communications](https://github.com/open-neuromorphic/communications/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (1) · [PD14 microcircuit](https://github.com/INM-6/microcircuit-PD14-model/pulls?q=is%3Apr+author%3AAxelNoun+is%3Amerged) (1)
 <!-- axis-neuromorphic:end -->
 
 | Project | What was wrong, and what I changed |
@@ -125,19 +125,19 @@ My repositories say what has been validated and what hasn't. A clean negative re
 <br>
 
 <!-- live:start -->
+- `2026-12-31` **[genn-team/genn #776](https://github.com/genn-team/genn/pull/776)**: Fix neuron_var_refs in create_current_source_model
+- `2026-12-31` **[genn-team/genn #787](https://github.com/genn-team/genn/pull/787)**: Copy duplicated variable references in batched remove_synapse
 - `2026-12-31` **[open-neuromorphic/ops-bots #15](https://github.com/open-neuromorphic/ops-bots/pull/15)**: fix(context): use max_tier_rank in the remaining tier checks
 - `2026-12-31` **[open-neuromorphic/ops-bots #14](https://github.com/open-neuromorphic/ops-bots/pull/14)**: fix(identity): do not replace another member's glossary entry
 - `2026-12-31` **[open-neuromorphic/ops-bots #13](https://github.com/open-neuromorphic/ops-bots/pull/13)**: fix(ingest): stop losing Discord messages in monthly logs
-- `2026-12-31` **[open-neuromorphic/open-neuromorphic.github.io #602](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/602)**: fix(validators): check partial targets in every call form
-- `2026-12-31` **[open-neuromorphic/open-neuromorphic.github.io #601](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/601)**: fix(validators): fail on contributor slugs without a profile
 
 <sub>Refreshed by GitHub Actions · last run 2026-12-31</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now: [155 pull requests](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests) in 31 projects.**
+**In review right now: [157 pull requests](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests) in 32 projects.**
 
-Largest groups: [executorch](https://github.com/pytorch/executorch/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (46) · [genn](https://github.com/genn-team/genn/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (13) · [spikeinterface](https://github.com/SpikeInterface/spikeinterface/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (11) · [vbi](https://github.com/ins-amu/vbi/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (8) · [pynwb](https://github.com/NeurodataWithoutBorders/pynwb/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (7) · [brainprep](https://github.com/brainprepdesk/brainprep/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (6).
+Largest groups: [executorch](https://github.com/pytorch/executorch/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (47) · [genn](https://github.com/genn-team/genn/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (11) · [spikeinterface](https://github.com/SpikeInterface/spikeinterface/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (11) · [vbi](https://github.com/ins-amu/vbi/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (8) · [pynwb](https://github.com/NeurodataWithoutBorders/pynwb/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (7) · [brainprep](https://github.com/brainprepdesk/brainprep/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (6).
 <!-- open:end -->
 
 </details>
