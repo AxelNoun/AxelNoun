@@ -47,11 +47,22 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 - `2026-12-30` **[open-neuromorphic/ops-bots #10](https://github.com/open-neuromorphic/ops-bots/pull/10)**: fix(pr): keep the draft when GitHub does not open the PR
 - `2026-12-30` **[open-neuromorphic/ops-bots #9](https://github.com/open-neuromorphic/ops-bots/pull/9)**: fix(context): fail closed on unknown audience tiers in library queries and bundle builder
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-12-30</sub>
+<sub>Refreshed daily by GitHub Actions · last run 2026-12-31</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (150):**
+
+- [ops-bots #15](https://github.com/open-neuromorphic/ops-bots/pull/15) fix(context): use max_tier_rank in the remaining tier checks
+- [open-neuromorphic.github.io #602](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/602) fix(validators): check partial targets in every call form
+- [open-neuromorphic.github.io #601](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/601) fix(validators): fail on contributor slugs without a profile
+- [open-neuromorphic.github.io #600](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/600) docs(contributing): align the guide with the current content rules
+- [ops-bots #14](https://github.com/open-neuromorphic/ops-bots/pull/14) fix(identity): do not replace another member's glossary entry
+- [ops-bots #13](https://github.com/open-neuromorphic/ops-bots/pull/13) fix(ingest): stop losing Discord messages in monthly logs
+- [pynwb #2317](https://github.com/NeurodataWithoutBorders/pynwb/pull/2317) Fix external links created from a TimeSeries of another file
+- [pynwb #2315](https://github.com/NeurodataWithoutBorders/pynwb/pull/2315) Fix reading TimeSeries data or timestamps linked to another dataset
+
+[… and 142 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
