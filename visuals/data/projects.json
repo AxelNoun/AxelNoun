@@ -16,7 +16,11 @@
     {"repo": "neurovis3d",
      "readme": "diagnostics for spiking neural networks (snnTorch): dead-neuron ratio, sparsity, temporal gradient signature. Work in progress; indicators not yet validated against analytical ground truth.",
      "en": ["diagnostics for spiking neural networks (snnTorch)", "WIP · not validated · says so"],
-     "fr": ["diagnostics de réseaux de neurones à impulsions (snnTorch)", "en cours · non validé · déclaré"]}
+     "fr": ["diagnostics de réseaux de neurones à impulsions (snnTorch)", "en cours · non validé · déclaré"]},
+    {"repo": "neurovisnn",
+     "readme": "audited circuit animations for spiking neural networks: a network and its spikes in, a video, figures and the numbers behind them out, in the notation of Senk et al. (2022) and recounted against the data. Pre-alpha: the README lists what works and what does not.",
+     "en": ["audited circuit animations for spiking neural networks, in the notation of Senk et al. (2022)", "pre-alpha · numbers recounted · says what works"],
+     "fr": ["animations de circuits vérifiées pour réseaux de neurones à impulsions, dans la notation de Senk et al. (2022)", "pré-alpha · chiffres recomptés · dit ce qui marche"]}
   ],
   "exclude": ["silent-failures"]
 }

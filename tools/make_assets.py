@@ -244,6 +244,10 @@ CARDS = [
          desc=["Linguistic measures for discourse research,",
                "each tied to a published definition and", "tested against it. Not a clinical tool."],
          chips=["Python", "UAX #29", "alpha"], glyph="text"),
+    dict(slug="neurovisnn", title="Neurovisnn", tag="SPIKING NETWORKS · AUDITED ANIMATION",
+         desc=["A network and its spikes in; a video, figures and",
+               "the numbers behind them out, in the notation of", "Senk et al. (2022), recounted against the data."],
+         chips=["Python", "NumPy", "pre-alpha"], glyph="circuit"),
 ]
 
 

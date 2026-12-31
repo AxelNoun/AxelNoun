@@ -130,13 +130,14 @@ My own repositories say what has been validated and what hasn't. A clean negativ
 
 <p align="center"><a href="https://github.com/AxelNoun/neurovis3d"><img src="assets/card-neurovis3d.svg" width="49%" alt="NeuroVis3D: live diagnostics for spiking neural networks trained with surrogate gradients"></a>&nbsp;<a href="https://github.com/AxelNoun/tpl-lab"><img src="assets/card-tpl-lab.svg" width="49%" alt="TPL-Lab: a pre-registered falsification test on Allen Neuropixels data"></a></p>
 <p align="center"><a href="https://github.com/AxelNoun/kinoscope"><img src="assets/card-kinoscope.svg" width="49%" alt="KinoScope: kinase-inhibitor affinity prediction under a leakage-free evaluation protocol"></a>&nbsp;<a href="https://github.com/AxelNoun/discoursekit"><img src="assets/card-discoursekit.svg" width="49%" alt="discoursekit: linguistic measures for discourse research"></a></p>
+<p align="center"><a href="https://github.com/AxelNoun/neurovisnn"><img src="assets/card-neurovisnn.svg" width="49%" alt="Neurovisnn: audited circuit animations for spiking neural networks, in a standard notation"></a></p>
 
 <!-- projects:start -->
 - [discoursekit](https://github.com/AxelNoun/discoursekit) — linguistic measures for discourse research; UAX #29 tokenizer that passes the official conformance test, MATTR, embedding-based coherence, permutation-test segmentation. 344 tests, `ruff` and `mypy` clean, doctests run as tests.
 - [kinoscope](https://github.com/AxelNoun/kinoscope) — kinase–inhibitor affinity prediction under a leakage-free, four-regime evaluation protocol (random, cold-drug, cold-target, temporal) with an automated leakage audit in CI and Hypothesis property tests. No model trained yet; the README says so.
 - [tpl-lab](https://github.com/AxelNoun/tpl-lab) — a pre-registered falsification test of a geometric conjecture on Allen Neuropixels recordings; decision rule frozen before the data; 12/12 refuted. Latest release: [v0.1.0](https://github.com/AxelNoun/tpl-lab/releases/tag/v0.1.0).
 - [neurovis3d](https://github.com/AxelNoun/neurovis3d) — diagnostics for spiking neural networks (snnTorch): dead-neuron ratio, sparsity, temporal gradient signature. Work in progress; indicators not yet validated against analytical ground truth.
-- [neurovisnn](https://github.com/AxelNoun/neurovisnn) — Audited circuit animations for spiking neural networks: from a network and its spikes to a video you can trust.
+- [neurovisnn](https://github.com/AxelNoun/neurovisnn) — audited circuit animations for spiking neural networks: a network and its spikes in, a video, figures and the numbers behind them out, in the notation of Senk et al. (2022) and recounted against the data. Pre-alpha: the README lists what works and what does not.
 - [selector-or-gain](https://github.com/AxelNoun/selector-or-gain) — Selector or gain: two models of the role of the brainstem in conscious access, tested on open data with predictions frozen in advance.
 <!-- projects:end -->
 

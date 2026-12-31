@@ -339,6 +339,21 @@ def glyph(kind: str, gx: float, gy: float, rng: random.Random) -> list[str]:
             o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5.5" fill="{C["bg1"]}" stroke="{cols[j % 3]}" stroke-width="1.6"/>')
         ring = "M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in pts) + " Z"
         o.append(f'<circle r="3.6" fill="{C["a"]}" filter="url(#gl)"><animateMotion dur="6s" repeatCount="indefinite" path="{ring}"/></circle>')
+    elif kind == "circuit":                            # an excitatory-inhibitory loop, one bead per projection
+        tri = f"M{gx:.1f},{gy-46:.1f} L{gx+26:.1f},{gy-4:.1f} L{gx-26:.1f},{gy-4:.1f} Z"
+        ways = [(f"M{gx-62:.1f},{gy-18:.1f} L{gx-20:.1f},{gy-18:.1f}", cols[0], 0.0),
+                (f"M{gx-8:.1f},{gy-4:.1f} L{gx-8:.1f},{gy+22:.1f}", cols[0], 1.2),
+                (f"M{gx+8:.1f},{gy+22:.1f} L{gx+8:.1f},{gy-4:.1f}", cols[2], 2.4)]
+        # same frame as a plate, and the drawing enlarged to fill it
+        o.append('<rect x="452.5" y="14.5" width="163" height="163" rx="10" fill="#FFFFFF" fill-opacity=".03" stroke="#FFFFFF" stroke-opacity=".12"/>')
+        o.append(f'<g transform="translate(534 96) scale(1.5) translate({-(gx-6):.1f} {-gy:.1f})">')
+        for path, _, _ in ways:
+            o.append(f'<path d="{path}" fill="none" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.4"/>')
+        o.append(f'<path d="{tri}" fill="{C["bg1"]}" stroke="{cols[0]}" stroke-width="1.8" stroke-linejoin="round"/>')
+        o.append(f'<circle cx="{gx:.1f}" cy="{gy+40:.1f}" r="18" fill="{C["bg1"]}" stroke="{cols[2]}" stroke-width="1.8"/>')
+        for path, col, delay in ways:
+            o.append(f'<circle r="3.6" fill="{col}" filter="url(#gl)"><animateMotion dur="3.6s" begin="-{delay:.1f}s" repeatCount="indefinite" path="{path}"/></circle>')
+        o.append("</g>")
     else:                                              # lines of text being measured
         for r, wd in enumerate([96, 70, 104, 54, 84]):
             o.append(f'<rect x="{gx-52}" y="{gy-40+r*19}" width="{wd}" height="6" rx="3" fill="#FFFFFF" fill-opacity=".12"/>')
