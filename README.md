@@ -125,19 +125,19 @@ My repositories say what has been validated and what hasn't. A clean negative re
 <br>
 
 <!-- live:start -->
-- `2026-12-30` **[braindecode/braindecode #2124](https://github.com/braindecode/braindecode/pull/2124)**: FIX TUHAbnormal, NMT: read labels from the dataset folders only
-- `2026-12-30` **[braindecode/braindecode #2125](https://github.com/braindecode/braindecode/pull/2125)**: FIX SleepPhysionetChallenge2018: refuse unknown subjects
-- `2026-12-30` **[open-neuromorphic/communications #178](https://github.com/open-neuromorphic/communications/pull/178)**: fix(context): keep gitignored files out of the bundle and reject unknown --since refs
-- `2026-12-30` **[open-neuromorphic/ops-bots #10](https://github.com/open-neuromorphic/ops-bots/pull/10)**: fix(pr): keep the draft when GitHub does not open the PR
-- `2026-12-30` **[open-neuromorphic/ops-bots #9](https://github.com/open-neuromorphic/ops-bots/pull/9)**: fix(context): fail closed on unknown audience tiers in library queries and bundle builder
+- `2026-12-31` **[open-neuromorphic/ops-bots #15](https://github.com/open-neuromorphic/ops-bots/pull/15)**: fix(context): use max_tier_rank in the remaining tier checks
+- `2026-12-31` **[open-neuromorphic/ops-bots #14](https://github.com/open-neuromorphic/ops-bots/pull/14)**: fix(identity): do not replace another member's glossary entry
+- `2026-12-31` **[open-neuromorphic/ops-bots #13](https://github.com/open-neuromorphic/ops-bots/pull/13)**: fix(ingest): stop losing Discord messages in monthly logs
+- `2026-12-31` **[open-neuromorphic/open-neuromorphic.github.io #602](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/602)**: fix(validators): check partial targets in every call form
+- `2026-12-31` **[open-neuromorphic/open-neuromorphic.github.io #601](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/601)**: fix(validators): fail on contributor slugs without a profile
 
-<sub>Refreshed daily by GitHub Actions · last run 2026-12-31</sub>
+<sub>Refreshed by GitHub Actions · last run 2026-12-31</sub>
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now: [151 pull requests](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests) in 33 projects.**
+**In review right now: [150 pull requests](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests) in 31 projects.**
 
-Largest groups: [executorch](https://github.com/pytorch/executorch/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (36) · [genn](https://github.com/genn-team/genn/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (13) · [spikeinterface](https://github.com/SpikeInterface/spikeinterface/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (11) · [vbi](https://github.com/ins-amu/vbi/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (8) · [pynwb](https://github.com/NeurodataWithoutBorders/pynwb/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (7) · [brainprep](https://github.com/brainprepdesk/brainprep/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (6).
+Largest groups: [executorch](https://github.com/pytorch/executorch/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (41) · [genn](https://github.com/genn-team/genn/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (13) · [spikeinterface](https://github.com/SpikeInterface/spikeinterface/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (11) · [vbi](https://github.com/ins-amu/vbi/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (8) · [pynwb](https://github.com/NeurodataWithoutBorders/pynwb/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (7) · [brainprep](https://github.com/brainprepdesk/brainprep/pulls?q=is%3Apr+author%3AAxelNoun+is%3Aopen) (6).
 <!-- open:end -->
 
 </details>
