@@ -51,7 +51,18 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 <!-- live:end -->
 
 <!-- open:start -->
-Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
+**In review right now (151):**
+
+- [pynwb #2318](https://github.com/NeurodataWithoutBorders/pynwb/pull/2318) Fix the broken links in the Sphinx link check
+- [ops-bots #15](https://github.com/open-neuromorphic/ops-bots/pull/15) fix(context): use max_tier_rank in the remaining tier checks
+- [open-neuromorphic.github.io #602](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/602) fix(validators): check partial targets in every call form
+- [open-neuromorphic.github.io #601](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/601) fix(validators): fail on contributor slugs without a profile
+- [open-neuromorphic.github.io #600](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/600) docs(contributing): align the guide with the current content rules
+- [ops-bots #14](https://github.com/open-neuromorphic/ops-bots/pull/14) fix(identity): do not replace another member's glossary entry
+- [ops-bots #13](https://github.com/open-neuromorphic/ops-bots/pull/13) fix(ingest): stop losing Discord messages in monthly logs
+- [pynwb #2317](https://github.com/NeurodataWithoutBorders/pynwb/pull/2317) Fix external links created from a TimeSeries of another file
+
+[… and 143 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
 <!-- open:end -->
 
 ### Where my code is merged
