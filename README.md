@@ -51,18 +51,7 @@ Right now I'm chasing the question I can't put down: does the *feeling* of being
 <!-- live:end -->
 
 <!-- open:start -->
-**In review right now (150):**
-
-- [ops-bots #15](https://github.com/open-neuromorphic/ops-bots/pull/15) fix(context): use max_tier_rank in the remaining tier checks
-- [open-neuromorphic.github.io #602](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/602) fix(validators): check partial targets in every call form
-- [open-neuromorphic.github.io #601](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/601) fix(validators): fail on contributor slugs without a profile
-- [open-neuromorphic.github.io #600](https://github.com/open-neuromorphic/open-neuromorphic.github.io/pull/600) docs(contributing): align the guide with the current content rules
-- [ops-bots #14](https://github.com/open-neuromorphic/ops-bots/pull/14) fix(identity): do not replace another member's glossary entry
-- [ops-bots #13](https://github.com/open-neuromorphic/ops-bots/pull/13) fix(ingest): stop losing Discord messages in monthly logs
-- [pynwb #2317](https://github.com/NeurodataWithoutBorders/pynwb/pull/2317) Fix external links created from a TimeSeries of another file
-- [pynwb #2315](https://github.com/NeurodataWithoutBorders/pynwb/pull/2315) Fix reading TimeSeries data or timestamps linked to another dataset
-
-[… and 142 more](https://github.com/search?q=is%3Apr+author%3AAxelNoun+is%3Aopen+-user%3AAxelNoun&type=pullrequests)
+Open and under review: [huggingface/course #1328](https://github.com/huggingface/course/pull/1328), [PyHealth #1202](https://github.com/sunlabuiuc/PyHealth/pull/1202) (knowledge-graph embeddings on the 2.0 pipeline, negatives drawn from training triples only), [PyHealth #1207](https://github.com/sunlabuiuc/PyHealth/pull/1207) (deterministic, collision-free task cache keys).
 <!-- open:end -->
 
 ### Where my code is merged
@@ -149,7 +138,7 @@ My own repositories say what has been validated and what hasn't. A clean negativ
 - [tpl-lab](https://github.com/AxelNoun/tpl-lab) — a pre-registered falsification test of a geometric conjecture on Allen Neuropixels recordings; decision rule frozen before the data; 12/12 refuted. Latest release: [v0.1.0](https://github.com/AxelNoun/tpl-lab/releases/tag/v0.1.0).
 - [neurovis3d](https://github.com/AxelNoun/neurovis3d) — diagnostics for spiking neural networks (snnTorch): dead-neuron ratio, sparsity, temporal gradient signature. Work in progress; indicators not yet validated against analytical ground truth.
 - [neurovisnn](https://github.com/AxelNoun/neurovisnn) — audited circuit animations for spiking neural networks: a network and its spikes in, a video, figures and the numbers behind them out, in the notation of Senk et al. (2022) and recounted against the data. Pre-alpha: the README lists what works and what does not.
-- [selector-or-gain](https://github.com/AxelNoun/selector-or-gain) — Selector or gain: two models of the role of the brainstem in conscious access, tested on open data with predictions frozen in advance.
+- [selector-or-gain](https://github.com/AxelNoun/selector-or-gain) — two models of the role of the brainstem in conscious access, a selector or a gain, tested on open data with predictions frozen before the data were opened. So far: two confirmatory tests are inconclusive and one is for the selector model, on values read from a published figure.
 <!-- projects:end -->
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
