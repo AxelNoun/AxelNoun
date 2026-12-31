@@ -324,6 +324,8 @@ Largest groups: [executorch](https://github.com/pytorch/executorch/pulls?q=is%3A
 | [braindecode/braindecode #2124](https://github.com/braindecode/braindecode/pull/2124) | FIX TUHAbnormal, NMT: read labels from the dataset folders only | merged |
 | [braindecode/braindecode #2125](https://github.com/braindecode/braindecode/pull/2125) | FIX SleepPhysionetChallenge2018: refuse unknown subjects | merged |
 | [genn-team/genn #778](https://github.com/genn-team/genn/pull/778) | Fix FFI type of Int64 | merged |
+| [genn-team/genn #776](https://github.com/genn-team/genn/pull/776) | Fix neuron_var_refs in create_current_source_model | merged |
+| [genn-team/genn #787](https://github.com/genn-team/genn/pull/787) | Copy duplicated variable references in batched remove_synapse | merged |
 | [kmheckel/spyx #83](https://github.com/kmheckel/spyx/pull/83) | fix(nir): raise instead of skipping layers to_nir cannot export | merged |
 | [kmheckel/spyx #84](https://github.com/kmheckel/spyx/pull/84) | fix(data): angle_code never fires its last channel below max_val | merged |
 | [kmheckel/spyx #86](https://github.com/kmheckel/spyx/pull/86) | fix(nir): export conv dilation, groups and strided SAME padding | merged |

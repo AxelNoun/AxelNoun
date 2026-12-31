@@ -1997,9 +1997,9 @@
    "repo": "genn-team/genn",
    "number": 776,
    "title": "Fix neuron_var_refs in create_current_source_model",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": null,
+   "merged": "2026-12-31",
    "review": "APPROVED",
    "by_author": true
   },
@@ -2096,10 +2096,10 @@
    "repo": "genn-team/genn",
    "number": 787,
    "title": "Copy duplicated variable references in batched remove_synapse",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": null,
-   "review": null,
+   "merged": "2026-12-31",
+   "review": "APPROVED",
    "by_author": true
   },
   {
@@ -3071,6 +3071,39 @@
    "by_author": true
   },
   {
+   "url": "https://github.com/openvinotoolkit/openvino/pull/41831",
+   "repo": "openvinotoolkit/openvino",
+   "number": 41831,
+   "title": "[PT FE] Fix conversion of a quantized module called more than once",
+   "state": "OPEN",
+   "draft": true,
+   "merged": null,
+   "review": "REVIEW_REQUIRED",
+   "by_author": true
+  },
+  {
+   "url": "https://github.com/openvinotoolkit/openvino/pull/41832",
+   "repo": "openvinotoolkit/openvino",
+   "number": 41832,
+   "title": "[PT FE] Copy torch.compile outputs out of the reused infer request",
+   "state": "OPEN",
+   "draft": true,
+   "merged": null,
+   "review": "REVIEW_REQUIRED",
+   "by_author": true
+  },
+  {
+   "url": "https://github.com/openvinotoolkit/openvino/pull/41833",
+   "repo": "openvinotoolkit/openvino",
+   "number": 41833,
+   "title": "[PT FE] Fix hann_window conversion from torch.export",
+   "state": "OPEN",
+   "draft": true,
+   "merged": null,
+   "review": "REVIEW_REQUIRED",
+   "by_author": true
+  },
+  {
    "url": "https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pull/623",
    "repo": "predictive-clinical-neuroscience/PCNtoolkit",
    "number": 623,
@@ -3833,7 +3866,7 @@
    "url": "https://github.com/pytorch/executorch/pull/27459",
    "repo": "pytorch/executorch",
    "number": 27459,
-   "title": "Keep symbolic scalars in 64 bits next to 64-bit tensors",
+   "title": "Keep the precision and result dtype of symbolic scalars",
    "state": "OPEN",
    "draft": false,
    "merged": null,
@@ -3911,6 +3944,17 @@
    "repo": "pytorch/executorch",
    "number": 27471,
    "title": "[XNNPACK] Do not delegate quantized copy ops whose qparams change",
+   "state": "OPEN",
+   "draft": false,
+   "merged": null,
+   "review": "REVIEW_REQUIRED",
+   "by_author": true
+  },
+  {
+   "url": "https://github.com/pytorch/executorch/pull/27473",
+   "repo": "pytorch/executorch",
+   "number": 27473,
+   "title": "Divide instead of multiplying by the inverse in optimized div",
    "state": "OPEN",
    "draft": false,
    "merged": null,
