@@ -228,18 +228,10 @@ def stats(th: str) -> str:
 
 # ---------------------------------------------------------------- project cards
 CARDS = [
-    dict(slug="neurovis3d", title="NeuroVis3D", tag="SPIKING NETWORKS · DIAGNOSTICS",
-         desc=["Live diagnostics for SNNs trained with surrogate",
-               "gradients: dead neurons, sparsity collapse and", "temporal gradient decay, via PyTorch hooks."],
-         chips=["Python", "snnTorch", "work in progress"], glyph="heat"),
     dict(slug="tpl-lab", title="TPL-Lab", tag="NEUROPIXELS · FALSIFICATION",
          desc=["A speculative theory of perception turned into a",
                "pre-registered test on Allen Neuropixels data.", "Result: refuted in 12 of 12 area × session pairs."],
          chips=["Python", "pre-registered", "negative result"], glyph="cloud"),
-    dict(slug="kinoscope", title="KinoScope", tag="PROTEIN AI · DRUG DISCOVERY",
-         desc=["Kinase–inhibitor affinity with a GNN × ESM-2",
-               "model, under a leakage-free evaluation protocol", "(random, cold-drug, cold-target, temporal)."],
-         chips=["PyTorch", "RDKit", "mypy --strict"], glyph="mol"),
     dict(slug="discoursekit", title="discoursekit", tag="LANGUAGE · RESEARCH TOOLING",
          desc=["Linguistic measures for discourse research,",
                "each tied to a published definition and", "tested against it. Not a clinical tool."],
@@ -259,16 +251,7 @@ def glyph(kind: str, c: dict, gx: float, gy: float) -> str:
     """Animated glyph drawn at the top-right of a project card."""
     o = []
     rng = random.Random(kind)
-    if kind == "heat":  # NeuroVis3D: gradient magnitude per layer x timestep, flowing back in time
-        o.append("<style>.hc{animation:hp 2.8s ease-in-out infinite}@keyframes hp{0%,100%{opacity:.35}45%{opacity:1}}</style>")
-        cols, rows_, s = 7, 4, 15
-        for r in range(rows_):
-            for k in range(cols):
-                v = max(0.0, 1 - (k / cols) * (0.6 + 0.35 * r) + rng.uniform(-.12, .12))
-                idx = min(4, max(0, int(v * 4.99)))
-                d = -((cols - 1 - k) * 0.22 + r * 0.08)
-                o.append(f'<rect class="hc" style="animation-delay:{d:.2f}s" x="{gx+k*(s+3)}" y="{gy+r*(s+3)}" width="{s}" height="{s}" rx="2.5" fill="{c["vir"][idx]}"/>')
-    elif kind == "cloud":  # TPL-Lab: a point cloud that is not a sphere
+    if kind == "cloud":  # TPL-Lab: a point cloud that is not a sphere
         o.append("<style>.pt{animation:d0 3.6s ease-in-out infinite alternate}.p1{animation-name:d1}.p2{animation-name:d2}.p3{animation-name:d3}"
                  "@keyframes d0{to{transform:translate(3px,-2px)}}@keyframes d1{to{transform:translate(-3px,2px)}}"
                  "@keyframes d2{to{transform:translate(2px,3px)}}@keyframes d3{to{transform:translate(-2px,-3px)}}"
@@ -281,21 +264,6 @@ def glyph(kind: str, c: dict, gx: float, gy: float) -> str:
             rr = abs(rng.gauss(0, 0.55)) * R * 1.15
             o.append(f'<circle class="pt p{i % 4}" style="animation-delay:{-rng.uniform(0, 3.6):.2f}s" cx="{cx+rr*math.cos(a):.1f}" cy="{cy+rr*math.sin(a)*0.8:.1f}" r="1.9" fill="{c["acc"]}" opacity=".8"/>')
         o.append(f'<path class="xx" d="M{cx+R-6},{cy-R-4} l14,14 m0,-14 l-14,14" stroke="{c["hi"]}" stroke-width="2.4" stroke-linecap="round"/>')
-    elif kind == "mol":  # KinoScope: a ligand graph, message passing atom to atom
-        o.append("<style>.at{animation:at 2.4s ease-in-out infinite}@keyframes at{0%,100%{opacity:.45}20%{opacity:1}40%{opacity:.45}}"
-                 ".bd{stroke-dasharray:4 4;animation:bd 1.6s linear infinite}@keyframes bd{to{stroke-dashoffset:-16}}</style>")
-        cx, cy, R = gx + 50, gy + 36, 22
-        pts = [(cx + R * math.cos(math.pi / 6 + i * math.pi / 3), cy + R * math.sin(math.pi / 6 + i * math.pi / 3)) for i in range(6)]
-        extra = [(pts[0][0] + 24, pts[0][1] + 8), (pts[3][0] - 24, pts[3][1] - 8), (pts[4][0] + 6, pts[4][1] - 22), (pts[0][0] + 44, pts[0][1] - 6)]
-        edges = [(pts[i], pts[(i + 1) % 6]) for i in range(6)] + [(pts[0], extra[0]), (pts[3], extra[1]), (pts[4], extra[2]), (extra[0], extra[3])]
-        for a, b in edges:
-            o.append(f'<line x1="{a[0]:.1f}" y1="{a[1]:.1f}" x2="{b[0]:.1f}" y2="{b[1]:.1f}" stroke="{c["faint"]}" stroke-width="2"/>')
-        for a, b in edges:
-            o.append(f'<line class="bd" x1="{a[0]:.1f}" y1="{a[1]:.1f}" x2="{b[0]:.1f}" y2="{b[1]:.1f}" stroke="{c["acc"]}" stroke-width="1.2" opacity=".7"/>')
-        o.append(f'<circle cx="{cx}" cy="{cy}" r="{R*0.55:.1f}" fill="none" stroke="{c["faint"]}" stroke-width="1.4" opacity=".7"/>')
-        for i, p in enumerate(pts + extra):
-            col = c["hi"] if i in (7, 9) else (c["acc2"] if i in (2, 6) else c["acc"])
-            o.append(f'<circle class="at" style="animation-delay:{-(2.4 - i * 0.24):.2f}s" cx="{p[0]:.1f}" cy="{p[1]:.1f}" r="4.6" fill="{col}"/>')
     elif kind == "text":  # discoursekit: coherence arcs between successive units, one topic break
         o.append("<style>.arc{stroke-dasharray:40;animation:dw 4.8s ease-out infinite}"
                  "@keyframes dw{0%{stroke-dashoffset:40}25%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-40}}"

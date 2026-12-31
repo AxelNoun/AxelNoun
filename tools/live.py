@@ -2,7 +2,8 @@
 
 - assets/counters.svg  merged PRs, PRs in review, number of upstream projects (one source for all three)
 - assets/activity.svg  last 12 months of contributions, drawn as a spike raster
-- README.md                 <!-- live:start --> latest merges, <!-- open:start --> PRs in review
+- README.md                 <!-- live:start --> latest merges, <!-- open:start --> PRs in review,
+                            <!-- axis-edge|axis-neuro|axis-neuromorphic:start --> merged PRs per axis
 
 Needs GH_TOKEN (the workflow passes github.token). Standard library only.
 If a request fails, the previous file is kept and the run still succeeds.
@@ -25,6 +26,25 @@ import nocturne  # noqa: E402
 USER = os.environ.get("PROFILE_USER", "AxelNoun")
 OPEN_LIST_MAX = 8   # pull requests in review listed one by one; above that, a count per project
 OPEN_TOP_REPOS = 6  # projects named in that count
+# The three axes of the profile: repository -> name shown. A repository missing here is reported in the log.
+AXES = {
+    "axis-edge": {"pytorch/executorch": "ExecuTorch", "linagora/openrag": "OpenRAG"},
+    "axis-neuro": {
+        "braindecode/braindecode": "braindecode", "SpikeInterface/spikeinterface": "SpikeInterface",
+        "sunlabuiuc/PyHealth": "PyHealth", "lnccbrown/HSSM": "HSSM", "lnccbrown/ssm-simulators": "ssm-simulators",
+        "NeurodataWithoutBorders/pynwb": "PyNWB", "NeurodataWithoutBorders/aqnwb": "AqNWB",
+        "catalystneuro/neuroconv": "NeuroConv", "NeuralEnsemble/python-neo": "Neo",
+        "ComputationalPsychiatry/pyhgf": "pyhgf", "predictive-clinical-neuroscience/PCNtoolkit": "PCNtoolkit",
+        "DeepLabCut/DeepLabCut": "DeepLabCut",
+    },
+    "axis-neuromorphic": {
+        "fangwei123456/spikingjelly": "SpikingJelly", "kmheckel/spyx": "Spyx", "brian-team/brian2": "Brian2",
+        "neuromorphs/NIR": "NIR", "genn-team/genn": "GeNN", "INM-6/microcircuit-PD14-model": "PD14 microcircuit",
+        "open-neuromorphic/ops-bots": "Open Neuromorphic tooling",
+        "open-neuromorphic/open-neuromorphic.github.io": "Open Neuromorphic website",
+        "open-neuromorphic/communications": "Open Neuromorphic communications",
+    },
+}
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 README = os.path.join(ROOT, "README.md")
 TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
@@ -67,6 +87,13 @@ def md(s: str) -> str:
     return s.replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
 
 
+def axis_block(names: dict[str, str], per_repo: dict[str, int]) -> str:
+    rows = sorted(((r, per_repo[r]) for r in names if r in per_repo), key=lambda kv: (-kv[1], names[kv[0]].lower()))
+    where = " · ".join(f"[{names[r]}](https://github.com/{r}/pulls?q=is%3Apr+author%3A{USER}+is%3Amerged) ({n})" for r, n in rows)
+    total = sum(n for _, n in rows)
+    return f"**{total} pull request{'s' if total != 1 else ''} merged** · {where}"
+
+
 def main() -> None:
     today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     readme = open(README, encoding="utf-8").read()
@@ -79,11 +106,19 @@ def main() -> None:
         repos = sorted({repo_of(i) for i in merged})
         print(f"merged: {len(merged)} PRs in {len(repos)} repos")
         counts["merged"], counts["projects"] = len(merged), len(repos)
+        merged_per_repo: dict[str, int] = {}
+        for i in merged:
+            merged_per_repo[repo_of(i)] = merged_per_repo.get(repo_of(i), 0) + 1
+        for axis, names in AXES.items():
+            readme = replace_block(readme, axis, axis_block(names, merged_per_repo))
+        unplaced = sorted(set(merged_per_repo) - {r for names in AXES.values() for r in names})
+        if unplaced:
+            print("::warning::repositories without an axis in tools/live.py:", ", ".join(unplaced))
         lines = []
         for i in merged[:5]:
             date = (i.get("closed_at") or "")[:10]
             lines.append(f"- `{date}` **[{repo_of(i)} #{i['number']}]({i['html_url']})**: {md(i['title'])}")
-        readme = replace_block(readme, "live", "\n".join(lines) + f"\n\n<sub>Refreshed daily by GitHub Actions · last run {today}</sub>")
+        readme = replace_block(readme, "live", "\n".join(lines) + f"\n\n<sub>Refreshed by GitHub Actions · last run {today}</sub>")
     except Exception as e:  # keep the previous version
         print("merged PRs: skipped:", e)
 
