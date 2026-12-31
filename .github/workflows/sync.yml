@@ -23,6 +23,7 @@ on:
 permissions:
   contents: write
   issues: write
+  pull-requests: read   # sans ce droit, la recherche GraphQL des PR renvoie des nœuds nuls
 
 concurrency:
   group: sync

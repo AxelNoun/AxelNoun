@@ -144,7 +144,7 @@ def rest_search_urls(q: str) -> list[str]:
     """URL des PR d'une recherche, par l'API REST (même plafond de 1000 résultats que GraphQL)."""
     gh = shutil.which("gh")
     urls: list[str] = []
-    page = 1
+    page, seen = 1, 0
     while True:
         out = subprocess.run([gh, "api", "-X", "GET", "search/issues", "-f", f"q={q}", "-f", f"per_page={SEARCH_PAGE_SIZE}",
                               "-f", f"page={page}"], capture_output=True, text=True, encoding="utf-8")
@@ -153,8 +153,11 @@ def rest_search_urls(q: str) -> list[str]:
             items, total = payload["items"], payload["total_count"]
         except (json.JSONDecodeError, KeyError):
             sys.exit(f"échec de la recherche REST :\n{out.stdout.strip()[:300]}\n{out.stderr.strip()}")
-        urls += [i["html_url"] for i in items]
-        if not items or len(urls) >= total:
+        seen += len(items)
+        # Avec le jeton d'Actions, « is:pr » laisse passer des issues (constaté le 31/12/2026) : on ne garde
+        # que les éléments qui portent le champ pull_request.
+        urls += [i["html_url"] for i in items if i.get("pull_request")]
+        if not items or seen >= total:
             return urls
         page += 1
 
