@@ -131,7 +131,7 @@ My repositories say what has been validated and what hasn't. A clean negative re
 - `2026-12-31` **[open-neuromorphic/ops-bots #14](https://github.com/open-neuromorphic/ops-bots/pull/14)**: fix(identity): do not replace another member's glossary entry
 - `2026-12-31` **[open-neuromorphic/ops-bots #13](https://github.com/open-neuromorphic/ops-bots/pull/13)**: fix(ingest): stop losing Discord messages in monthly logs
 
-<sub>Refreshed by GitHub Actions · last run 2026-12-31</sub>
+<sub>Refreshed by GitHub Actions · last run 2027-01-01</sub>
 <!-- live:end -->
 
 <!-- open:start -->
