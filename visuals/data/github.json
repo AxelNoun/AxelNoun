@@ -3962,6 +3962,17 @@
    "by_author": true
   },
   {
+   "url": "https://github.com/pytorch/executorch/pull/27540",
+   "repo": "pytorch/executorch",
+   "number": 27540,
+   "title": "Add an optimized softmax kernel",
+   "state": "OPEN",
+   "draft": false,
+   "merged": null,
+   "review": "REVIEW_REQUIRED",
+   "by_author": true
+  },
+  {
    "url": "https://github.com/sunlabuiuc/PyHealth/pull/1179",
    "repo": "sunlabuiuc/PyHealth",
    "number": 1179,
@@ -4318,6 +4329,13 @@
    "name": "silent-failures",
    "url": "https://github.com/AxelNoun/silent-failures",
    "description": "A field guide to the bugs that pass the tests and falsify the results in scientific and ML code — 20 classes, each with a public specimen, plus sfradar, a static radar",
+   "archived": false,
+   "release": null
+  },
+  {
+   "name": "softmax-arm-bench",
+   "url": "https://github.com/AxelNoun/softmax-arm-bench",
+   "description": "Softmax benchmark for Arm: portable ExecuTorch kernel against at::vec",
    "archived": false,
    "release": null
   },

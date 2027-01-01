@@ -112,6 +112,7 @@ My repositories say what has been validated and what hasn't. A clean negative re
 - [tpl-lab](https://github.com/AxelNoun/tpl-lab) — a pre-registered falsification test of a geometric conjecture on Allen Neuropixels recordings; decision rule frozen before the data; 12/12 refuted. Latest release: [v0.1.0](https://github.com/AxelNoun/tpl-lab/releases/tag/v0.1.0).
 - [neurovisnn](https://github.com/AxelNoun/neurovisnn) — audited circuit animations for spiking neural networks: a network and its spikes in, a video, figures and the numbers behind them out, in the notation of Senk et al. (2022) and recounted against the data. Pre-alpha: the README lists what works and what does not.
 - [selector-or-gain](https://github.com/AxelNoun/selector-or-gain) — two models of the role of the brainstem in conscious access, a selector or a gain, tested on open data with predictions frozen before the data were opened. So far: two confirmatory tests are inconclusive and one is for the selector model, on values read from a published figure.
+- [softmax-arm-bench](https://github.com/AxelNoun/softmax-arm-bench) — Softmax benchmark for Arm: portable ExecuTorch kernel against at::vec
 <!-- projects:end -->
 
 </details>
