@@ -266,6 +266,28 @@
    "by_author": true
   },
   {
+   "url": "https://github.com/NeurodataWithoutBorders/aqnwb/pull/414",
+   "repo": "NeurodataWithoutBorders/aqnwb",
+   "number": 414,
+   "title": "Fix writeSpike accepting a number of channels that does not match the data",
+   "state": "OPEN",
+   "draft": true,
+   "merged": null,
+   "review": "REVIEW_REQUIRED",
+   "by_author": true
+  },
+  {
+   "url": "https://github.com/NeurodataWithoutBorders/aqnwb/pull/415",
+   "repo": "NeurodataWithoutBorders/aqnwb",
+   "number": 415,
+   "title": "Fix readDataset ignoring start when count is not given",
+   "state": "OPEN",
+   "draft": true,
+   "merged": null,
+   "review": "REVIEW_REQUIRED",
+   "by_author": true
+  },
+  {
    "url": "https://github.com/NeurodataWithoutBorders/pynwb/pull/2288",
    "repo": "NeurodataWithoutBorders/pynwb",
    "number": 2288,
